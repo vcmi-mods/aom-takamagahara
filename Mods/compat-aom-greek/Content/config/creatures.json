@@ -1,0 +1,282 @@
+{
+	"aom-greek:aomGreCarcinos": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCentaur": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCerberus": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCerberusFire": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCerberusGate": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreChimera": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreColossus": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCyclops": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCyclopsBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreDryad": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreDryadLaurel": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreDryadOak": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHarpy": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHippocampus": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHydra": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHydraBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLion": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLionGold": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLionRoar": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLykaon": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreManticore": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMedusa": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMedusaBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMinotaur": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMinotaurBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGrePegasus": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGrePegasusBridle": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGrePegasusMessenger": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreScylla": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreScyllaReef": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreScyllaSix": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreShade": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreSiren": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreSirenFang": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreSirenSong": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

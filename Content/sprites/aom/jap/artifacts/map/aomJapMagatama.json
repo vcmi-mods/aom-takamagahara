@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/jap/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomJapMagatama_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomJapMagatama_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomJapMagatama_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomJapMagatama_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomJapMagatama_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomJapMagatama_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomJapMagatama_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomJapMagatama_7.png"
+		}
+	]
+}

@@ -1,0 +1,83 @@
+{
+	"core:artillery": {
+		"base": {
+			"effects": {
+				"aomJapOyumiChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "aomJapOyumi",
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapOyumiPower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "aomJapOyumi",
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapOyumiAttacks": {
+					"type": "ADDITIONAL_ATTACK",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomJapOyumi"
+						}
+					],
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapOyumiManual": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "aomJapOyumi",
+					"val": 100
+				},
+				"aomJapOyumiCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomJapOyumi"
+						}
+					],
+					"valueType": "AT_MOST",
+					"val": 40
+				}
+			}
+		},
+		"basic": {
+			"effects": {
+				"aomJapOyumiChance": {
+					"val": 50
+				},
+				"aomJapOyumiPower": {
+					"val": 100
+				},
+				"aomJapOyumiAttacks": {
+					"val": 0
+				}
+			}
+		},
+		"advanced": {
+			"effects": {
+				"aomJapOyumiChance": {
+					"val": 75
+				},
+				"aomJapOyumiPower": {
+					"val": 100
+				},
+				"aomJapOyumiAttacks": {
+					"val": 1
+				}
+			}
+		},
+		"expert": {
+			"effects": {
+				"aomJapOyumiChance": {
+					"val": 100
+				},
+				"aomJapOyumiPower": {
+					"val": 150
+				},
+				"aomJapOyumiAttacks": {
+					"val": 1
+				}
+			}
+		}
+	}
+}

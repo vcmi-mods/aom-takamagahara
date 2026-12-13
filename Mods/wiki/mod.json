@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Takamagahara Wiki Page",
+	"description": "Adds a page to the glossary of the in-game wiki explaining Takamagahara: the three gods and Kannagara (Bushido, Moon Phases, Aramitama), Kotodama, the Ages and the Sacred Tree, Descent and Training, the Main Shrine and the Three Sacred Treasures, god powers, the banks and dwellings of the wild, the Floating Bridge of Heaven and the Night Parade of Demons.",
+	"chinese": {
+		"name": "高天原百科",
+		"description": "在游戏百科的词汇表里加入一页，讲解高天原的三神与惟神之道（武士道、月相、荒魂）、言灵、时代与御神木、降神与拜师、主神神殿与三神器、神力法术、野外的宝屋与巢穴、天之浮桥和百鬼夜行。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"translations": [
+		"config/translations/english.json"
+	],
+	"author": "yche2990",
+	"version": "1.0.0",
+	"modType": "Other",
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

@@ -1,0 +1,1736 @@
+{
+	"aomJapAppear": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Sudden Appearance",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"negative": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/jap/abicons/appear.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Sudden Appearance}\n\nThe Umibozu surfaces where enemies are thickest and strikes every enemy around it (40% damage). Once per battle.",
+				"battleEffects": {
+					"appear": {
+						"type": "aomJapAppear",
+						"pct": 40
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomJapAppearStrong": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Sudden Appearance",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"negative": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/jap/abicons/appear.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Sudden Appearance}\n\nThe Umibozu surfaces where enemies are thickest and strikes every enemy around it (30% damage). Once per battle.",
+				"battleEffects": {
+					"appear": {
+						"type": "aomJapAppear",
+						"pct": 30
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomJapGpShield": {
+		"type": "combat",
+		"name": "Sun Shield",
+		"targetType": "CREATURE",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false,
+			"aomJapShinriki": true
+		},
+		"level": 2,
+		"power": 2,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/jap/fx/spShield"
+			]
+		},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpShield.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpShield_book",
+			"iconScroll": "aom/jap/spells/aomJapGpShield_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpShield_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpShield_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpShield_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"sun": {
+						"type": "aomJapGpTimed",
+						"bonus": {
+							"red": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeAll",
+								"turns": 1,
+								"stacking": "aomJapGpShield"
+							},
+							"mark": {
+								"type": "AOM_JAP_GP_SHIELD",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 1,
+								"stacking": "aomJapGpShieldMark"
+							}
+						},
+						"gods": [
+							1
+						],
+						"noScale": true,
+						"powerVal": {
+							"red": 1,
+							"mark": 1
+						},
+						"cap": {
+							"red": 90,
+							"mark": 90
+						},
+						"heal": 0.5
+					}
+				}
+			},
+			"none": {
+				"description": "{Sun Shield}\n\nAmaterasu wraps an allied stack in a Sun Shield for 1 rounds: damage taken -(50 + Power x 2)% (max 90%), and it recovers (25 + Power) Health when cast.\n{Affinity}: lasts one round longer when cast by a hero of Amaterasu.",
+				"cost": 10,
+				"power": 50
+			},
+			"basic": {
+				"description": "{Basic Sun Shield}\n\nAmaterasu wraps an allied stack in a Sun Shield for 1 rounds: damage taken -(50 + Power x 2)% (max 90%), and it recovers (25 + Power) Health when cast.\n{Affinity}: lasts one round longer when cast by a hero of Amaterasu.",
+				"cost": 8,
+				"power": 50
+			},
+			"advanced": {
+				"description": "{Advanced Sun Shield}\n\nAmaterasu wraps an allied stack in a Sun Shield for 1 rounds: damage taken -(55 + Power x 2)% (max 90%), and it recovers (27 + Power) Health when cast.\n{Affinity}: lasts one round longer when cast by a hero of Amaterasu.",
+				"cost": 7,
+				"power": 55
+			},
+			"expert": {
+				"description": "{Expert Sun Shield}\n\nAmaterasu wraps an allied stack in a Sun Shield for 1 rounds: damage taken -(60 + Power x 2)% (max 90%), and it recovers (30 + Power) Health when cast.\n{Affinity}: lasts one round longer when cast by a hero of Amaterasu.",
+				"cost": 6,
+				"power": 60
+			}
+		}
+	},
+	"aomJapGpMoon": {
+		"type": "combat",
+		"name": "New Moon",
+		"targetType": "CREATURE",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true,
+			"aomJapShinriki": true
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/jap/fx/spMoon"
+			]
+		},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpMoon.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpMoon_book",
+			"iconScroll": "aom/jap/spells/aomJapGpMoon_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpMoon_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpMoon_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpMoon_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"moon": {
+						"type": "aomJapGpTimed",
+						"bonus": {
+							"ranged": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeRanged",
+								"turns": 2,
+								"stacking": "aomJapGpMoon"
+							},
+							"spell": {
+								"type": "SPELL_DAMAGE_REDUCTION",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "spellSchool.any",
+								"turns": 2,
+								"stacking": "aomJapGpMoon"
+							},
+							"mark": {
+								"type": "AOM_JAP_GP_MOON",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 2,
+								"stacking": "aomJapGpMoonMark"
+							}
+						},
+						"gods": [
+							2
+						],
+						"noScale": true
+					}
+				}
+			},
+			"none": {
+				"description": "{New Moon}\n\nTsukuyomi hides an allied stack in moonshadow for 2 rounds: ranged and spell damage taken -50%. When cast by a hero of Tsukuyomi, the moon advances one phase at once.\n{Affinity}: lasts one round longer when cast by a hero of Tsukuyomi.",
+				"cost": 10,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic New Moon}\n\nTsukuyomi hides an allied stack in moonshadow for 2 rounds: ranged and spell damage taken -50%. When cast by a hero of Tsukuyomi, the moon advances one phase at once.\n{Affinity}: lasts one round longer when cast by a hero of Tsukuyomi.",
+				"cost": 8,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced New Moon}\n\nTsukuyomi hides an allied stack in moonshadow for 2 rounds: ranged and spell damage taken -50%. When cast by a hero of Tsukuyomi, the moon advances one phase at once.\n{Affinity}: lasts one round longer when cast by a hero of Tsukuyomi.",
+				"cost": 7,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"moon": {
+						"second": true
+					}
+				},
+				"description": "{Expert New Moon}\n\nTsukuyomi hides an allied stack and your other stack with the most total Health in moonshadow for 2 rounds: ranged and spell damage taken -50%. When cast by a hero of Tsukuyomi, the moon advances one phase at once.\n{Affinity}: lasts one round longer when cast by a hero of Tsukuyomi.",
+				"cost": 6,
+				"power": 0
+			}
+		}
+	},
+	"aomJapGpKusanagi": {
+		"type": "combat",
+		"name": "Kusanagi Sword",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true,
+			"aomJapShinriki": true
+		},
+		"level": 2,
+		"power": 8,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/jap/fx/spKusanagi"
+			]
+		},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpKusanagi.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpKusanagi_book",
+			"iconScroll": "aom/jap/spells/aomJapGpKusanagi_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpKusanagi_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpKusanagi_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpKusanagi_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"sword": {
+						"type": "aomJapGpBlast",
+						"radius": 1,
+						"push": 2,
+						"log": 60,
+						"missFx": "aom/jap/fx/spKusanagi.json",
+						"missLog": 67
+					}
+				}
+			},
+			"none": {
+				"description": "{Kusanagi Sword}\n\nSusanoo's Kusanagi falls from the sky: enemies on the chosen hex and the ring around it take (Power x 8 + 20) damage, and the stack at the center is washed back 2 hexes by a torrent.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 10,
+				"power": 20
+			},
+			"basic": {
+				"description": "{Basic Kusanagi Sword}\n\nSusanoo's Kusanagi falls from the sky: enemies on the chosen hex and the ring around it take (Power x 8 + 20) damage, and the stack at the center is washed back 2 hexes by a torrent.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 8,
+				"power": 20
+			},
+			"advanced": {
+				"description": "{Advanced Kusanagi Sword}\n\nSusanoo's Kusanagi falls from the sky: enemies on the chosen hex and the ring around it take (Power x 8 + 30) damage, and the stack at the center is washed back 2 hexes by a torrent.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 7,
+				"power": 30
+			},
+			"expert": {
+				"battleEffects": {
+					"sword": {
+						"push": 3
+					}
+				},
+				"description": "{Expert Kusanagi Sword}\n\nSusanoo's Kusanagi falls from the sky: enemies on the chosen hex and the ring around it take (Power x 8 + 40) damage, and the stack at the center is washed back 3 hexes by a torrent.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 6,
+				"power": 40
+			}
+		}
+	},
+	"aomJapGpSwamp": {
+		"type": "combat",
+		"name": "Kappa Swamp",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true,
+			"aomJapShinriki": true
+		},
+		"level": 3,
+		"power": 6,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpSwamp.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpSwamp_book",
+			"iconScroll": "aom/jap/spells/aomJapGpSwamp_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpSwamp_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpSwamp_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpSwamp_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"swamp": {
+						"type": "aomJapGpZoneEffect",
+						"kind": "swamp",
+						"turns": 3,
+						"gods": [
+							2
+						],
+						"radius": 2,
+						"anim": "aom/jap/fx/obSwamp.json",
+						"appear": "aom/jap/fx/obSwampIn.json",
+						"animation": "aom/jap/fx/spSwamp.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Kappa Swamp}\n\nInari turns everything within two hexes of the chosen hex into a kappa-haunted swamp for 3 rounds: enemy ground troops in it get -2 Speed; when cast and at the start of each round, the kappa drag the humanoid enemy stack with the most Health under the water for (Power x 6 + 15) damage, and it cannot act that round.\n{Affinity}: +25% effect and one round longer when cast by a hero of Tsukuyomi.",
+				"cost": 15,
+				"power": 15
+			},
+			"basic": {
+				"description": "{Basic Kappa Swamp}\n\nInari turns everything within two hexes of the chosen hex into a kappa-haunted swamp for 3 rounds: enemy ground troops in it get -2 Speed; when cast and at the start of each round, the kappa drag the humanoid enemy stack with the most Health under the water for (Power x 6 + 15) damage, and it cannot act that round.\n{Affinity}: +25% effect and one round longer when cast by a hero of Tsukuyomi.",
+				"cost": 12,
+				"power": 15
+			},
+			"advanced": {
+				"description": "{Advanced Kappa Swamp}\n\nInari turns everything within two hexes of the chosen hex into a kappa-haunted swamp for 3 rounds: enemy ground troops in it get -2 Speed; when cast and at the start of each round, the kappa drag the humanoid enemy stack with the most Health under the water for (Power x 6 + 22) damage, and it cannot act that round.\n{Affinity}: +25% effect and one round longer when cast by a hero of Tsukuyomi.",
+				"cost": 11,
+				"power": 22
+			},
+			"expert": {
+				"battleEffects": {
+					"swamp": {
+						"turns": 4
+					}
+				},
+				"description": "{Expert Kappa Swamp}\n\nInari turns everything within two hexes of the chosen hex into a kappa-haunted swamp for 4 rounds: enemy ground troops in it get -2 Speed; when cast and at the start of each round, the kappa drag the humanoid enemy stack with the most Health under the water for (Power x 6 + 30) damage, and it cannot act that round.\n{Affinity}: +25% effect and one round longer when cast by a hero of Tsukuyomi.",
+				"cost": 9,
+				"power": 30
+			}
+		}
+	},
+	"aomJapGpTree": {
+		"type": "combat",
+		"name": "Sacred Tree Spirit",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false,
+			"aomJapShinriki": true
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpTree.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpTree_book",
+			"iconScroll": "aom/jap/spells/aomJapGpTree_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpTree_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpTree_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpTree_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"tree": {
+						"type": "aomJapGpZoneEffect",
+						"kind": "tree",
+						"turns": 99,
+						"gods": [
+							1
+						],
+						"radius": 3,
+						"anim": "aom/jap/fx/obTree.json",
+						"appear": "aom/jap/fx/obTreeIn.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Sacred Tree Spirit}\n\nAme-no-Uzume plants a Sacred Tree on the chosen empty hex until the end of battle: your myth stacks within 3 hexes that are wiped out rise again with half their number (once per stack).\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 15,
+				"power": 50
+			},
+			"basic": {
+				"description": "{Basic Sacred Tree Spirit}\n\nAme-no-Uzume plants a Sacred Tree on the chosen empty hex until the end of battle: your myth stacks within 3 hexes that are wiped out rise again with half their number (once per stack).\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 12,
+				"power": 50
+			},
+			"advanced": {
+				"battleEffects": {
+					"tree": {
+						"radius": 4
+					}
+				},
+				"description": "{Advanced Sacred Tree Spirit}\n\nAme-no-Uzume plants a Sacred Tree on the chosen empty hex until the end of battle: your myth stacks within 4 hexes that are wiped out rise again with half their number (once per stack).\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 11,
+				"power": 50
+			},
+			"expert": {
+				"battleEffects": {
+					"tree": {
+						"radius": 4
+					}
+				},
+				"description": "{Expert Sacred Tree Spirit}\n\nAme-no-Uzume plants a Sacred Tree on the chosen empty hex until the end of battle: your myth stacks within 4 hexes that are wiped out rise again with half their number (once per stack).\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 9,
+				"power": 50
+			}
+		}
+	},
+	"aomJapGpHunt": {
+		"type": "combat",
+		"name": "Hunting Shrine",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false,
+			"aomJapShinriki": true
+		},
+		"level": 3,
+		"power": 2,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpHunt.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpHunt_book",
+			"iconScroll": "aom/jap/spells/aomJapGpHunt_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpHunt_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpHunt_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpHunt_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"wolves": {
+						"type": "aomJapGpSummon",
+						"id": "aom-takamagahara:aomJapHuntWolf",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"gods": [
+							2
+						],
+						"animation": "aom/jap/fx/spHunt.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Hunting Shrine}\n\nTakeminakata releases the wolves of the Hunting Shrine: summons (Power x 2 + 4) wolves to fight for you; they leave after the battle.\n{Affinity}: +25% effect when cast by a hero of Tsukuyomi.",
+				"cost": 15,
+				"power": 4
+			},
+			"basic": {
+				"description": "{Basic Hunting Shrine}\n\nTakeminakata releases the wolves of the Hunting Shrine: summons (Power x 2 + 4) wolves to fight for you; they leave after the battle.\n{Affinity}: +25% effect when cast by a hero of Tsukuyomi.",
+				"cost": 12,
+				"power": 4
+			},
+			"advanced": {
+				"description": "{Advanced Hunting Shrine}\n\nTakeminakata releases the wolves of the Hunting Shrine: summons (Power x 2 + 6) wolves to fight for you; they leave after the battle.\n{Affinity}: +25% effect when cast by a hero of Tsukuyomi.",
+				"cost": 11,
+				"power": 6
+			},
+			"expert": {
+				"description": "{Expert Hunting Shrine}\n\nTakeminakata releases the wolves of the Hunting Shrine: summons (Power x 2 + 8) wolves to fight for you; they leave after the battle.\n{Affinity}: +25% effect when cast by a hero of Tsukuyomi.",
+				"cost": 9,
+				"power": 8
+			}
+		}
+	},
+	"aomJapGpShogun": {
+		"type": "combat",
+		"name": "Shogunate",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false,
+			"aomJapShinriki": true
+		},
+		"level": 4,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpShogun.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpShogun_book",
+			"iconScroll": "aom/jap/spells/aomJapGpShogun_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpShogun_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpShogun_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpShogun_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"samurai": {
+						"type": "aomJapGpSummon",
+						"id": "aom-takamagahara:aomJapSamurai",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"gods": [
+							1
+						],
+						"div": 3,
+						"animation": "aom/jap/fx/spShogun.json"
+					},
+					"banner": {
+						"type": "aomJapGpTimed",
+						"bonus": {
+							"atk": {
+								"type": "PRIMARY_SKILL",
+								"val": 2,
+								"duration": "N_TURNS",
+								"subtype": "primarySkill.attack",
+								"turns": 3,
+								"stacking": "aomJapGpShogun"
+							}
+						},
+						"gods": [
+							1
+						],
+						"mass": "own",
+						"noScale": true,
+						"noAdvance": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Shogunate}\n\nHachiman raises the shogunate: summons (Power / 3 + 2) Samurai to fight for you (they leave after the battle), and your whole army gains +2 Attack for 3 rounds.\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 20,
+				"power": 2
+			},
+			"basic": {
+				"description": "{Basic Shogunate}\n\nHachiman raises the shogunate: summons (Power / 3 + 2) Samurai to fight for you (they leave after the battle), and your whole army gains +2 Attack for 3 rounds.\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 16,
+				"power": 2
+			},
+			"advanced": {
+				"description": "{Advanced Shogunate}\n\nHachiman raises the shogunate: summons (Power / 3 + 3) Samurai to fight for you (they leave after the battle), and your whole army gains +2 Attack for 3 rounds.\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 14,
+				"power": 3
+			},
+			"expert": {
+				"description": "{Expert Shogunate}\n\nHachiman raises the shogunate: summons (Power / 3 + 4) Samurai to fight for you (they leave after the battle), and your whole army gains +2 Attack for 3 rounds.\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 12,
+				"power": 4
+			}
+		}
+	},
+	"aomJapGpThunder": {
+		"type": "combat",
+		"name": "Thunder Strike",
+		"targetType": "LOCATION",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"aomJapShinriki": true
+		},
+		"level": 4,
+		"power": 7,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpThunder.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpThunder_book",
+			"iconScroll": "aom/jap/spells/aomJapGpThunder_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpThunder_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpThunder_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpThunder_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"rings": {
+						"type": "aomJapGpZoneEffect",
+						"kind": "thunder",
+						"turns": 3,
+						"gods": [
+							3
+						],
+						"radius": 3,
+						"animation": "aom/jap/fx/spThunder.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Thunder Strike}\n\nRaijin beats his thunder drums and rings of lightning spread out from the chosen hex: when cast they strike that hex and the ring around it, then one ring further out at the start of each of the next two rounds; enemies on a ring take (Power x 7 + 20) Air damage and are stunned for a round.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 20,
+				"power": 20
+			},
+			"basic": {
+				"description": "{Basic Thunder Strike}\n\nRaijin beats his thunder drums and rings of lightning spread out from the chosen hex: when cast they strike that hex and the ring around it, then one ring further out at the start of each of the next two rounds; enemies on a ring take (Power x 7 + 20) Air damage and are stunned for a round.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 16,
+				"power": 20
+			},
+			"advanced": {
+				"description": "{Advanced Thunder Strike}\n\nRaijin beats his thunder drums and rings of lightning spread out from the chosen hex: when cast they strike that hex and the ring around it, then one ring further out at the start of each of the next two rounds; enemies on a ring take (Power x 7 + 30) Air damage and are stunned for a round.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 14,
+				"power": 30
+			},
+			"expert": {
+				"description": "{Expert Thunder Strike}\n\nRaijin beats his thunder drums and rings of lightning spread out from the chosen hex: when cast they strike that hex and the ring around it, then one ring further out at the start of each of the next two rounds; enemies on a ring take (Power x 7 + 40) Air damage and are stunned for a round.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 12,
+				"power": 40
+			}
+		}
+	},
+	"aomJapGpGust": {
+		"type": "combat",
+		"name": "Gale Strike",
+		"targetType": "LOCATION",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"aomJapShinriki": true
+		},
+		"level": 4,
+		"power": 8,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/jap/fx/spGust"
+			]
+		},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpGust.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpGust_book",
+			"iconScroll": "aom/jap/spells/aomJapGpGust_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpGust_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpGust_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpGust_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"gust": {
+						"type": "aomJapGpRow",
+						"push": 3,
+						"noFly": true,
+						"log": 64,
+						"missFx": "aom/jap/fx/spGust.json",
+						"missLog": 68
+					}
+				}
+			},
+			"none": {
+				"description": "{Gale Strike}\n\nFujin sends a gale down the chosen row: ground enemies in it take (Power x 8 + 25) damage, and surviving one-hex enemies are blown back 3 hexes. Flying enemies are unaffected.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 20,
+				"power": 25
+			},
+			"basic": {
+				"description": "{Basic Gale Strike}\n\nFujin sends a gale down the chosen row: ground enemies in it take (Power x 8 + 25) damage, and surviving one-hex enemies are blown back 3 hexes. Flying enemies are unaffected.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 16,
+				"power": 25
+			},
+			"advanced": {
+				"description": "{Advanced Gale Strike}\n\nFujin sends a gale down the chosen row: ground enemies in it take (Power x 8 + 37) damage, and surviving one-hex enemies are blown back 3 hexes. Flying enemies are unaffected.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 14,
+				"power": 37
+			},
+			"expert": {
+				"battleEffects": {
+					"gust": {
+						"push": 4
+					}
+				},
+				"description": "{Expert Gale Strike}\n\nFujin sends a gale down the chosen row: ground enemies in it take (Power x 8 + 50) damage, and surviving one-hex enemies are blown back 4 hexes. Flying enemies are unaffected.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 12,
+				"power": 50
+			}
+		}
+	},
+	"aomJapGpSlash": {
+		"type": "combat",
+		"name": "Divine Slash",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false,
+			"aomJapShinriki": true
+		},
+		"level": 5,
+		"power": 15,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/jap/fx/spSlash"
+			]
+		},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpSlash.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpSlash_book",
+			"iconScroll": "aom/jap/spells/aomJapGpSlash_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpSlash_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpSlash_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpSlash_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"slash": {
+						"type": "aomJapGpRow",
+						"from": true,
+						"stun": 1,
+						"log": 65,
+						"missFx": "aom/jap/fx/spSlash.json",
+						"missLog": 69
+					}
+				}
+			},
+			"none": {
+				"description": "{Divine Slash}\n\nTakemikazuchi swings a giant katana along the row from your side to the chosen hex: each enemy stack in its path takes (Power x 15 + 40) damage, and survivors are stunned for a round.\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 25,
+				"power": 40
+			},
+			"basic": {
+				"description": "{Basic Divine Slash}\n\nTakemikazuchi swings a giant katana along the row from your side to the chosen hex: each enemy stack in its path takes (Power x 15 + 40) damage, and survivors are stunned for a round.\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 20,
+				"power": 40
+			},
+			"advanced": {
+				"description": "{Advanced Divine Slash}\n\nTakemikazuchi swings a giant katana along the row from your side to the chosen hex: each enemy stack in its path takes (Power x 15 + 60) damage, and survivors are stunned for a round.\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 18,
+				"power": 60
+			},
+			"expert": {
+				"description": "{Expert Divine Slash}\n\nTakemikazuchi swings a giant katana along the row from your side to the chosen hex: each enemy stack in its path takes (Power x 15 + 80) damage, and survivors are stunned for a round.\n{Affinity}: +25% effect when cast by a hero of Amaterasu.",
+				"cost": 15,
+				"power": 80
+			}
+		}
+	},
+	"aomJapGpTyphoon": {
+		"type": "combat",
+		"name": "Dragon Typhoon",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true,
+			"aomJapShinriki": true
+		},
+		"level": 5,
+		"power": 8,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpTyphoon.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpTyphoon_book",
+			"iconScroll": "aom/jap/spells/aomJapGpTyphoon_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpTyphoon_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpTyphoon_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpTyphoon_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"storm": {
+						"type": "aomJapGpZoneEffect",
+						"kind": "typhoon",
+						"turns": 3,
+						"gods": [
+							3
+						],
+						"radius": 3,
+						"anim": "aom/jap/fx/obTyphoon.json",
+						"appear": "aom/jap/fx/obTyphoonIn.json",
+						"animation": "aom/jap/fx/spTyphoon.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 20) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 25,
+				"power": 20
+			},
+			"basic": {
+				"description": "{Basic Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 20) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 20,
+				"power": 20
+			},
+			"advanced": {
+				"description": "{Advanced Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 30) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 18,
+				"power": 30
+			},
+			"expert": {
+				"description": "{Expert Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 40) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"cost": 15,
+				"power": 40
+			}
+		}
+	},
+	"aomJapGpGate": {
+		"type": "combat",
+		"name": "Sacred Gate",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false,
+			"aomJapShinriki": true
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpGate.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapGpGate_book",
+			"iconScroll": "aom/jap/spells/aomJapGpGate_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapGpGate_bonus",
+			"iconEffect": "aom/jap/spells/aomJapGpGate_effect",
+			"iconImmune": "aom/jap/spells/aomJapGpGate_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"gate": {
+						"type": "aomJapGpZoneEffect",
+						"kind": "gate",
+						"turns": 99,
+						"gods": [
+							2
+						],
+						"radius": 2,
+						"anim": "aom/jap/fx/obGate.json",
+						"appear": "aom/jap/fx/obGateIn.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Sacred Gate}\n\nOkuninushi raises a torii on the chosen empty hex until the end of battle: your troops within 2 hexes take -50% spell damage, and god powers cast afterwards this battle gain +25%.",
+				"cost": 25,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Sacred Gate}\n\nOkuninushi raises a torii on the chosen empty hex until the end of battle: your troops within 2 hexes take -50% spell damage, and god powers cast afterwards this battle gain +25%.",
+				"cost": 20,
+				"power": 0
+			},
+			"advanced": {
+				"battleEffects": {
+					"gate": {
+						"radius": 3
+					}
+				},
+				"description": "{Advanced Sacred Gate}\n\nOkuninushi raises a torii on the chosen empty hex until the end of battle: your troops within 3 hexes take -50% spell damage, and god powers cast afterwards this battle gain +25%.",
+				"cost": 18,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"gate": {
+						"radius": 3
+					}
+				},
+				"description": "{Expert Sacred Gate}\n\nOkuninushi raises a torii on the chosen empty hex until the end of battle: your troops within 3 hexes take -50% spell damage, and god powers cast afterwards this battle gain +25%.",
+				"cost": 15,
+				"power": 0
+			}
+		}
+	},
+	"aomJapTenson": {
+		"type": "combat",
+		"name": "Descent of the Heavenly Grandson",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": true,
+			"fire": true,
+			"water": true
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpShogun.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapTenson_book",
+			"iconScroll": "aom/jap/spells/aomJapTenson_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapTenson_bonus",
+			"iconEffect": "aom/jap/spells/aomJapTenson_effect",
+			"iconImmune": "aom/jap/spells/aomJapTenson_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"hatamoto": {
+						"type": "aomJapGpSummon",
+						"id": "aom-takamagahara:aomJapHatamoto",
+						"once": "AOM_JAP_TENSON_USED",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"div": 3,
+						"leave": 3,
+						"animation": "aom/jap/fx/spShogun.json",
+						"screen": "Tenson"
+					},
+					"blessing": {
+						"type": "aomJapGpTimed",
+						"bonus": {
+							"atk": {
+								"type": "PRIMARY_SKILL",
+								"val": 3,
+								"duration": "N_TURNS",
+								"subtype": "primarySkill.attack",
+								"turns": 3,
+								"stacking": "aomJapTenson"
+							},
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"val": 3,
+								"duration": "N_TURNS",
+								"subtype": "primarySkill.defence",
+								"turns": 3,
+								"stacking": "aomJapTensonDef"
+							}
+						},
+						"mass": "own",
+						"noScale": true,
+						"noAdvance": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Descent of the Heavenly Grandson}\n\nOnce all three Sacred Treasures are enshrined, Amaterasu grants you the Descent of the Heavenly Grandson: Ninigi descends from Takamagahara bearing the three treasures and summons (Power / 3 + 3) Hatamoto to fight for you, leaving after 3 rounds; your whole army gains +3 Attack and Defense for 3 rounds. Once per battle. No spellbook needed.",
+				"cost": 30,
+				"power": 3
+			},
+			"basic": {
+				"description": "{Basic Descent of the Heavenly Grandson}\n\nOnce all three Sacred Treasures are enshrined, Amaterasu grants you the Descent of the Heavenly Grandson: Ninigi descends from Takamagahara bearing the three treasures and summons (Power / 3 + 3) Hatamoto to fight for you, leaving after 3 rounds; your whole army gains +3 Attack and Defense for 3 rounds. Once per battle. No spellbook needed.",
+				"cost": 25,
+				"power": 3
+			},
+			"advanced": {
+				"description": "{Advanced Descent of the Heavenly Grandson}\n\nOnce all three Sacred Treasures are enshrined, Amaterasu grants you the Descent of the Heavenly Grandson: Ninigi descends from Takamagahara bearing the three treasures and summons (Power / 3 + 4) Hatamoto to fight for you, leaving after 3 rounds; your whole army gains +3 Attack and Defense for 3 rounds. Once per battle. No spellbook needed.",
+				"cost": 25,
+				"power": 4
+			},
+			"expert": {
+				"description": "{Expert Descent of the Heavenly Grandson}\n\nOnce all three Sacred Treasures are enshrined, Amaterasu grants you the Descent of the Heavenly Grandson: Ninigi descends from Takamagahara bearing the three treasures and summons (Power / 3 + 5) Hatamoto to fight for you, leaving after 3 rounds; your whole army gains +3 Attack and Defense for 3 rounds. Once per battle. No spellbook needed.",
+				"cost": 25,
+				"power": 5
+			}
+		}
+	},
+	"aomJapKuniumi": {
+		"type": "combat",
+		"name": "Spear of Kuniumi",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 4,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "QUIKSAND"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapKuniumi_book",
+			"iconScroll": "aom/jap/spells/aomJapKuniumi_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapKuniumi_bonus",
+			"iconEffect": "aom/jap/spells/aomJapKuniumi_effect",
+			"iconImmune": "aom/jap/spells/aomJapKuniumi_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"clearAffected": true
+				},
+				"battleEffects": {
+					"island": {
+						"type": "aomJapIsland",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 3,
+						"attacker": {
+							"range": [
+								[
+									""
+								]
+							],
+							"shape": [
+								[
+									""
+								],
+								[
+									"TL"
+								],
+								[
+									"TR"
+								],
+								[
+									"L"
+								],
+								[
+									"R"
+								],
+								[
+									"BL"
+								],
+								[
+									"BR"
+								]
+							],
+							"animation": "aom/jap/fx/kuniumiIsland.json",
+							"appearAnimation": "aom/jap/fx/kuniumiAppear.json",
+							"removalAnimation": "aom/jap/fx/kuniumiRemove.json"
+						},
+						"defender": {
+							"range": [
+								[
+									""
+								]
+							],
+							"shape": [
+								[
+									""
+								],
+								[
+									"TL"
+								],
+								[
+									"TR"
+								],
+								[
+									"L"
+								],
+								[
+									"R"
+								],
+								[
+									"BL"
+								],
+								[
+									"BR"
+								]
+							],
+							"animation": "aom/jap/fx/kuniumiIsland.json",
+							"appearAnimation": "aom/jap/fx/kuniumiAppear.json",
+							"removalAnimation": "aom/jap/fx/kuniumiRemove.json"
+						}
+					},
+					"blessing": {
+						"type": "aomJapGpTimed",
+						"mass": "own",
+						"noScale": true,
+						"noAdvance": true,
+						"bonus": {
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"subtype": "primarySkill.defence",
+								"val": 3,
+								"duration": "N_TURNS",
+								"turns": 3,
+								"stacking": "aomJapKuniumi"
+							}
+						},
+						"screen": "Kuniumi"
+					}
+				}
+			},
+			"none": {
+				"description": "{Spear of Kuniumi}\n\nIzanagi and Izanami stir the sea with the Ame-no-Nuboko, and the brine dripping from its tip hardens into an island: an island rises on the chosen empty hex (the hex and the six around it) that no one can cross for 3 rounds; your whole army gains +3 Defense for 3 rounds.",
+				"cost": 20,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Spear of Kuniumi}\n\nIzanagi and Izanami stir the sea with the Ame-no-Nuboko, and the brine dripping from its tip hardens into an island: an island rises on the chosen empty hex (the hex and the six around it) that no one can cross for 3 rounds; your whole army gains +3 Defense for 3 rounds.",
+				"cost": 18,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Spear of Kuniumi}\n\nIzanagi and Izanami stir the sea with the Ame-no-Nuboko, and the brine dripping from its tip hardens into an island: an island rises on the chosen empty hex (the hex and the six around it) that no one can cross for 4 rounds; your whole army gains +3 Defense for 3 rounds.",
+				"cost": 16,
+				"power": 0,
+				"battleEffects": {
+					"island": {
+						"turnsRemaining": 4
+					}
+				}
+			},
+			"expert": {
+				"description": "{Expert Spear of Kuniumi}\n\nIzanagi and Izanami stir the sea with the Ame-no-Nuboko, and the brine dripping from its tip hardens into an island: an island rises on the chosen empty hex (the hex and the six around it) that no one can cross for 4 rounds; your whole army gains +3 Defense for 3 rounds.",
+				"cost": 14,
+				"power": 0,
+				"battleEffects": {
+					"island": {
+						"turnsRemaining": 4
+					}
+				}
+			}
+		}
+	},
+	"aomJapHud": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Takamagahara Display",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/jap/abicons/moon.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Takamagahara Display}\n\nA battlefield display obstacle; cannot be cast.",
+				"power": 0,
+				"cost": 0,
+				"range": "0"
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomJapTintStun": {
+		"type": "combat",
+		"name": "Stunned",
+		"targetType": "CREATURE",
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"animation": {
+			"affect": [
+				{
+					"effectName": "aomJapTintStun"
+				}
+			]
+		},
+		"sounds": {
+			"cast": ""
+		},
+		"graphics": {
+			"iconBook": "aom/jap/abicons/stunned",
+			"iconScroll": "aom/jap/abicons/stunned",
+			"iconScenarioBonus": "aom/jap/abicons/stunned",
+			"iconEffect": "aom/jap/abicons/stunned",
+			"iconImmune": "aom/jap/abicons/stunned"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"cost": 0,
+				"power": 0,
+				"description": "{Stunned}\nStunned: cannot act this round.",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"mark": {
+								"type": "AOM_JAP_TINT_STUN",
+								"val": 1,
+								"duration": "ONE_BATTLE"
+							}
+						}
+					}
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		},
+		"targetCondition": {}
+	},
+	"aomJapTintTerror": {
+		"type": "combat",
+		"name": "Terrified",
+		"targetType": "CREATURE",
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"animation": {
+			"affect": [
+				{
+					"effectName": "aomJapTintTerror"
+				}
+			]
+		},
+		"sounds": {
+			"cast": ""
+		},
+		"graphics": {
+			"iconBook": "aom/jap/abicons/terror",
+			"iconScroll": "aom/jap/abicons/terror",
+			"iconScenarioBonus": "aom/jap/abicons/terror",
+			"iconEffect": "aom/jap/abicons/terror",
+			"iconImmune": "aom/jap/abicons/terror"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"cost": 0,
+				"power": 0,
+				"description": "{Terrified}\nTerrified: cannot act this round.",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"mark": {
+								"type": "AOM_JAP_TINT_TERROR",
+								"val": 1,
+								"duration": "ONE_BATTLE"
+							}
+						}
+					}
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		},
+		"targetCondition": {}
+	},
+	"aomJapTintAged": {
+		"type": "combat",
+		"name": "Tamatebako",
+		"targetType": "CREATURE",
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"animation": {
+			"affect": [
+				{
+					"effectName": "aomJapTintAged"
+				}
+			]
+		},
+		"sounds": {
+			"cast": ""
+		},
+		"graphics": {
+			"iconBook": "aom/jap/abicons/tamatebako",
+			"iconScroll": "aom/jap/abicons/tamatebako",
+			"iconScenarioBonus": "aom/jap/abicons/tamatebako",
+			"iconEffect": "aom/jap/abicons/tamatebako",
+			"iconImmune": "aom/jap/abicons/tamatebako"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"cost": 0,
+				"power": 0,
+				"description": "{Tamatebako}\nAged by the white smoke of the Tamatebako.",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"mark": {
+								"type": "AOM_JAP_TINT_AGED",
+								"val": 1,
+								"duration": "ONE_BATTLE"
+							}
+						}
+					}
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		},
+		"targetCondition": {}
+	},
+	"aomJapTintDrunk": {
+		"type": "combat",
+		"name": "Drunk",
+		"targetType": "CREATURE",
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"animation": {
+			"affect": [
+				{
+					"effectName": "aomJapTintDrunk"
+				}
+			]
+		},
+		"sounds": {
+			"cast": ""
+		},
+		"graphics": {
+			"iconBook": "aom/jap/abicons/yashiori",
+			"iconScroll": "aom/jap/abicons/yashiori",
+			"iconScenarioBonus": "aom/jap/abicons/yashiori",
+			"iconEffect": "aom/jap/abicons/yashiori",
+			"iconImmune": "aom/jap/abicons/yashiori"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"cost": 0,
+				"power": 0,
+				"description": "{Drunk}\nDrunk on Yashiori sake.",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"mark": {
+								"type": "AOM_JAP_TINT_DRUNK",
+								"val": 1,
+								"duration": "ONE_BATTLE"
+							}
+						}
+					}
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		},
+		"targetCondition": {}
+	},
+	"aomJapTintSwamp": {
+		"type": "combat",
+		"name": "Mired",
+		"targetType": "CREATURE",
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"animation": {
+			"affect": [
+				{
+					"effectName": "aomJapTintSwamp"
+				}
+			]
+		},
+		"sounds": {
+			"cast": ""
+		},
+		"graphics": {
+			"iconBook": "aom/jap/abicons/drown",
+			"iconScroll": "aom/jap/abicons/drown",
+			"iconScenarioBonus": "aom/jap/abicons/drown",
+			"iconEffect": "aom/jap/abicons/drown",
+			"iconImmune": "aom/jap/abicons/drown"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"cost": 0,
+				"power": 0,
+				"description": "{Mired}\nStuck in the swamp: moves slowly.",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"mark": {
+								"type": "AOM_JAP_TINT_SWAMP",
+								"val": 1,
+								"duration": "ONE_BATTLE"
+							}
+						}
+					}
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		},
+		"targetCondition": {}
+	},
+	"aomJapHyakki": {
+		"type": "combat",
+		"name": "Night Parade of Demons",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": true,
+			"fire": true,
+			"water": true
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/jap/sp_aomJapGpMoon.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/jap/spells/aomJapHyakki_book",
+			"iconScroll": "aom/jap/spells/aomJapHyakki_scroll",
+			"iconScenarioBonus": "aom/jap/spells/aomJapHyakki_bonus",
+			"iconEffect": "aom/jap/spells/aomJapHyakki_effect",
+			"iconImmune": "aom/jap/spells/aomJapHyakki_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"procession": {
+						"type": "aomJapHyakkiCast"
+					}
+				}
+			},
+			"none": {
+				"description": "{Night Parade of Demons}\n\nThe yokai of the picture scroll step out under cover of night: two different stacks of yokai join you at once, and one more arrives at the start of each of the next two rounds; at the start of round 4 dawn breaks and they all leave.\nEach stack has Power x 10 total Health, at least 1 creature; cast during the New Moon, each stack has +50% Health.\nOnly Takamagahara heroes can cast it, once per battle, no spellbook needed.",
+				"cost": 30,
+				"power": 10
+			},
+			"basic": {
+				"description": "{Basic Night Parade of Demons}\n\nThe yokai of the picture scroll step out under cover of night: two different stacks of yokai join you at once, and one more arrives at the start of each of the next two rounds; at the start of round 4 dawn breaks and they all leave.\nEach stack has Power x 10 total Health, at least 1 creature; cast during the New Moon, each stack has +50% Health.\nOnly Takamagahara heroes can cast it, once per battle, no spellbook needed.",
+				"cost": 25,
+				"power": 10
+			},
+			"advanced": {
+				"description": "{Advanced Night Parade of Demons}\n\nThe yokai of the picture scroll step out under cover of night: two different stacks of yokai join you at once, and one more arrives at the start of each of the next two rounds; at the start of round 4 dawn breaks and they all leave.\nEach stack has Power x 12 total Health, at least 1 creature; cast during the New Moon, each stack has +50% Health.\nOnly Takamagahara heroes can cast it, once per battle, no spellbook needed.",
+				"cost": 25,
+				"power": 12
+			},
+			"expert": {
+				"description": "{Expert Night Parade of Demons}\n\nThe yokai of the picture scroll step out under cover of night: two different stacks of yokai join you at once, and one more arrives at the start of each of the next two rounds; at the start of round 4 dawn breaks and they all leave.\nEach stack has Power x 15 total Health, at least 1 creature; cast during the New Moon, each stack has +50% Health.\nOnly Takamagahara heroes can cast it, once per battle, no spellbook needed.",
+				"cost": 25,
+				"power": 15
+			}
+		}
+	}
+}

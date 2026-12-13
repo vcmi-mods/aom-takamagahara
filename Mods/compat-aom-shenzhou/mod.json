@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Takamagahara: Shenzhou myth units",
+	"description": "The Shenzhou myth units count as myth units for Takamagahara abilities and god powers. Loads only when the Shenzhou town is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"aom-shenzhou"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "高天原：神州的神话单位",
+		"description": "神州的神话兵也算高天原的“神话单位”：高天原对神话单位的能力、神力对它们生效。神州启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

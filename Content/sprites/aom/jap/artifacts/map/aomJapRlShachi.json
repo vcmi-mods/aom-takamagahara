@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/jap/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomJapRlShachi_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomJapRlShachi_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomJapRlShachi_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomJapRlShachi_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomJapRlShachi_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomJapRlShachi_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomJapRlShachi_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomJapRlShachi_7.png"
+		}
+	]
+}

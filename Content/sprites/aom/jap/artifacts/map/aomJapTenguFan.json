@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/jap/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomJapTenguFan_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomJapTenguFan_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomJapTenguFan_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomJapTenguFan_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomJapTenguFan_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomJapTenguFan_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomJapTenguFan_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomJapTenguFan_7.png"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Takamagahara: Greek myth units",
+	"description": "The Greek myth units count as myth units for Takamagahara abilities and god powers. Loads only when the Greek town is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"aom-greek"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "高天原：希腊的神话单位",
+		"description": "希腊的神话兵也算高天原的“神话单位”：高天原对神话单位的能力、神力对它们生效。希腊启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

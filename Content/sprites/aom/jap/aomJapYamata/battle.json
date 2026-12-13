@@ -1,0 +1,270 @@
+{
+	"basepath": "aom/jap/aomJapYamata/battle/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"g00_00.png",
+				"g00_01.png",
+				"g00_02.png",
+				"g00_03.png",
+				"g00_04.png",
+				"g00_05.png",
+				"g00_06.png",
+				"g00_07.png",
+				"g00_08.png",
+				"g00_09.png",
+				"g00_10.png",
+				"g00_11.png",
+				"g00_12.png",
+				"g00_13.png",
+				"g00_14.png",
+				"g00_15.png",
+				"g00_16.png",
+				"g00_17.png",
+				"g00_18.png",
+				"g00_19.png",
+				"g00_20.png",
+				"g00_21.png",
+				"g00_22.png",
+				"g00_23.png",
+				"g00_24.png"
+			]
+		},
+		{
+			"group": 1,
+			"frames": [
+				"g01_00.png",
+				"g01_01.png",
+				"g01_02.png",
+				"g01_03.png",
+				"g01_04.png",
+				"g01_05.png"
+			]
+		},
+		{
+			"group": 2,
+			"frames": [
+				"g02_00.png",
+				"g02_01.png",
+				"g02_02.png",
+				"g02_03.png",
+				"g02_04.png",
+				"g02_05.png",
+				"g02_06.png",
+				"g02_07.png",
+				"g02_08.png",
+				"g02_09.png",
+				"g02_10.png",
+				"g02_11.png"
+			]
+		},
+		{
+			"group": 3,
+			"frames": [
+				"g03_00.png",
+				"g03_01.png",
+				"g03_02.png",
+				"g03_03.png",
+				"g03_04.png",
+				"g03_05.png"
+			]
+		},
+		{
+			"group": 4,
+			"frames": [
+				"g04_00.png",
+				"g04_01.png",
+				"g04_02.png",
+				"g04_03.png",
+				"g04_04.png"
+			]
+		},
+		{
+			"group": 5,
+			"frames": [
+				"g05_00.png",
+				"g05_01.png",
+				"g05_02.png",
+				"g05_03.png",
+				"g05_04.png",
+				"g05_05.png",
+				"g05_06.png",
+				"g05_07.png",
+				"g05_08.png",
+				"g05_09.png",
+				"g05_10.png",
+				"g05_11.png"
+			]
+		},
+		{
+			"group": 11,
+			"frames": [
+				"g11_00.png",
+				"g11_01.png",
+				"g11_02.png",
+				"g11_03.png",
+				"g11_04.png",
+				"g11_05.png",
+				"g11_06.png",
+				"g11_07.png",
+				"g11_08.png",
+				"g11_09.png",
+				"g11_10.png",
+				"g11_11.png",
+				"g11_12.png",
+				"g11_13.png",
+				"g11_14.png",
+				"g11_15.png",
+				"g11_16.png",
+				"g11_17.png",
+				"g11_18.png",
+				"g11_19.png",
+				"g11_20.png",
+				"g11_21.png",
+				"g11_22.png",
+				"g11_23.png",
+				"g11_24.png",
+				"g11_25.png",
+				"g11_26.png",
+				"g11_27.png",
+				"g11_28.png",
+				"g11_29.png",
+				"g11_30.png",
+				"g11_31.png",
+				"g11_32.png",
+				"g11_33.png",
+				"g11_34.png"
+			]
+		},
+		{
+			"group": 12,
+			"frames": [
+				"g12_00.png",
+				"g12_01.png",
+				"g12_02.png",
+				"g12_03.png",
+				"g12_04.png",
+				"g12_05.png",
+				"g12_06.png",
+				"g12_07.png",
+				"g12_08.png",
+				"g12_09.png",
+				"g12_10.png",
+				"g12_11.png",
+				"g12_12.png",
+				"g12_13.png",
+				"g12_14.png",
+				"g12_15.png",
+				"g12_16.png",
+				"g12_17.png",
+				"g12_18.png",
+				"g12_19.png",
+				"g12_20.png",
+				"g12_21.png",
+				"g12_22.png",
+				"g12_23.png",
+				"g12_24.png",
+				"g12_25.png",
+				"g12_26.png",
+				"g12_27.png",
+				"g12_28.png",
+				"g12_29.png",
+				"g12_30.png",
+				"g12_31.png",
+				"g12_32.png",
+				"g12_33.png",
+				"g12_34.png"
+			]
+		},
+		{
+			"group": 13,
+			"frames": [
+				"g13_00.png",
+				"g13_01.png",
+				"g13_02.png",
+				"g13_03.png",
+				"g13_04.png",
+				"g13_05.png",
+				"g13_06.png",
+				"g13_07.png",
+				"g13_08.png",
+				"g13_09.png",
+				"g13_10.png",
+				"g13_11.png",
+				"g13_12.png",
+				"g13_13.png",
+				"g13_14.png",
+				"g13_15.png",
+				"g13_16.png",
+				"g13_17.png",
+				"g13_18.png",
+				"g13_19.png",
+				"g13_20.png",
+				"g13_21.png",
+				"g13_22.png",
+				"g13_23.png",
+				"g13_24.png",
+				"g13_25.png",
+				"g13_26.png",
+				"g13_27.png",
+				"g13_28.png",
+				"g13_29.png",
+				"g13_30.png",
+				"g13_31.png",
+				"g13_32.png",
+				"g13_33.png",
+				"g13_34.png"
+			]
+		},
+		{
+			"group": 20,
+			"frames": [
+				"g20_00.png",
+				"g20_01.png"
+			]
+		},
+		{
+			"group": 21,
+			"frames": [
+				"g21_00.png",
+				"g21_01.png"
+			]
+		},
+		{
+			"group": 30,
+			"frames": [
+				"g30_00.png",
+				"g30_01.png",
+				"g30_02.png",
+				"g30_03.png",
+				"g30_04.png",
+				"g30_05.png",
+				"g30_06.png",
+				"g30_07.png",
+				"g30_08.png",
+				"g30_09.png",
+				"g30_10.png",
+				"g30_11.png",
+				"g30_12.png",
+				"g30_13.png",
+				"g30_14.png",
+				"g30_15.png",
+				"g30_16.png",
+				"g30_17.png",
+				"g30_18.png",
+				"g30_19.png",
+				"g30_20.png",
+				"g30_21.png",
+				"g30_22.png",
+				"g30_23.png",
+				"g30_24.png",
+				"g30_25.png",
+				"g30_26.png",
+				"g30_27.png",
+				"g30_28.png",
+				"g30_29.png"
+			]
+		}
+	]
+}

@@ -1,0 +1,1162 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"aomJapOeyamaBank": {
+				"name": "Mount Oe",
+				"aiValue": 18000,
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/jap/map/obj/aomJapOeyamaBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 18000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 2
+				},
+				"onGuardedMessage": "Bones and sake jars litter the mountain path, and drums and music roar from the ogre fortress on the summit, where Shuten-doji is carousing with his ogres. Will you climb?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "Shuten-doji's head rolls to the ground, teeth still clenched. Behind his throne you find the ogre-slaying sword, and the fortress storerooms are heaped with plundered gold and silver. A few beaten ogres offer to carry clubs for you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"type": "aomJapShutenDoji",
+								"amount": 1
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 2
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 2
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 2
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomJapOnikiri"
+						],
+						"resources": {
+							"gold": 3000
+						},
+						"creatures": [
+							{
+								"type": "aomJapOni",
+								"amount": 2
+							}
+						]
+					},
+					{
+						"message": "Shuten-doji's head rolls to the ground, teeth still clenched. Behind his throne you find the ogre-slaying sword, and the fortress storerooms are heaped with plundered gold and silver. A few beaten ogres offer to carry clubs for you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"type": "aomJapShutenDoji",
+								"amount": 1
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 4
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 4
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 4
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomJapOnikiri"
+						],
+						"resources": {
+							"gold": 4800
+						},
+						"creatures": [
+							{
+								"type": "aomJapOni",
+								"amount": 2
+							}
+						]
+					},
+					{
+						"message": "Shuten-doji's head rolls to the ground, teeth still clenched. Behind his throne you find the ogre-slaying sword, and the fortress storerooms are heaped with plundered gold and silver. A few beaten ogres offer to carry clubs for you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"type": "aomJapShutenDoji",
+								"amount": 1
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 6
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 6
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 6
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 6
+							}
+						],
+						"artifacts": [
+							"aomJapOnikiri",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 6000
+						},
+						"creatures": [
+							{
+								"type": "aomJapOni",
+								"amount": 3
+							}
+						]
+					},
+					{
+						"message": "Shuten-doji's head rolls to the ground, teeth still clenched. Behind his throne you find the ogre-slaying sword, and the fortress storerooms are heaped with plundered gold and silver. A few beaten ogres offer to carry clubs for you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomJapShutenDoji",
+								"amount": 1
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 8
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 8
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 8
+							},
+							{
+								"type": "aomJapOni",
+								"amount": 8
+							}
+						],
+						"artifacts": [
+							"aomJapOnikiri",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 7800
+						},
+						"creatures": [
+							{
+								"type": "aomJapOni",
+								"amount": 4
+							}
+						]
+					}
+				]
+			},
+			"aomJapKuramaBank": {
+				"name": "Mount Kurama",
+				"aiValue": 16000,
+				"sounds": {
+					"ambient": [
+						"LOOPWIND"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/jap/map/obj/aomJapKuramaBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 16000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 2
+				},
+				"onGuardedMessage": "The clack of wooden swords echoes from deep in the cedar forest, and red-faced, long-nosed tengu crowd the treetops. The Great Tengu Sojobo is teaching swordsmanship here. Will you go in?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "Sojobo folds his feather fan and, laughing, takes you as his disciple. He gives you a tengu tail feather, and a few young tengu are willing to follow you down the mountain.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"type": "aomJapSojobo",
+								"amount": 1
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 4
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 4
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 4
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomJapTenguFan"
+						],
+						"resources": {
+							"gold": 2500
+						},
+						"creatures": [
+							{
+								"type": "aomJapTengu",
+								"amount": 3
+							}
+						]
+					},
+					{
+						"message": "Sojobo folds his feather fan and, laughing, takes you as his disciple. He gives you a tengu tail feather, and a few young tengu are willing to follow you down the mountain.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"type": "aomJapSojobo",
+								"amount": 1
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 7
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 7
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 7
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 7
+							}
+						],
+						"artifacts": [
+							"aomJapTenguFan"
+						],
+						"resources": {
+							"gold": 4000
+						},
+						"creatures": [
+							{
+								"type": "aomJapTengu",
+								"amount": 4
+							}
+						]
+					},
+					{
+						"message": "Sojobo folds his feather fan and, laughing, takes you as his disciple. He gives you a tengu tail feather, and a few young tengu are willing to follow you down the mountain.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"type": "aomJapSojobo",
+								"amount": 1
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 10
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 10
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 10
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 10
+							}
+						],
+						"artifacts": [
+							"aomJapTenguFan",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 5000
+						},
+						"creatures": [
+							{
+								"type": "aomJapTengu",
+								"amount": 6
+							}
+						]
+					},
+					{
+						"message": "Sojobo folds his feather fan and, laughing, takes you as his disciple. He gives you a tengu tail feather, and a few young tengu are willing to follow you down the mountain.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomJapSojobo",
+								"amount": 1
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 13
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 13
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 13
+							},
+							{
+								"type": "aomJapTengu",
+								"amount": 13
+							}
+						],
+						"artifacts": [
+							"aomJapTenguFan",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 6500
+						},
+						"creatures": [
+							{
+								"type": "aomJapTengu",
+								"amount": 8
+							}
+						]
+					}
+				]
+			},
+			"aomJapRyuguBank": {
+				"name": "Ryugu",
+				"aiValue": 20000,
+				"sounds": {
+					"ambient": [
+						"LOOPOCEA"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/jap/map/obj/aomJapRyuguBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 20000,
+					"zoneLimit": 1,
+					"rarity": 20,
+					"mapLimit": 1
+				},
+				"onGuardedMessage": "The glow of a coral palace shines up through the waves, and giant fish and umibozu circle its gates. Otohime's treasury lies within. Will you dive?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "The sea monsters at the gate scatter, and Otohime invites you into the palace. From Ryugu's treasury she brings gifts of thanks, among them a jade-green magatama: the Yasakani Magatama.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"type": "aomJapHonengyo",
+								"amount": 2
+							},
+							{
+								"type": "aomJapHonengyo",
+								"amount": 2
+							},
+							{
+								"type": "aomJapHonengyo",
+								"amount": 2
+							},
+							{
+								"type": "aomJapUmibozu",
+								"amount": 3
+							},
+							{
+								"type": "aomJapUmibozu",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomJapMagatama"
+						],
+						"resources": {
+							"crystal": 5,
+							"gold": 2000
+						}
+					},
+					{
+						"message": "The sea monsters at the gate scatter, and Otohime invites you into the palace. From Ryugu's treasury she brings gifts of thanks, among them a jade-green magatama: the Yasakani Magatama.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"type": "aomJapHonengyo",
+								"amount": 3
+							},
+							{
+								"type": "aomJapHonengyo",
+								"amount": 3
+							},
+							{
+								"type": "aomJapHonengyo",
+								"amount": 3
+							},
+							{
+								"type": "aomJapUmibozu",
+								"amount": 6
+							},
+							{
+								"type": "aomJapUmibozu",
+								"amount": 6
+							}
+						],
+						"artifacts": [
+							"aomJapMagatama",
+							"aomJapHoderiHook"
+						],
+						"resources": {
+							"crystal": 8,
+							"gold": 3200
+						}
+					},
+					{
+						"message": "The sea monsters at the gate scatter, and Otohime invites you into the palace. From Ryugu's treasury she brings gifts of thanks, among them a jade-green magatama: the Yasakani Magatama.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"type": "aomJapHonengyo",
+								"amount": 4
+							},
+							{
+								"type": "aomJapHonengyo",
+								"amount": 4
+							},
+							{
+								"type": "aomJapHonengyo",
+								"amount": 4
+							},
+							{
+								"type": "aomJapUmibozu",
+								"amount": 8
+							},
+							{
+								"type": "aomJapUmibozu",
+								"amount": 8
+							}
+						],
+						"artifacts": [
+							"aomJapMagatama",
+							"aomJapHoderiHook",
+							"aomJapRyuguCrystal",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"crystal": 10,
+							"gold": 4000
+						}
+					},
+					{
+						"message": "The sea monsters at the gate scatter, and Otohime invites you into the palace. From Ryugu's treasury she brings gifts of thanks, among them a jade-green magatama: the Yasakani Magatama.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomJapHonengyo",
+								"amount": 5
+							},
+							{
+								"type": "aomJapHonengyo",
+								"amount": 5
+							},
+							{
+								"type": "aomJapHonengyo",
+								"amount": 5
+							},
+							{
+								"type": "aomJapUmibozu",
+								"amount": 10
+							},
+							{
+								"type": "aomJapUmibozu",
+								"amount": 10
+							}
+						],
+						"artifacts": [
+							"aomJapMagatama",
+							"aomJapHoderiHook",
+							"aomJapRyuguCrystal",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"crystal": 13,
+							"gold": 5200
+						}
+					}
+				]
+			},
+			"aomJapSesshoBank": {
+				"name": "Sessho-seki",
+				"aiValue": 20000,
+				"sounds": {
+					"ambient": [
+						"LOOPCURS"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/jap/map/obj/aomJapSesshoBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 20000,
+					"zoneLimit": 1,
+					"rarity": 20,
+					"mapLimit": 1
+				},
+				"onGuardedMessage": "A black stone stands on the moor of Nasu; every plant around it is dead, and birds flying over drop from the sky. Yuki-onna drift in the cold wind and onmoraki circle above the stone. Will you approach?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "In the mirror's light the Nine-Tailed Fox can no longer hide her true form, and she flees back into the stone as black smoke. You pick up the mirror that revealed her: the Yata Mirror.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"type": "aomJapKyubi",
+								"amount": 1
+							},
+							{
+								"type": "aomJapYukiOnna",
+								"amount": 3
+							},
+							{
+								"type": "aomJapYukiOnna",
+								"amount": 3
+							},
+							{
+								"type": "aomJapOnmoraki",
+								"amount": 2
+							},
+							{
+								"type": "aomJapOnmoraki",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomJapYataMirror"
+						],
+						"resources": {
+							"gold": 3000
+						}
+					},
+					{
+						"message": "In the mirror's light the Nine-Tailed Fox can no longer hide her true form, and she flees back into the stone as black smoke. You pick up the mirror that revealed her: the Yata Mirror.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"type": "aomJapKyubi",
+								"amount": 1
+							},
+							{
+								"type": "aomJapYukiOnna",
+								"amount": 6
+							},
+							{
+								"type": "aomJapYukiOnna",
+								"amount": 6
+							},
+							{
+								"type": "aomJapOnmoraki",
+								"amount": 3
+							},
+							{
+								"type": "aomJapOnmoraki",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomJapYataMirror"
+						],
+						"resources": {
+							"gold": 4800
+						}
+					},
+					{
+						"message": "In the mirror's light the Nine-Tailed Fox can no longer hide her true form, and she flees back into the stone as black smoke. You pick up the mirror that revealed her: the Yata Mirror.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"type": "aomJapKyubi",
+								"amount": 1
+							},
+							{
+								"type": "aomJapYukiOnna",
+								"amount": 8
+							},
+							{
+								"type": "aomJapYukiOnna",
+								"amount": 8
+							},
+							{
+								"type": "aomJapOnmoraki",
+								"amount": 4
+							},
+							{
+								"type": "aomJapOnmoraki",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomJapYataMirror",
+							"aomJapSesshoShard",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 6000
+						}
+					},
+					{
+						"message": "In the mirror's light the Nine-Tailed Fox can no longer hide her true form, and she flees back into the stone as black smoke. You pick up the mirror that revealed her: the Yata Mirror.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomJapKyubi",
+								"amount": 1
+							},
+							{
+								"type": "aomJapYukiOnna",
+								"amount": 10
+							},
+							{
+								"type": "aomJapYukiOnna",
+								"amount": 10
+							},
+							{
+								"type": "aomJapOnmoraki",
+								"amount": 5
+							},
+							{
+								"type": "aomJapOnmoraki",
+								"amount": 5
+							}
+						],
+						"artifacts": [
+							"aomJapYataMirror",
+							"aomJapSesshoShard",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 7800
+						}
+					}
+				]
+			},
+			"aomJapKatsuragiBank": {
+				"name": "Mount Katsuragi: Tsuchigumo Nest",
+				"aiValue": 17000,
+				"sounds": {
+					"ambient": [
+						"LOOPSWAM"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/jap/map/obj/aomJapKatsuragiBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 17000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 2
+				},
+				"onGuardedMessage": "Webs as tall as a man hang across the cave mouth, tangled with armor and bones. Deep inside, Magumo is spinning. Will you enter?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "Magumo's eight legs curl up and move no more. From the web you cut a wooden sword wrapped in silk, and the cave still holds the purses of travellers she devoured.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"type": "aomJapMagumo",
+								"amount": 1
+							},
+							{
+								"type": "aomJapJorogumoLady",
+								"amount": 6
+							},
+							{
+								"type": "aomJapJorogumoLady",
+								"amount": 6
+							},
+							{
+								"type": "aomJapTsuchigumo",
+								"amount": 6
+							},
+							{
+								"type": "aomJapTsuchigumo",
+								"amount": 6
+							}
+						],
+						"artifacts": [
+							"aomJapBokken"
+						],
+						"resources": {
+							"gold": 2500
+						}
+					},
+					{
+						"message": "Magumo's eight legs curl up and move no more. From the web you cut a wooden sword wrapped in silk, and the cave still holds the purses of travellers she devoured.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"type": "aomJapMagumo",
+								"amount": 1
+							},
+							{
+								"type": "aomJapJorogumoLady",
+								"amount": 10
+							},
+							{
+								"type": "aomJapJorogumoLady",
+								"amount": 10
+							},
+							{
+								"type": "aomJapTsuchigumo",
+								"amount": 10
+							},
+							{
+								"type": "aomJapTsuchigumo",
+								"amount": 10
+							}
+						],
+						"artifacts": [
+							"aomJapBokken"
+						],
+						"resources": {
+							"gold": 4000
+						}
+					},
+					{
+						"message": "Magumo's eight legs curl up and move no more. From the web you cut a wooden sword wrapped in silk, and the cave still holds the purses of travellers she devoured.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"type": "aomJapMagumo",
+								"amount": 1
+							},
+							{
+								"type": "aomJapJorogumoLady",
+								"amount": 15
+							},
+							{
+								"type": "aomJapJorogumoLady",
+								"amount": 15
+							},
+							{
+								"type": "aomJapTsuchigumo",
+								"amount": 15
+							},
+							{
+								"type": "aomJapTsuchigumo",
+								"amount": 15
+							}
+						],
+						"artifacts": [
+							"aomJapBokken",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 5000
+						}
+					},
+					{
+						"message": "Magumo's eight legs curl up and move no more. From the web you cut a wooden sword wrapped in silk, and the cave still holds the purses of travellers she devoured.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomJapMagumo",
+								"amount": 1
+							},
+							{
+								"type": "aomJapJorogumoLady",
+								"amount": 20
+							},
+							{
+								"type": "aomJapJorogumoLady",
+								"amount": 20
+							},
+							{
+								"type": "aomJapTsuchigumo",
+								"amount": 20
+							},
+							{
+								"type": "aomJapTsuchigumo",
+								"amount": 20
+							}
+						],
+						"artifacts": [
+							"aomJapBokken",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 6500
+						}
+					}
+				]
+			},
+			"aomJapHiRiverBank": {
+				"name": "Hi River",
+				"aiValue": 50000,
+				"sounds": {
+					"ambient": [
+						"LOOPHYDR"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/jap/map/obj/aomJapHiRiverBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVVV",
+							"BBBB",
+							"BBAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 50000,
+					"zoneLimit": 1,
+					"rarity": 10,
+					"mapLimit": 1
+				},
+				"onGuardedMessage": "The valley at the head of the Hi River is filled by eight serpent heads as big as hills, and the river runs blood-red. Yamata no Orochi waits here for this year's sacrifice. Will you go upstream?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "The eight heads sink into the river one after another. You cut open the serpent's tail and your blade strikes something hard: a gleaming sword, the Kusanagi. The kawataro of the river bring you the tribute the serpent had hoarded.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"type": "aomJapYamata",
+								"amount": 1
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 12
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 12
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 12
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 12
+							}
+						],
+						"artifacts": [
+							"aomJapKusanagi"
+						],
+						"resources": {
+							"gold": 5000,
+							"sulfur": 5
+						}
+					},
+					{
+						"message": "The eight heads sink into the river one after another. You cut open the serpent's tail and your blade strikes something hard: a gleaming sword, the Kusanagi. The kawataro of the river bring you the tribute the serpent had hoarded.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"type": "aomJapYamata",
+								"amount": 1
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 21
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 21
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 21
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 21
+							}
+						],
+						"artifacts": [
+							"aomJapKusanagi"
+						],
+						"resources": {
+							"gold": 8000,
+							"sulfur": 8
+						}
+					},
+					{
+						"message": "The eight heads sink into the river one after another. You cut open the serpent's tail and your blade strikes something hard: a gleaming sword, the Kusanagi. The kawataro of the river bring you the tribute the serpent had hoarded.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"type": "aomJapYamata",
+								"amount": 1
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 30
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 30
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 30
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 30
+							}
+						],
+						"artifacts": [
+							"aomJapKusanagi",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 10000,
+							"sulfur": 10
+						}
+					},
+					{
+						"message": "The eight heads sink into the river one after another. You cut open the serpent's tail and your blade strikes something hard: a gleaming sword, the Kusanagi. The kawataro of the river bring you the tribute the serpent had hoarded.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomJapYamata",
+								"amount": 1
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 39
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 39
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 39
+							},
+							{
+								"type": "aomJapKappa",
+								"amount": 39
+							}
+						],
+						"artifacts": [
+							"aomJapKusanagi",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 13000,
+							"sulfur": 13
+						}
+					}
+				]
+			}
+		}
+	}
+}

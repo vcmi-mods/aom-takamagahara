@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/jap/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomJapRlMurakumo_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomJapRlMurakumo_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomJapRlMurakumo_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomJapRlMurakumo_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomJapRlMurakumo_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomJapRlMurakumo_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomJapRlMurakumo_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomJapRlMurakumo_7.png"
+		}
+	]
+}

@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/jap/map/obj/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomJapHiRiverBank.png"
+		}
+	]
+}

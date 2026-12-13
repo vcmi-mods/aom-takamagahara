@@ -1,0 +1,47 @@
+{
+	"aom-takamagahara:aomJapYumi": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:boneHook",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShigeto": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:boneHook",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapBushi": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:boneHook",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOni": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:bonegolem",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShutenDoji": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:bonegolem",
+				"hidden": true
+			}
+		}
+	}
+}

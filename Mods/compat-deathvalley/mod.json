@@ -1,0 +1,22 @@
+{
+	"language": "english",
+	"name": "Takamagahara: skeleton transformer (Death Valley)",
+	"description": "Death Valley's Skeleton Transformer turns the Takamagahara Yumi, Shigeto archers and Bushi into Bone Hooks, and the Oni and Shuten-doji into Bone Golems. Loads only when Death Valley is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"deathvalley",
+		"aom-takamagahara"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "高天原：骷髅转换（死亡谷）",
+		"description": "死亡谷的骷髅转换把高天原的长弓兵、重藤弓手和武士变成骷髅钩手，鬼和酒吞童子变成骨巨像。死亡谷启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

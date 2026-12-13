@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/jap/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomJapOnikiri_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomJapOnikiri_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomJapOnikiri_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomJapOnikiri_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomJapOnikiri_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomJapOnikiri_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomJapOnikiri_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomJapOnikiri_7.png"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/jap/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomJapBokken_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomJapBokken_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomJapBokken_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomJapBokken_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomJapBokken_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomJapBokken_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomJapBokken_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomJapBokken_7.png"
+		}
+	]
+}

@@ -1,0 +1,298 @@
+{
+	"aomJapShinto": {
+		"name": "Kannagara",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"comboMyst": {
+					"type": "AOM_JAP_SD_MYST",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Kannagara}\n\nWorks by the hero's class:\nAmaterasu (Buke): human troops' stack XP +50%;\nTsukuyomi (Onmyoryo): moon advances at 8 Moonshadow; Hasten 1 times;\nSusanoo (Aragami): finisher at 3 Aramitama.\n(Unlearned: Amaterasu human XP +25%, moon at 8 Moonshadow,\nfinisher at 4 Aramitama.)\n\n{#F800F8|Synergies}\n{#D7D7D7|Leadership}: human troops of Samurai General rank or higher +1 Morale.\n{#D7D7D7|Mysticism}: Hasten the Moon once more each battle.\n{#002366|Yamata no Orochi}: one extra retaliation when Aramitama is full.\n{#D7D7D7|Kotodama}: each god power adds 1 Moonshadow and Aramitama each.",
+			"images": {
+				"small": "aom/jap/skills/aomJapShinto_basic_32",
+				"medium": "aom/jap/skills/aomJapShinto_basic_44",
+				"large": "aom/jap/skills/aomJapShinto_basic_82",
+				"scenarioBonus": "aom/jap/skills/aomJapShinto_basic_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_JAP_SD_LV",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"exp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Kannagara}\n\nWorks by the hero's class:\nAmaterasu (Buke): human troops' stack XP +75%;\nTsukuyomi (Onmyoryo): moon advances at 6 Moonshadow; Hasten 2 times;\nSusanoo (Aragami): finisher at 3 Aramitama, +75% damage.\n(Unlearned: Amaterasu human XP +25%, moon at 8 Moonshadow,\nfinisher at 4 Aramitama.)\n\n{#F800F8|Synergies}\n{#D7D7D7|Leadership}: human troops of Samurai General rank or higher +1 Morale.\n{#D7D7D7|Mysticism}: Hasten the Moon once more each battle.\n{#002366|Yamata no Orochi}: one extra retaliation when Aramitama is full.\n{#D7D7D7|Kotodama}: each god power adds 1 Moonshadow and Aramitama each.",
+			"images": {
+				"small": "aom/jap/skills/aomJapShinto_advanced_32",
+				"medium": "aom/jap/skills/aomJapShinto_advanced_44",
+				"large": "aom/jap/skills/aomJapShinto_advanced_82",
+				"scenarioBonus": "aom/jap/skills/aomJapShinto_advanced_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_JAP_SD_LV",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"exp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 50,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Kannagara}\n\nWorks by the hero's class:\nAmaterasu (Buke): human troops' stack XP +100%,\nhuman troops recover 2 Health each round;\nTsukuyomi (Onmyoryo): moon advances at 5 Moonshadow; Hasten 3 times;\nSusanoo (Aragami): finisher at 2 Aramitama, adds thunder, wind, tide.\nThe other two systems also work, at half effect.\n(Unlearned: Amaterasu human XP +25%, moon at 8 Moonshadow,\nfinisher at 4 Aramitama.)\n\n{#F800F8|Synergies}\n{#D7D7D7|Leadership}: human troops of Samurai General rank or higher +1 Morale.\n{#D7D7D7|Mysticism}: Hasten the Moon once more each battle.\n{#002366|Yamata no Orochi}: one extra retaliation when Aramitama is full.\n{#D7D7D7|Kotodama}: each god power adds 1 Moonshadow and Aramitama each.",
+			"images": {
+				"small": "aom/jap/skills/aomJapShinto_expert_32",
+				"medium": "aom/jap/skills/aomJapShinto_expert_44",
+				"large": "aom/jap/skills/aomJapShinto_expert_82",
+				"scenarioBonus": "aom/jap/skills/aomJapShinto_expert_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_JAP_SD_LV",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				},
+				"exp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 75,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		}
+	},
+	"aomJapKotodama": {
+		"name": "Kotodama",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"comboWis": {
+					"type": "AOM_JAP_YAN_WIS",
+					"val": 10,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "wisdom"
+						}
+					]
+				},
+				"comboAir": {
+					"type": "AOM_JAP_YAN_AIR",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAGIC_SCHOOL_SKILL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "airMagic"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Kotodama}\n\nCasts the twelve god powers at Basic (or at\nthe Elemental Magic level if higher); mana -20%;\na god power unlike the last one gets +10%.\nEach god power: +1 Moonshadow and Aramitama.\n\n{#F800F8|Synergies}\n{#D7D7D7|Wisdom}: first god power each battle +10%.\n{#D7D7D7|Air Magic}: Thunder Strike spreads one more ring.\n{#D7D7D7|Kannagara}: each god power adds 1 Moonshadow and Aramitama each.",
+			"images": {
+				"small": "aom/jap/skills/aomJapKotodama_basic_32",
+				"medium": "aom/jap/skills/aomJapKotodama_basic_44",
+				"large": "aom/jap/skills/aomJapKotodama_basic_82",
+				"scenarioBonus": "aom/jap/skills/aomJapKotodama_basic_82"
+			},
+			"effects": {
+				"school": {
+					"type": "MAGIC_SCHOOL_SKILL",
+					"subtype": "spellSchool.aomJapShinriki",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"yan": {
+					"type": "AOM_JAP_YAN",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Kotodama}\n\nCasts the twelve god powers at Advanced (or at\nthe Elemental Magic level if higher); mana -30%;\na god power unlike the last one gets +15%.\nEach god power: +1 Moonshadow and Aramitama.\n\n{#F800F8|Synergies}\n{#D7D7D7|Wisdom}: first god power each battle +10%.\n{#D7D7D7|Air Magic}: Thunder Strike spreads one more ring.\n{#D7D7D7|Kannagara}: each god power adds 1 Moonshadow and Aramitama each.",
+			"images": {
+				"small": "aom/jap/skills/aomJapKotodama_advanced_32",
+				"medium": "aom/jap/skills/aomJapKotodama_advanced_44",
+				"large": "aom/jap/skills/aomJapKotodama_advanced_82",
+				"scenarioBonus": "aom/jap/skills/aomJapKotodama_advanced_82"
+			},
+			"effects": {
+				"school": {
+					"type": "MAGIC_SCHOOL_SKILL",
+					"subtype": "spellSchool.aomJapShinriki",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"yan": {
+					"type": "AOM_JAP_YAN",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Kotodama}\n\nCasts the twelve god powers at Expert (or at\nthe Elemental Magic level if higher); mana -40%;\na god power unlike the last one gets +20%.\nEach god power: +1 Moonshadow and Aramitama.\n\n{#F800F8|Synergies}\n{#D7D7D7|Wisdom}: first god power each battle +10%.\n{#D7D7D7|Air Magic}: Thunder Strike spreads one more ring.\n{#D7D7D7|Kannagara}: each god power adds 1 Moonshadow and Aramitama each.",
+			"images": {
+				"small": "aom/jap/skills/aomJapKotodama_expert_32",
+				"medium": "aom/jap/skills/aomJapKotodama_expert_44",
+				"large": "aom/jap/skills/aomJapKotodama_expert_82",
+				"scenarioBonus": "aom/jap/skills/aomJapKotodama_expert_82"
+			},
+			"effects": {
+				"school": {
+					"type": "MAGIC_SCHOOL_SKILL",
+					"subtype": "spellSchool.aomJapShinriki",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				},
+				"yan": {
+					"type": "AOM_JAP_YAN",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	}
+}

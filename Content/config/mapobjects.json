@@ -1,0 +1,76 @@
+{
+	"aomJapShrine": {
+		"name": "Shrine",
+		"handler": "configurable",
+		"base": {
+			"sounds": {
+				"ambient": [
+					"LOOPSANC"
+				],
+				"visit": [
+					"TEMPLE"
+				]
+			}
+		},
+		"types": {
+			"aomJapShrine": {
+				"name": "Shrine",
+				"rmg": {
+					"value": 1000,
+					"rarity": 80,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/jap/map/obj/aomJapShrine.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"hill": {
+						"animation": "aom/jap/map/obj/aomJapShrine2.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"BA"
+						]
+					}
+				},
+				"visitMode": "hero",
+				"resetParameters": {
+					"weeks": 1,
+					"visitors": true
+				},
+				"description": "A small roadside shrine where a shrine maiden rings her bell to bless visitors. Each hero may pray here once a week: next battle Morale +1, Luck +1.",
+				"onVisitedMessage": "The shrine maiden says you have already drawn a fortune this week.",
+				"rewards": [
+					{
+						"message": "You clap twice at the shrine and the shrine maiden rings her bell to bless your troops. Next battle: Morale +1, Luck +1.",
+						"bonuses": [
+							{
+								"type": "MORALE",
+								"val": 1,
+								"duration": "ONE_BATTLE"
+							},
+							{
+								"type": "LUCK",
+								"val": 1,
+								"duration": "ONE_BATTLE"
+							}
+						]
+					}
+				]
+			}
+		}
+	}
+}

@@ -1,0 +1,274 @@
+{
+	"aom-aztec:aomAztAhuizDeep": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizThorn": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizotl": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizotlBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAsh": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAshBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarNight": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarSun": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarWind": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarWindBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAyotochtli": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztButterfly": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztButterflyBlade": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztButterflyStar": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztChaneque": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztChanequeIdol": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztChanequeWild": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztGiant": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztGiantBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztGiantBuilder": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMaquiz": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMaquizSmoke": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMaquizSun": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMictlan": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztOwl": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztRabbits": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztScorpion": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztSoulChain": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztSoulFire": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztSoulGuide": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTitan": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTitanEarth": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTitanSun": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTzitzimitl": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

@@ -1,0 +1,272 @@
+{
+	"aomJapAmaterasuClass": {
+		"name": "Buke",
+		"faction": "aomJapanese",
+		"affinity": "might",
+		"commander": "aomJapShinobi",
+		"primarySkills": {
+			"attack": 2,
+			"defence": 2,
+			"spellpower": 1,
+			"knowledge": 1
+		},
+		"lowLevelChance": {
+			"attack": 35,
+			"defence": 45,
+			"spellpower": 10,
+			"knowledge": 10
+		},
+		"highLevelChance": {
+			"attack": 30,
+			"defence": 30,
+			"spellpower": 20,
+			"knowledge": 20
+		},
+		"secondarySkills": {
+			"pathfinding": 4,
+			"archery": 5,
+			"logistics": 5,
+			"scouting": 4,
+			"diplomacy": 4,
+			"navigation": 8,
+			"leadership": 10,
+			"wisdom": 3,
+			"mysticism": 2,
+			"luck": 3,
+			"ballistics": 8,
+			"eagleEye": 2,
+			"necromancy": 0,
+			"estates": 6,
+			"fireMagic": 1,
+			"airMagic": 3,
+			"waterMagic": 4,
+			"earthMagic": 2,
+			"scholar": 1,
+			"tactics": 7,
+			"artillery": 5,
+			"learning": 4,
+			"offence": 7,
+			"armorer": 5,
+			"intelligence": 1,
+			"sorcery": 1,
+			"resistance": 5,
+			"firstAid": 2,
+			"aomJapShinto": 10,
+			"aomJapKotodama": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomJapanese": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/jap/heroes/amaterasu/battle.json",
+				"female": "aom/jap/heroes/amaterasu_x/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/jap/heroes/amaterasu/map.json"
+				},
+				"female": {
+					"animation": "aom/jap/heroes/amaterasu_x/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	},
+	"aomJapTsukuyomiClass": {
+		"name": "Onmyoryo",
+		"faction": "aomJapanese",
+		"affinity": "magic",
+		"commander": "aomJapShinobi",
+		"primarySkills": {
+			"attack": 0,
+			"defence": 0,
+			"spellpower": 3,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 10,
+			"defence": 10,
+			"spellpower": 50,
+			"knowledge": 30
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 2,
+			"archery": 2,
+			"logistics": 2,
+			"scouting": 2,
+			"diplomacy": 4,
+			"navigation": 4,
+			"leadership": 3,
+			"wisdom": 10,
+			"mysticism": 8,
+			"luck": 2,
+			"ballistics": 6,
+			"eagleEye": 8,
+			"necromancy": 0,
+			"estates": 5,
+			"fireMagic": 5,
+			"airMagic": 2,
+			"waterMagic": 2,
+			"earthMagic": 5,
+			"scholar": 8,
+			"tactics": 1,
+			"artillery": 1,
+			"learning": 4,
+			"offence": 1,
+			"armorer": 1,
+			"intelligence": 8,
+			"sorcery": 10,
+			"resistance": 0,
+			"firstAid": 6,
+			"aomJapShinto": 10,
+			"aomJapKotodama": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomJapanese": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/jap/heroes/tsukuyomi/battle.json",
+				"female": "aom/jap/heroes/tsukuyomi_x/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/jap/heroes/tsukuyomi/map.json"
+				},
+				"female": {
+					"animation": "aom/jap/heroes/tsukuyomi_x/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	},
+	"aomJapSusanooClass": {
+		"name": "Aragami",
+		"faction": "aomJapanese",
+		"affinity": "magic",
+		"commander": "aomJapShinobi",
+		"primarySkills": {
+			"attack": 0,
+			"defence": 2,
+			"spellpower": 1,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 10,
+			"defence": 20,
+			"spellpower": 35,
+			"knowledge": 35
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 5,
+			"archery": 5,
+			"logistics": 5,
+			"scouting": 2,
+			"diplomacy": 4,
+			"navigation": 2,
+			"leadership": 2,
+			"wisdom": 8,
+			"mysticism": 6,
+			"luck": 9,
+			"ballistics": 4,
+			"eagleEye": 7,
+			"necromancy": 0,
+			"estates": 3,
+			"fireMagic": 1,
+			"airMagic": 2,
+			"waterMagic": 4,
+			"earthMagic": 4,
+			"scholar": 8,
+			"tactics": 1,
+			"artillery": 1,
+			"learning": 4,
+			"offence": 1,
+			"armorer": 3,
+			"intelligence": 7,
+			"sorcery": 6,
+			"resistance": 1,
+			"firstAid": 7,
+			"aomJapShinto": 10,
+			"aomJapKotodama": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomJapanese": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/jap/heroes/susanoo/battle.json",
+				"female": "aom/jap/heroes/susanoo_x/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/jap/heroes/susanoo/map.json"
+				},
+				"female": {
+					"animation": "aom/jap/heroes/susanoo_x/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	}
+}

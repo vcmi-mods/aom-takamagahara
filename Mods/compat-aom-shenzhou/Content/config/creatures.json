@@ -1,0 +1,298 @@
+{
+	"aom-shenzhou:aomChiBaihu": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiwen": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiwenFire": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiwenRidge": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiyouBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiyouTitan": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiFei": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiFeiDrought": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiFeiPlague": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiHundun": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiu": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiuWealth": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiuWing": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQilin": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQilinAuspice": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQilinFlame": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQinglong": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQiongqi": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTaotie": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTaowu": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueBaihu": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueDijiang": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTruePaoxiao": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueQinglong": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueQiongqi": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueTaowu": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueXuanwu": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueZhuque": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiXingtian": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiXuanwu": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYazi": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYaziBlade": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYaziGlare": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYinglong": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYinglongRain": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYinglongThunder": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiZhuque": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

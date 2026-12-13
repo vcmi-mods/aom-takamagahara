@@ -1,0 +1,393 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"aomJapDwell1": {
+				"name": "Ashigaru Barracks",
+				"creatures": [
+					[
+						"aomJapYari"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapDwell1",
+				"sounds": {
+					"ambient": [
+						"LOOPPIKE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapDwell1.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomJapDwell2": {
+				"name": "Archery Range",
+				"creatures": [
+					[
+						"aomJapYumi"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapDwell2",
+				"sounds": {
+					"ambient": [
+						"LOOPARCH"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapDwell2.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomJapDwell3": {
+				"name": "Jorogumo Falls",
+				"creatures": [
+					[
+						"aomJapJorogumo"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapDwell3",
+				"sounds": {
+					"ambient": [
+						"LOOPSWAM"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapDwell3.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomJapDwell4": {
+				"name": "Kamaitachi Valley",
+				"creatures": [
+					[
+						"aomJapKamaitachi"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapDwell4",
+				"sounds": {
+					"ambient": [
+						"LOOPWIND"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapDwell4.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomJapDwell5": {
+				"name": "Umibozu Abyss",
+				"creatures": [
+					[
+						"aomJapUmibozu"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapDwell5",
+				"sounds": {
+					"ambient": [
+						"LOOPOCEA"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapDwell5.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomJapDwell6": {
+				"name": "Yomotsu Hirasaka",
+				"creatures": [
+					[
+						"aomJapShinigami"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapDwell6",
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapDwell6.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomJapDwell7": {
+				"name": "Asura Hall",
+				"creatures": [
+					[
+						"aomJapAsura"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapDwell7",
+				"sounds": {
+					"ambient": [
+						"LOOPFIRE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapDwell7.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomJapDwell8": {
+				"name": "Yashiori Cellar",
+				"creatures": [
+					[
+						"aomJapOrochi"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapDwell8",
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapDwell8.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomJapYokaiMountain": {
+				"name": "Yokai Mountain",
+				"creatures": [
+					[
+						"aomJapTengu"
+					],
+					[
+						"aomJapOni"
+					],
+					[
+						"aomJapRaiju"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapYokaiMountain",
+				"sounds": {
+					"ambient": [
+						"LOOPWIND"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapYokaiMountain.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomJapKappaRiver": {
+				"name": "Riverbank",
+				"creatures": [
+					[
+						"aomJapKappa"
+					],
+					[
+						"aomJapHonengyo"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapKappaRiver",
+				"sounds": {
+					"ambient": [
+						"LOOPSWAM"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapKappaRiver.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomJapOnmyoryo": {
+				"name": "Onmyoryo",
+				"creatures": [
+					[
+						"aomJapMiko"
+					],
+					[
+						"aomJapOnmyoji"
+					],
+					[
+						"aomJapWanyudo"
+					],
+					[
+						"aomJapOnmoraki"
+					],
+					[
+						"aomJapYukiOnna"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapOnmyoryo",
+				"sounds": {
+					"ambient": [
+						"LOOPCURS"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapOnmyoryo.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			}
+		}
+	}
+}

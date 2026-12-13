@@ -1,0 +1,810 @@
+{
+	"aomJapYataMirror": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "NECK",
+		"value": 12000,
+		"bonuses": {
+			"b0": {
+				"type": "MIND_IMMUNITY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"b1": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "primarySkill.knowledge"
+			}
+		},
+		"text": {
+			"name": "Yata Mirror",
+			"description": "{Yata Mirror}\n\nYour troops are immune to mind spells; Knowledge +2. Bring it into a Takamagahara town to enshrine it beneath the Sacred Tree for a permanent kingdom-wide effect (the artifact is consumed).\n\nWhen Amaterasu hid in the Rock Cave, the gods hung this mirror outside. She leaned out, thought another sun goddess had appeared, and so light returned to the world.",
+			"event": "You enter a cave. A sakaki branch is planted at its mouth with a bronze mirror hanging from it, lighting the cave like day. They say this mirror drew Amaterasu out of the Rock Cave. You take down the Yata Mirror."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapYataMirror.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapYataMirror.png",
+			"map": "aom/jap/artifacts/map/aomJapYataMirror.json"
+		}
+	},
+	"aomJapMagatama": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "MISC",
+		"value": 12000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "primarySkill.knowledge"
+			},
+			"b1": {
+				"type": "MANA_REGENERATION",
+				"val": 3
+			}
+		},
+		"text": {
+			"name": "Yasakani Magatama",
+			"description": "{Yasakani Magatama}\n\nKnowledge +3; 3 extra mana regenerated per day. Bring it into a Takamagahara town to enshrine it beneath the Sacred Tree for a permanent kingdom-wide effect (the artifact is consumed).\n\nIt hung with the Yata Mirror on the sakaki branch before the Rock Cave. Ryugu holds a pair of jewels like it: one makes the tide rise, the other makes it fall.",
+			"event": "From the other end of the sakaki branch hangs a string of crescent-shaped jewels clicking softly in the wind. You take it down; inside the jewels a tide seems to rise and fall. This is the Yasakani Magatama."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapMagatama.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapMagatama.png",
+			"map": "aom/jap/artifacts/map/aomJapMagatama.json"
+		}
+	},
+	"aomJapKusanagi": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "RIGHT_HAND",
+		"value": 15000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 4,
+				"subtype": "primarySkill.attack"
+			},
+			"b1": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"val": 50,
+				"subtype": "spellSchool.fire",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Kusanagi",
+			"description": "{Kusanagi}\n\nAttack +4; your troops take -50% Fire spell damage. Bring it into a Takamagahara town to enshrine it beneath the Sacred Tree for a permanent kingdom-wide effect (the artifact is consumed).\n\nSusanoo found this sword in the tail of Yamata no Orochi when he slew it. Later, when enemies trapped Yamato Takeru with fire in Suruga, he cut the grass with it and escaped the flames.",
+			"event": "A wildfire sweeps toward your camp on the wind. In the ashes you step on a sword; you pull it out and swing, the grass around you falls flat, and the fire passes by on either side. The sword that saved you is the Kusanagi."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapKusanagi.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapKusanagi.png",
+			"map": "aom/jap/artifacts/map/aomJapKusanagi.json"
+		}
+	},
+	"aomJapOnikiri": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "RIGHT_HAND",
+		"value": 8000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "primarySkill.attack"
+			},
+			"b1": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"subtype": "primarySkill.defence"
+			}
+		},
+		"text": {
+			"name": "Onikiri",
+			"description": "{Onikiri}\n\nAttack +3, Defense +1.\n\nThe sword with which Minamoto no Raiko cut off Shuten-doji's head on Mount Oe. Even after it fell, the ogre's head bit into Raiko's helmet.\n\nPart of the Scroll of the Night Parade.",
+			"event": "Beside the path up Mount Oe stands a small shrine holding a sword, a lock of coarse ogre hair still wound round its scabbard. The old keeper says Minamoto no Raiko's retainers left it for the next one brave enough to climb. He hands you the sword: Onikiri."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapOnikiri.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapOnikiri.png",
+			"map": "aom/jap/artifacts/map/aomJapOnikiri.json"
+		}
+	},
+	"aomJapTenguFan": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 7000,
+		"bonuses": {
+			"b0": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Tengu Tail Feather",
+			"description": "{Tengu Tail Feather}\n\nYour troops' Speed +1.\n\nThe feather fan of Sojobo, Great Tengu of Mount Kurama: one wave raises wind, a second raises fire. The boy Ushiwakamaru learned the sword from the tengu on this mountain.\n\nPart of the Scroll of the Night Parade.",
+			"event": "Lost on Mount Kurama, you lose your straw hat to a strange gust, which drops a feather fan at your feet. Someone laughs in the treetops: \"Take it, lad.\" It is the Great Tengu's Tail Feather."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapTenguFan.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapTenguFan.png",
+			"map": "aom/jap/artifacts/map/aomJapTenguFan.json"
+		}
+	},
+	"aomJapRyuguCrystal": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"subtype": "resource.crystal"
+			},
+			"b1": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"subtype": "primarySkill.knowledge"
+			}
+		},
+		"text": {
+			"name": "Crystal Ryugu",
+			"description": "{Crystal Ryugu}\n\n+1 Crystal per day; Knowledge +1.\n\nA tiny Ryugu inside a crystal ball. Urashima Taro stayed three years in Ryugu; when he came ashore, three hundred years had passed.",
+			"event": "You return to the sea a turtle that children were tormenting. The next day it crawls ashore again and sets a crystal ball in your palm; inside is a tiny palace with fish swimming before its gates. You accept the Crystal Ryugu."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRyuguCrystal.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRyuguCrystal.png",
+			"map": "aom/jap/artifacts/map/aomJapRyuguCrystal.json"
+		}
+	},
+	"aomJapHoderiHook": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "FEET",
+		"value": 3000,
+		"bonuses": {
+			"b0": {
+				"type": "MOVEMENT",
+				"val": 500,
+				"subtype": "heroMovementSea"
+			}
+		},
+		"text": {
+			"name": "Hoderi's Lost Hook",
+			"description": "{Hoderi's Lost Hook}\n\nMovement at sea +500.\n\nYamasachihiko borrowed his brother Umisachihiko's fishhook and lost it to a fish. He went down to the sea god's palace to search and found it in the throat of a sea bream.",
+			"event": "You buy a large sea bream on the shore, and when you cut it open an old fishhook falls from its throat, its point still glinting with the light of the sea god's palace. The fishermen say it is Hoderi's Lost Hook."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapHoderiHook.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapHoderiHook.png",
+			"map": "aom/jap/artifacts/map/aomJapHoderiHook.json"
+		},
+		"onlyOnWaterMap": true
+	},
+	"aomJapSesshoShard": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "MORALE",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					"CREATURES_ONLY"
+				]
+			},
+			"b1": {
+				"type": "LUCK",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Sessho-seki Shard",
+			"description": "{Sessho-seki Shard}\n\nIn battle the whole enemy army has Morale -1 and Luck -1.\n\nThe Nine-Tailed Fox was shot down on the plain of Nasu and became a poison stone that killed any bird or beast that came near. The monk Genno shattered it with his staff, and the shards flew in every direction.\n\nPart of the Scroll of the Night Parade.",
+			"event": "Black stone chips lie scattered in the grass of Nasu, and no bird ever lands near them. You wrap one in cloth, and the cloth starts smoking at once. Carefully you take away a Sessho-seki Shard."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapSesshoShard.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapSesshoShard.png",
+			"map": "aom/jap/artifacts/map/aomJapSesshoShard.json"
+		}
+	},
+	"aomJapBokken": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "LEFT_HAND",
+		"value": 4000,
+		"bonuses": {
+			"b0": {
+				"type": "CHANGES_SPELL_COST_FOR_ENEMY",
+				"val": 2
+			},
+			"b1": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"subtype": "primarySkill.defence"
+			}
+		},
+		"text": {
+			"name": "Bewildering Bokken",
+			"description": "{Bewildering Bokken}\n\nEnemy hero's spells cost 2 more mana; Defense +1.\n\nA wooden sword wrapped in paper talismans. When a strange monk, the tsuchigumo in disguise, haunted the sick Minamoto no Raiko, Raiko cut at him; the monk vanished, leaving only a trail of blood leading to Mount Katsuragi.\n\nPart of the Scroll of the Night Parade.",
+			"event": "In a small temple at the foot of Mount Katsuragi a monk hands you a wooden sword covered in talismans: the spider on the mountain is taking human form to deceive people again, so swing it at anything strange. You shoulder the Bewildering Bokken."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapBokken.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapBokken.png",
+			"map": "aom/jap/artifacts/map/aomJapBokken.json"
+		}
+	},
+	"aomJapRlNuboko": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "RIGHT_HAND",
+		"value": 7000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "primarySkill.attack"
+			},
+			"b1": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "primarySkill.defence"
+			}
+		},
+		"text": {
+			"name": "Ame-no-Nuboko",
+			"description": "{Ame-no-Nuboko}\n\nAttack +2, Defense +2.\n\nStanding on the Floating Bridge of Heaven, Izanagi and Izanami stirred the sea with this spear, and the water dripping from its tip became the first island.",
+			"event": "From a narrow bridge you look down on a sea of clouds. A jewelled spear leans on the rail, a single drop of seawater clinging to its tip. You take up the Ame-no-Nuboko."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRlNuboko.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRlNuboko.png",
+			"map": "aom/jap/artifacts/map/aomJapRlNuboko.json"
+		}
+	},
+	"aomJapRlOkuninushi": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 7000,
+		"bonuses": {
+			"b0": {
+				"type": "GENERATE_RESOURCE",
+				"val": 500,
+				"subtype": "resource.gold"
+			}
+		},
+		"text": {
+			"name": "Okuninushi's Covenant",
+			"description": "{Okuninushi's Covenant}\n\n+500 Gold per day.\n\nOkuninushi built up the Central Land of Reed Plains and later agreed to cede it to the Heavenly Grandson, asking only for a palace at Izumo as tall as the sky.",
+			"event": "A priest of Izumo Grand Shrine hands you a scroll tied with white cord: the pact Okuninushi made when he ceded the land, which a new guardian should now carry. You accept Okuninushi's Covenant."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRlOkuninushi.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRlOkuninushi.png",
+			"map": "aom/jap/artifacts/map/aomJapRlOkuninushi.json"
+		}
+	},
+	"aomJapRlHooriBow": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Hoori's Hunting Bow",
+			"description": "{Hoori's Hunting Bow}\n\nYour shooters have no range penalty.\n\nYamasachihiko Hoori was a hunter of the mountains; this is the bow he had before trading with his brother.",
+			"event": "An old bow hangs in a hunter's hut deep in the mountains; the hunter says only someone free of greed can draw it. You draw it full at once, and the hunter gives it to you: Hoori's Hunting Bow."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRlHooriBow.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRlHooriBow.png",
+			"map": "aom/jap/artifacts/map/aomJapRlHooriBow.json"
+		}
+	},
+	"aomJapRlFoxCharm": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "NECK",
+		"value": 4000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "primarySkill.spellpower"
+			}
+		},
+		"text": {
+			"name": "Nine-Tailed Fox Charm",
+			"description": "{Nine-Tailed Fox Charm}\n\nSpell Power +2.\n\nA red charm trimmed with nine white hairs. The Nine-Tailed Fox, as the beauty Tamamo-no-Mae, bewitched the retired Emperor Toba.",
+			"event": "A beautiful woman by the roadside bows gracefully to you; you blink and she is gone, leaving only a red charm trimmed with white hairs. You pick up the Nine-Tailed Fox Charm."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRlFoxCharm.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRlFoxCharm.png",
+			"map": "aom/jap/artifacts/map/aomJapRlFoxCharm.json"
+		}
+	},
+	"aomJapRlCrowRing": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "RING",
+		"value": 4000,
+		"bonuses": {
+			"b0": {
+				"type": "MOVEMENT",
+				"val": 300,
+				"subtype": "heroMovementLand"
+			},
+			"b1": {
+				"type": "SIGHT_RADIUS",
+				"val": 2
+			}
+		},
+		"text": {
+			"name": "Ring of the Little Crow",
+			"description": "{Ring of the Little Crow}\n\nLand movement +300; sight +2.\n\nThe three-legged crow Yatagarasu guided Emperor Jimmu across the mountains of Kumano.",
+			"event": "Lost in the mountains of Kumano, you find a three-legged crow landing on your shoulder. It leads you out of the valley and, before flying off, drops a black iron ring into your hand: the Ring of the Little Crow."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRlCrowRing.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRlCrowRing.png",
+			"map": "aom/jap/artifacts/map/aomJapRlCrowRing.json"
+		}
+	},
+	"aomJapRlMurakumo": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "RIGHT_HAND",
+		"value": 7000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "primarySkill.attack"
+			},
+			"b1": {
+				"type": "SPELL_DAMAGE",
+				"val": 10,
+				"subtype": "spellSchool.air"
+			}
+		},
+		"text": {
+			"name": "Ame-no-Murakumo",
+			"description": "{Ame-no-Murakumo}\n\nAttack +3; Air spell damage +10%.\n\nClouds always gathered over the serpent's heads, so while the sword lay in its tail it was called Ame-no-Murakumo, the Sword of the Gathering Clouds.",
+			"event": "You enter a valley shrouded in cloud all year round. A sword stands at the heart of the cloud. You draw it; the mist parts, then slowly gathers again above your head. You have found Ame-no-Murakumo."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRlMurakumo.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRlMurakumo.png",
+			"map": "aom/jap/artifacts/map/aomJapRlMurakumo.json"
+		}
+	},
+	"aomJapRlTawaraArrow": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "GENERAL_DAMAGE_PREMY",
+				"val": 10,
+				"limiters": [
+					"CREATURES_ONLY",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SHOOTER"
+					}
+				]
+			}
+		},
+		"text": {
+			"name": "Tawara Toda's Last Arrow",
+			"description": "{Tawara Toda's Last Arrow}\n\nYour shooters deal +10% damage.\n\nWhen Tawara Toda shot at the giant centipede, his first two arrows bounced off. On the last one he spat first, and it pierced the centipede's head.",
+			"event": "An old man at the Seta Bridge says the arrow that pierced the giant centipede has been kept in the palace of the Lake Biwa dragon god, and the dragon maiden asked him to give it to a brave traveller. He hands it to you: Tawara Toda's Last Arrow."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRlTawaraArrow.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRlTawaraArrow.png",
+			"map": "aom/jap/artifacts/map/aomJapRlTawaraArrow.json"
+		}
+	},
+	"aomJapRlOgreHelm": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "HEAD",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "primarySkill.defence"
+			}
+		},
+		"text": {
+			"name": "Ogre-Bitten Helmet",
+			"description": "{Ogre-Bitten Helmet}\n\nDefense +3.\n\nThe helmet still bears an ogre's tooth marks.",
+			"event": "In an ogre den in the mountains you find a helmet with a ring of deep tooth marks bitten into its brim; the samurai who wore it clearly did not retreat. You wipe off the bloody rust and put on the Ogre-Bitten Helmet."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRlOgreHelm.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRlOgreHelm.png",
+			"map": "aom/jap/artifacts/map/aomJapRlOgreHelm.json"
+		}
+	},
+	"aomJapRlShachi": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "MISC",
+		"value": 4000,
+		"bonuses": {
+			"b0": {
+				"type": "MORALE",
+				"val": 1
+			}
+		},
+		"text": {
+			"name": "Shachihoko",
+			"description": "{Shachihoko}\n\nMorale +1.\n\nThe golden shachihoko on the castle roof, with a tiger's head and a fish's body. It is said to spout water to protect the castle from fire.",
+			"event": "A castle has burned down. In the rubble only the golden fish from its roof is unharmed, drops of water still on its scales. The castle's old retainers entrust it to you. This is the Shachihoko."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapRlShachi.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapRlShachi.png",
+			"map": "aom/jap/artifacts/map/aomJapRlShachi.json"
+		}
+	},
+	"aomJapYaoyorozuSet": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "MISC",
+		"value": 28000,
+		"bonuses": {
+			"aomJapRlNuboko_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "primarySkill.attack"
+			},
+			"aomJapRlNuboko_b1": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "primarySkill.defence"
+			},
+			"aomJapRlOkuninushi_b0": {
+				"type": "GENERATE_RESOURCE",
+				"val": 500,
+				"subtype": "resource.gold"
+			},
+			"aomJapRlHooriBow_b0": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"aomJapRlFoxCharm_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "primarySkill.spellpower"
+			},
+			"aomJapRlCrowRing_b0": {
+				"type": "MOVEMENT",
+				"val": 300,
+				"subtype": "heroMovementLand"
+			},
+			"aomJapRlCrowRing_b1": {
+				"type": "SIGHT_RADIUS",
+				"val": 2
+			},
+			"set0": {
+				"type": "OPENING_BATTLE_SPELL",
+				"val": 3,
+				"addInfo": 3,
+				"subtype": "spell.bless"
+			},
+			"set1": {
+				"type": "OPENING_BATTLE_SPELL",
+				"val": 3,
+				"addInfo": 3,
+				"subtype": "spell.stoneSkin"
+			}
+		},
+		"components": [
+			"aomJapRlNuboko",
+			"aomJapRlOkuninushi",
+			"aomJapRlHooriBow",
+			"aomJapRlFoxCharm",
+			"aomJapRlCrowRing"
+		],
+		"fusedComponents": true,
+		"text": {
+			"name": "Eight Million Gods",
+			"description": "{Eight Million Gods}\n\nAll effects of its five parts; plus {#C5FFA5|Blessing of Eight Million Gods}: at the start of battle your whole army receives Expert Bless and Stone Skin for 3 rounds.\n\nMountains, rivers, trees, hearths and doorways: gods dwell everywhere. Bring the five relics together and all eight million gods stand guard.",
+			"event": "When the Ame-no-Nuboko, Okuninushi's covenant, Yamasachihiko's bow, the fox charm and the crow ring lie side by side, all five glow at once and the names of the gods ring in your ears one after another. You have assembled the Eight Million Gods."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapYaoyorozuSet.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapYaoyorozuSet.png",
+			"map": "aom/jap/artifacts/map/aomJapYaoyorozuSet.json"
+		}
+	},
+	"aomJapBushidoSet": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "MISC",
+		"value": 23000,
+		"bonuses": {
+			"aomJapRlMurakumo_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "primarySkill.attack"
+			},
+			"aomJapRlMurakumo_b1": {
+				"type": "SPELL_DAMAGE",
+				"val": 10,
+				"subtype": "spellSchool.air"
+			},
+			"aomJapRlTawaraArrow_b0": {
+				"type": "GENERAL_DAMAGE_PREMY",
+				"val": 10,
+				"limiters": [
+					"CREATURES_ONLY",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SHOOTER"
+					}
+				]
+			},
+			"aomJapRlOgreHelm_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "primarySkill.defence"
+			},
+			"aomJapRlShachi_b0": {
+				"type": "MORALE",
+				"val": 1
+			},
+			"set0": {
+				"type": "OPENING_BATTLE_SPELL",
+				"val": 3,
+				"addInfo": 3,
+				"subtype": "spell.bloodlust"
+			},
+			"set1": {
+				"type": "OPENING_BATTLE_SPELL",
+				"val": 3,
+				"addInfo": 3,
+				"subtype": "spell.haste"
+			}
+		},
+		"components": [
+			"aomJapRlMurakumo",
+			"aomJapRlTawaraArrow",
+			"aomJapRlOgreHelm",
+			"aomJapRlShachi"
+		],
+		"fusedComponents": true,
+		"text": {
+			"name": "Way of the Warrior",
+			"description": "{Way of the Warrior}\n\nAll effects of its four parts; plus {#C5FFA5|First Spear}: at the start of battle your whole army receives Expert Bloodlust and Haste for 3 rounds.\n\nSword, arrow, helmet and the golden shachihoko on the castle roof: a warrior's life from first battle to last stand.",
+			"event": "Ame-no-Murakumo, Tawara Toda's last arrow, the ogre-bitten helmet and the golden shachihoko are all relics of warriors who slew demons. Laying them together, you suddenly understand the road they walked. You have assembled the Way of the Warrior."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapBushidoSet.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapBushidoSet.png",
+			"map": "aom/jap/artifacts/map/aomJapBushidoSet.json"
+		}
+	},
+	"aomJapOyumiArt": {
+		"type": [
+			"HERO"
+		],
+		"warMachine": "aomJapOyumi",
+		"class": "SPECIAL",
+		"slot": "MACH1",
+		"value": 2500,
+		"text": {
+			"name": "Oyumi",
+			"description": "{Oyumi}\n\nIn battle the crossbow fires a heavy bolt at the enemy each round that pierces armor (ignores 30% of the target's Defense); damage rises with the hero's Attack. With Artillery you can aim it yourself.",
+			"event": "A great crossbow stands by the road, its winch still cocked. The ashigaru guarding it says the town smithy has just built it; you pay and haul it into your column."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapOyumiArt.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapOyumiArt.png",
+			"map": "aom/jap/aomJapOyumi/map.json"
+		}
+	},
+	"aomJapKakuremino": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "SHOULDERS",
+		"value": 5000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"subtype": "primarySkill.defence"
+			},
+			"b1": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"subtype": "damageTypeRanged",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Oni's Straw Cloak",
+			"description": "{Oni's Straw Cloak}\n\nDefense +1; ranged damage taken by your troops -10%.\n\nOne of the treasures of Onigashima: whoever wears it cannot be seen. Momotaro defeated the oni and carried it home together with the lucky mallet.\n\nPart of the Scroll of the Night Parade.",
+			"event": "An old straw raincoat hangs from a beam of a ruined shrine, its straw bleached white. You reach for it, and your fingers pass right through; even your own hand vanishes. You take down the Oni's Straw Cloak."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapKakuremino.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapKakuremino.png",
+			"map": "aom/jap/artifacts/map/aomJapKakuremino.json"
+		}
+	},
+	"aomJapHyakkiScroll": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "MISC",
+		"value": 32000,
+		"bonuses": {
+			"aomJapOnikiri_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "primarySkill.attack"
+			},
+			"aomJapOnikiri_b1": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"subtype": "primarySkill.defence"
+			},
+			"aomJapTenguFan_b0": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"aomJapSesshoShard_b0": {
+				"type": "MORALE",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					"CREATURES_ONLY"
+				]
+			},
+			"aomJapSesshoShard_b1": {
+				"type": "LUCK",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					"CREATURES_ONLY"
+				]
+			},
+			"aomJapBokken_b0": {
+				"type": "CHANGES_SPELL_COST_FOR_ENEMY",
+				"val": 2
+			},
+			"aomJapBokken_b1": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"subtype": "primarySkill.defence"
+			},
+			"aomJapKakuremino_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"subtype": "primarySkill.defence"
+			},
+			"aomJapKakuremino_b1": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"val": 10,
+				"subtype": "damageTypeRanged",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"set0": {
+				"type": "SPELL",
+				"subtype": "aomJapHyakki",
+				"val": 0,
+				"addInfo": true
+			}
+		},
+		"components": [
+			"aomJapOnikiri",
+			"aomJapTenguFan",
+			"aomJapSesshoShard",
+			"aomJapBokken",
+			"aomJapKakuremino"
+		],
+		"fusedComponents": true,
+		"text": {
+			"name": "Scroll of the Night Parade",
+			"description": "{Scroll of the Night Parade}\n\nAttack +3, Defense +4; your troops' Speed +1; all enemy troops Morale -1 and Luck -1; enemy heroes pay 2 more mana per spell; ranged damage taken by your troops -10%.\nTakamagahara heroes can also cast {#C5FFA5|Night Parade of Demons} (no spellbook needed, once per battle).\n\nCombined from Onikiri, Tengu Tail Feather, Sessho-seki Shard, Bewildering Bokken and Oni's Straw Cloak.\n(The parts are consumed when combined.)\n\nA long picture scroll: oni, tengu, foxes and earth spiders walk in a line from its head to its tail under cover of night.",
+			"event": "When the five things lie on the ground together, the Sessho-seki shard sends up a thread of black smoke and the paper charms on the wooden sword catch fire by themselves. When the smoke clears, a long picture scroll lies there: oni, tengu, foxes and earth spiders, one after another, marching out of the scroll. You have the Scroll of the Night Parade."
+		},
+		"graphics": {
+			"image": "aom/jap/artifacts/backpack/aomJapHyakkiScroll.png",
+			"scenarioBonus": "aom/jap/artifacts/bonus/aomJapHyakkiScroll.png",
+			"map": "aom/jap/artifacts/map/aomJapHyakkiScroll.json"
+		}
+	}
+}

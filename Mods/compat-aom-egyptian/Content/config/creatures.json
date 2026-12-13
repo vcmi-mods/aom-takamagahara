@@ -1,0 +1,242 @@
+{
+	"aom-egyptian:aomEgyAnubite": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAnubiteNight": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAnubiteObsidian": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvenger": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvengerBlade": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvengerFalcon": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyLeviathan": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyLeviathanBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMinion": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMummy": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMummyBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPetsuchos": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPetsuchosBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPhoenix": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorus": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorusDusk": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorusNoon": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRoc": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRocOracle": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRocStorm": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarab": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarabCrusher": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarabGold": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionCarapace": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionMan": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionVenom": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgySphinx": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgySphinxBoss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyWadjet": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyWarTurtle": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"basepath": "aom/jap/fx/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"blank.png"
+			]
+		}
+	]
+}

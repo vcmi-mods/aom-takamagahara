@@ -1,0 +1,69 @@
+{
+	"language": "english",
+	"name": "Age of Mythology: Takamagahara",
+	"description": "The Takamagahara town of Age of Mythology: Retold: 8 dwellings (the Umibozu and the Shinigami share level 5) with 24 unit forms, 3 hero classes (one each for Amaterasu, Tsukuyomi and Susanoo) and 36 heroes. Two faction skills (Kannagara: Bushido, Moon Phases and Aramitama; and Kotodama), 12 god powers and the ultimates of eleven gods. The town has the Sacred Tree (the offering of the Three Sacred Treasures) and four ages, the Main Shrine (descents, the Descent of the Heavenly Grandson), the Dojo and the Oyumi siege bow, and the grail Floating Bridge of Heaven (Eight Million Gods, the Spear of Kuniumi). Also the Shinobi commander and his Tanuki, outside units and three outside dwellings, six banks such as Shuten-doji and the Great Tengu, and two combination artifacts.\n\nCredits: the models, textures and animations of creatures, heroes, buildings and effects, as well as sounds and music, come from Age of Mythology: Retold (© Microsoft / World's Edge) and were rendered for VCMI by the author; the town screen, buildings, portraits and icons were repainted with AI (OpenArt) on top of those renders. This is a non-commercial fan-made mod, not affiliated with or endorsed by Microsoft or World's Edge.",
+	"chinese": {
+		"name": "神话时代：高天原",
+		"description": "《神话时代：重述版》里的高天原城镇：8座巢穴（海坊主和死神同为5级）、24种兵种形态，3个英雄职业（天照、月读、须佐之男各一）、36位英雄。种族技能惟神之道（武士道、月相、荒魂）和言灵，12个神力法术和十一位神的大招。城镇有御神木（三神器奉纳）和四个时代、主神神殿（降神、天孙降临）、道场拜师和铁匠铺的弩，圣杯天之浮桥（八百万神、国生之矛）。另有指挥官忍者和他召来的狸猫、城外兵和三座城外巢穴、酒吞童子和大天狗等六座宝屋、组合宝物八百万神和武者之道。\n\n素材来源：兵种、英雄、建筑和特效的模型、贴图、动作，以及音效和音乐，取自《神话时代：重述版》（Age of Mythology: Retold，© Microsoft / World's Edge），由作者渲染转换到 VCMI；城镇画面、建筑、头像和图标在这些渲染图的基础上用 AI（OpenArt）重绘。本 mod 是非商业的同人作品，与 Microsoft、World's Edge 无关，也未获其认可。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"contact": "https://github.com/vcmi-mods/aom-takamagahara",
+	"modType": "Expansion",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"changelog": {
+		"0.1.0": [
+			"First public release"
+		]
+	},
+	"creatures": [
+		"config/creatures.json",
+		"config/creatures-outside.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	],
+	"bonuses": [
+		"config/bonuses.json"
+	],
+	"spells": [
+		"config/spells.json"
+	],
+	"battleActions": [
+		"config/battleActions.json"
+	],
+	"heroClasses": [
+		"config/heroClasses.json"
+	],
+	"heroes": [
+		"config/heroes.json"
+	],
+	"spellSchools": [
+		"config/spellSchools.json"
+	],
+	"skills": [
+		"config/skills.json",
+		"config/artillery.json"
+	],
+	"factions": [
+		"config/faction.json"
+	],
+	"objects": [
+		"config/boats.json",
+		"config/dwellings.json",
+		"config/mapobjects.json",
+		"config/banks.json"
+	],
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"rumors": [
+		"config/rumors/aomJapaneseRumors.json",
+		"config/rumors.json"
+	]
+}

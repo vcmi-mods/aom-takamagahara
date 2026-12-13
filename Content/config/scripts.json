@@ -1,0 +1,403 @@
+{
+	"aomJapBurn": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapBurn",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Burning, Bleeding}\nTakes ${val} damage at the start of each round"
+	},
+	"aomJapSpear": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapSpear",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Spear Wall}\n+${val}% damage to human infantry"
+	},
+	"aomJapFirstShot": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapFirstShot",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{First Arrow}\nFirst shot of each battle +${val}% damage"
+	},
+	"aomJapBind": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapBind",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"bleed": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Silk Bind}\n${val}% after attacking: binds the target"
+	},
+	"aomJapWhirl": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapWhirl",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"bleed": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Whirling Blades}\nAfter a kill, slashes an adjacent stack"
+	},
+	"aomJapRebirth": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapRebirth",
+		"patches": [],
+		"priority": 50,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Return from Yomi}\nRises once when wiped out"
+	},
+	"aomJapFear": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapFear",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Dread Howl}\n${val}% on a hit: target loses its next turn"
+	},
+	"aomJapEnvy": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapEnvy",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"balls": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Burning Envy}\nThrows a fireball at the nearest enemy each round"
+	},
+	"aomJapHeads": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapHeads",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Eight Heads}\nRetaliations follow the number of heads"
+	},
+	"aomJapStorm": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapStorm",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Murakumo}\nEnemies around the target take ${val}% storm damage"
+	},
+	"aomJapAppear": {
+		"implements": "spellEffect",
+		"script": "spells/aomJapAppear",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": true
+		},
+		"description": "{Sudden Appearance}\nAppears among the enemy and strikes all around"
+	},
+	"aomJapSkirmish": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapSkirmish",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Mounted Archery}\nShoot-then-move turn marker (hidden)"
+	},
+	"aomJapShootThenMoveAction": {
+		"implements": "battleAction",
+		"script": "battleAction/aomJapShootThenMove",
+		"patches": [],
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		}
+	},
+	"core:meleeAttackAction": {
+		"patches": {
+			"append": "battleAction/aomJapMeleePatch"
+		}
+	},
+	"core:rangedAttackAction": {
+		"patches": {
+			"append": "battleAction/aomJapRangedPatch"
+		}
+	},
+	"aomJapHeroSpec": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapHeroSpec",
+		"patches": [],
+		"priority": 40,
+		"description": "{Hero Specialty}\nSignature specialty of a Takamagahara hero",
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			}
+		}
+	},
+	"aomJapGpTimed": {
+		"implements": "spellEffect",
+		"script": "spells/aomJapGpTimed",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomJapGpSummon": {
+		"implements": "spellEffect",
+		"script": "spells/aomJapGpSummon",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomJapGpZoneEffect": {
+		"implements": "spellEffect",
+		"script": "spells/aomJapGpZone",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomJapGpRow": {
+		"implements": "spellEffect",
+		"script": "spells/aomJapGpRow",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomJapGpBlast": {
+		"implements": "spellEffect",
+		"script": "spells/aomJapGpBlast",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomJapIsland": {
+		"implements": "spellEffect",
+		"script": "spells/aomJapIsland",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomJapGpZone": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapGpZone",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"x": {
+					"type": "number"
+				},
+				"y": {
+					"type": "number"
+				},
+				"radius": {
+					"type": "number"
+				},
+				"animation": {
+					"type": "string"
+				},
+				"left": {
+					"type": "number"
+				},
+				"ring": {
+					"type": "number"
+				},
+				"spell": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{God Power Ground}\nEach round's effect of swamps, Sacred Trees, lightning rings, typhoons and torii."
+	},
+	"aomJapGpLeave": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapGpLeave",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"left": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{God Power Summon}\nLeaves after a few rounds."
+	},
+	"aomJapShinto": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapShinto",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Kannagara}\nBushido, Moon Phases, Aramitama."
+	},
+	"aomJapUltimate": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapUltimate",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{God Ultimate}\nThe hero's ultimate, firing automatically when its moment comes."
+	},
+	"aomJapOutside": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapOutside",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Wild Unit Ability}\nLeaping Slash, Oni Rage, Drag Under, Wheel of Fire, Lightning Strike and more"
+	},
+	"aomJapPlot": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapPlot",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Bond}\nTwo descents of the same god on your side"
+	},
+	"aomJapTint": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapTint",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"aomJapHyakkiCast": {
+		"implements": "spellEffect",
+		"script": "spells/aomJapHyakki",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomJapHyakki": {
+		"implements": "battleEvent",
+		"script": "combat/aomJapHyakki",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"additionalProperties": false
+		},
+		"description": "{Night Parade of Demons}\nYokai join you one after another and leave at dawn."
+	}
+}

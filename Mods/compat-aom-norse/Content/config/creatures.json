@@ -1,0 +1,258 @@
+{
+	"aom-norse:aomNorBattleBoar": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorDraugr": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorEinheri": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFafnir": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFafnirFlame": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFafnirVenom": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFireGiant": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFrostGiant": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorGullinbursti": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorJormunElver": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorKraken": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorKrakenAbyss": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorKrakenStorm": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorMountainGiant": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorNidhogg": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorRockGiant": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTitan": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTitanGap": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTitanYmir": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTroll": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTrollCave": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTrollStone": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorValkyrie": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorValkyrieChooser": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorValkyrieShield": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWalkingWoods": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolf": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfFenrir": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfFenrirFire": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfFire": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfPack": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfPackFire": {
+		"abilities": {
+			"aomJapMyth": {
+				"type": "aom-takamagahara:AOM_JAP_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"aomJapShootThenMove": {
+		"script": "aomJapShootThenMoveAction",
+		"trigger": {
+			"type": "AOM_JAP_SKIRMISH"
+		},
+		"priority": 3,
+		"turnStatus": "keep",
+		"button": {
+			"order": 6,
+			"icon": "aom/jap/abicons/btnShootMove.png",
+			"tooltip": "Shoot, then move: shoot an enemy first, then move again this turn"
+		}
+	}
+}

@@ -1,0 +1,4342 @@
+{
+	"aomJapHeroAmaterasu": {
+		"class": "aomJapAmaterasuClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Amaterasu",
+			"biography": "The sun goddess of Takamagahara. Angered by Susanoo's outrages she hid in the Heavenly Rock Cave and the world fell dark, until the gods sang and danced before the cave and drew her out.",
+			"specialty": {
+				"name": "Ama-no-Iwato",
+				"tooltip": "Ama-no-Iwato",
+				"description": "{Ama-no-Iwato}: human troops gain +25% experience; the first time your army falls below half its health, it is cleansed of negative effects, restores hero level x 10 Health, and human troops gain +2 Attack and Defense.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroAmaterasu_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroAmaterasu_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroAmaterasu_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroAmaterasu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "estates",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "amaterasu"
+					}
+				}
+			}
+		}
+	},
+	"aomJapHeroHachiman": {
+		"class": "aomJapAmaterasuClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Hachiman",
+			"biography": "God of the bow and of fortune in war, the guardian god the warrior clans worshipped for generations. Before every campaign samurai prayed for victory at a Hachiman shrine.",
+			"specialty": {
+				"name": "Hachiman's Blessing",
+				"tooltip": "Hachiman's Blessing",
+				"description": "{Hachiman's Blessing}: your ranged troops deal +50% damage in round 1, and a stack of Samurai (hero level ÷ 4) joins the battle.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroHachiman_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroHachiman_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroHachiman_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroHachiman_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "tactics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "hachiman"
+					}
+				}
+			}
+		}
+	},
+	"aomJapHeroTakemikazuchi": {
+		"class": "aomJapAmaterasuClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Takemikazuchi",
+			"biography": "God of thunder and the sword, born from the blood on Izanagi's blade when he slew the fire god. He planted his sword point-up on the crest of a wave, sat on its tip and persuaded Okuninushi to yield the land.",
+			"specialty": {
+				"name": "Divine Slash",
+				"tooltip": "Divine Slash",
+				"description": "{Divine Slash}: in round 2 cleaves the enemy row with the most Health for hero level x 20 damage; survivors are stunned for a round.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroTakemikazuchi_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroTakemikazuchi_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroTakemikazuchi_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroTakemikazuchi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "takemikazuchi"
+					}
+				}
+			}
+		}
+	},
+	"aomJapHeroAmenouzume": {
+		"class": "aomJapAmaterasuClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Ame-no-Uzume",
+			"biography": "Goddess of dawn and the performing arts. When Amaterasu hid in the Heavenly Rock Cave she danced on an upturned tub before it; the gods roared with laughter and Amaterasu opened the door to look.",
+			"specialty": {
+				"name": "Dance at the Rock Cave",
+				"tooltip": "Dance at the Rock Cave",
+				"description": "{Dance at the Rock Cave}: the first time your side is hit by a negative spell, your whole army is cleansed and gains +2 Morale for two rounds.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroAmenouzume_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroAmenouzume_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroAmenouzume_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroAmenouzume_small.png"
+		},
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "luck",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "amenouzume"
+					}
+				}
+			}
+		}
+	},
+	"aomJapHeroYoshitsune": {
+		"class": "aomJapAmaterasuClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Minamoto no Yoshitsune",
+			"biography": "As a boy named Ushiwakamaru he learned the sword from the tengu of Mount Kurama. At the sea battle of Dan-no-ura he leapt across eight boats in a row to escape the enemy general.",
+			"specialty": {
+				"name": "Eight-Boat Leap",
+				"tooltip": "Eight-Boat Leap",
+				"description": "{Eight-Boat Leap}: your fastest melee stack counts as flying in round 1.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroYoshitsune_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroYoshitsune_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroYoshitsune_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroYoshitsune_small.png"
+		},
+		"skills": [
+			{
+				"skill": "tactics",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "yoshitsune"
+					}
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		}
+	},
+	"aomJapHeroBenkei": {
+		"class": "aomJapAmaterasuClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Musashibo Benkei",
+			"biography": "Yoshitsune's retainer, a warrior monk of boundless strength. At the battle of Koromogawa he held the bridge, pierced by countless arrows, and died on his feet without falling.",
+			"specialty": {
+				"name": "Standing Death",
+				"tooltip": "Standing Death",
+				"description": "{Standing Death}: the first time your stack with the most Health at the start of battle is wiped out, it rises with 1 creature and fights on.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroBenkei_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroBenkei_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroBenkei_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroBenkei_small.png"
+		},
+		"skills": [
+			{
+				"skill": "armorer",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "benkei"
+					}
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		}
+	},
+	"aomJapHeroTomoe": {
+		"class": "aomJapAmaterasuClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Tomoe Gozen",
+			"biography": "A woman warrior under Kiso Yoshinaka, skilled with bow and horse and a match for a thousand riders. As Yoshinaka fell she still charged into the enemy and took an enemy general's head.",
+			"specialty": {
+				"name": "Worth a Thousand",
+				"tooltip": "Worth a Thousand",
+				"description": "{Worth a Thousand}: charging troops and Yabusame Riders gain +2 Attack and +1 Speed.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroTomoe_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroTomoe_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroTomoe_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroTomoe_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"atk": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"parameters": [
+								"JOUSTING"
+							]
+						}
+					]
+				},
+				"spd": {
+					"type": "STACKS_SPEED",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"parameters": [
+								"JOUSTING"
+							]
+						}
+					]
+				},
+				"atkR": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomJapYumiRider"
+						}
+					]
+				},
+				"spdR": {
+					"type": "STACKS_SPEED",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomJapYumiRider"
+						}
+					]
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		}
+	},
+	"aomJapHeroYoichi": {
+		"class": "aomJapAmaterasuClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Nasu no Yoichi",
+			"biography": "At the battle of Yashima the Heike set up a fan on a boat's prow as a challenge. Yoichi rode into the sea and shot down the fan bobbing on the waves with one arrow, and both armies cheered.",
+			"specialty": {
+				"name": "The Fan Target",
+				"tooltip": "The Fan Target",
+				"description": "{The Fan Target}: at the start of battle an arrow strikes the enemy stack with the most Health for hero level x 15 damage.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroYoichi_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroYoichi_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroYoichi_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroYoichi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "luck",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "yoichi"
+					}
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		}
+	},
+	"aomJapHeroMasashige": {
+		"class": "aomJapAmaterasuClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Kusunoki Masashige",
+			"biography": "The famous defender of Chihaya Castle, who held off tens of thousands with a few hundred men using rolling logs, straw dummies, false soldiers and every trick there was.",
+			"specialty": {
+				"name": "Yari Ashigaru",
+				"tooltip": "Creature Bonus: Yari Ashigaru",
+				"description": "Increases the Attack and Defense of Yari Ashigaru and their upgrades by 20% for every level. Speed +1. Yari line Defense +2.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroMasashige_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroMasashige_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroMasashige_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroMasashige_small.png"
+		},
+		"skills": [
+			{
+				"skill": "armorer",
+				"level": "basic"
+			},
+			{
+				"skill": "tactics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomJapYari",
+			"bonuses": {
+				"yariDef": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomJapYari",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		}
+	},
+	"aomJapHeroHidesato": {
+		"class": "aomJapAmaterasuClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Tawara Toda",
+			"biography": "Real name Fujiwara no Hidesato. The dragon god of Lake Biwa asked him to kill a giant centipede coiled seven and a half times round a mountain; his first two arrows bounced off, and only the third, wet with his spit, pierced its head.",
+			"specialty": {
+				"name": "Archery",
+				"tooltip": "Skill Bonus: Archery",
+				"description": "Receives a 5% per level bonus to Archery skill percentage. Yumi line Attack +1.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroHidesato_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroHidesato_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroHidesato_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroHidesato_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "archery",
+			"bonuses": {
+				"yumiAtk": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomJapYumi",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		}
+	},
+	"aomJapHeroTamuramaro": {
+		"class": "aomJapAmaterasuClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Sakanoue no Tamuramaro",
+			"biography": "The shogun of the early Heian period who campaigned in the north-east and is said to have subdued the oni of Mount Suzuka. Later samurai held him up as the model warrior.",
+			"specialty": {
+				"name": "Offense",
+				"tooltip": "Skill Bonus: Offense",
+				"description": "Receives a 5% per level bonus to Offense skill percentage. Whole army Attack +1.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroTamuramaro_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroTamuramaro_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroTamuramaro_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroTamuramaro_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "offence",
+			"bonuses": {
+				"atk": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		}
+	},
+	"aomJapHeroHangaku": {
+		"class": "aomJapAmaterasuClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Hangaku Gozen",
+			"biography": "A woman general of Echigo in the early Kamakura period whose every arrow struck home when she held her castle; the enemy dared not come near, and only in the final melee was she taken.",
+			"specialty": {
+				"name": "+350 Gold",
+				"tooltip": "Resource Generation: +350 Gold/day",
+				"description": "Kingdom receives an additional 350 gold per day. Level 1 creatures in her town grow +2 per week.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroHangaku_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroHangaku_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroHangaku_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroHangaku_small.png"
+		},
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "archery",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"gold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"val": 350,
+					"valueType": "BASE_NUMBER"
+				},
+				"growth": {
+					"type": "CREATURE_GROWTH",
+					"subtype": "creatureLevel1",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_AMATERASU",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpTree": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTree",
+					"val": 25
+				},
+				"affinity_aomJapGpShogun": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpShogun",
+					"val": 25
+				},
+				"affinity_aomJapGpSlash": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSlash",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapAma": {
+					"type": "AOM_JAP_AMA",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"aomJapBushidoExp": {
+					"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						[
+							"anyOf",
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYari",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapYumi",
+								"includeUpgrades": true
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "aomJapSamurai",
+								"includeUpgrades": true
+							}
+						],
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_JAP_AMA"
+						}
+					]
+				}
+			}
+		}
+	},
+	"aomJapHeroTsukuyomi": {
+		"class": "aomJapTsukuyomiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Tsukuyomi",
+			"biography": "The moon god, born when Izanagi washed his right eye, ruler of the realm of night. In anger he slew Ukemochi, goddess of food, and Amaterasu refused to see him again; so the sun and moon were parted.",
+			"specialty": {
+				"name": "Moonlit Night",
+				"tooltip": "Moonlit Night",
+				"description": "{Moonlit Night}: from round 3 the full moon shines for two rounds; your troops have a 50% chance to strike again after an active attack.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroTsukuyomi_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroTsukuyomi_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroTsukuyomi_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroTsukuyomi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "tsukuyomi"
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"aomJapHeroInari": {
+		"class": "aomJapTsukuyomiClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Inari",
+			"biography": "God of rice and harvest, whose messengers are white foxes. Inari shrines everywhere stand behind rows of red torii and fox statues.",
+			"specialty": {
+				"name": "Kappa Swamp",
+				"tooltip": "Kappa Swamp",
+				"description": "{Kappa Swamp}: the first time enemies enter your half of the field, enemy ground troops there get -3 Speed for two rounds, and humanoid troops take hero level x 5 damage each round.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroInari_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroInari_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroInari_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroInari_small.png"
+		},
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "inari"
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"aomJapHeroOkuninushi": {
+		"class": "aomJapTsukuyomiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Okuninushi",
+			"biography": "Lord of the land of Izumo, who saved the White Hare of Inaba and passed Susanoo's trials to marry his daughter. Later he yielded the land to the Heavenly Grandson and went to rule the hidden world.",
+			"specialty": {
+				"name": "Sacred Gate",
+				"tooltip": "Sacred Gate",
+				"description": "{Sacred Gate}: the first god power your hero casts takes effect again at once (same target, no mana).\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroOkuninushi_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroOkuninushi_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroOkuninushi_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroOkuninushi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "diplomacy",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate:okuninushi",
+					"addInfo": {
+						"mode": "okuninushi"
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"protectEarth"
+		]
+	},
+	"aomJapHeroTakeminakata": {
+		"class": "aomJapTsukuyomiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Takeminakata",
+			"biography": "Son of Okuninushi, god of hunting and war at Suwa. He refused to yield the land, lost a trial of strength to Takemikazuchi, fled and settled by Lake Suwa.",
+			"specialty": {
+				"name": "Hunting Shrine",
+				"tooltip": "Hunting Shrine",
+				"description": "{Hunting Shrine}: at the start of battle a pack of wolves (2 per stack of yours) joins the fight.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroTakeminakata_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroTakeminakata_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroTakeminakata_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroTakeminakata_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "pathfinding",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "takeminakata"
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"haste"
+		]
+	},
+	"aomJapHeroTadayuki": {
+		"class": "aomJapTsukuyomiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Kamo no Tadayuki",
+			"biography": "A Heian onmyoji and the teacher of Abe no Seimei. Travelling by night he met the Night Parade of a Hundred Demons and woke the young Seimei in his carriage; Seimei saw the demons at a glance, and from then on Tadayuki taught him everything he knew.",
+			"specialty": {
+				"name": "Shikigami",
+				"tooltip": "Shikigami",
+				"description": "{Shikigami}: at the start of battle summons a stack of paper shikigami (Jorogumo, hero level ÷ 2) that vanish after the battle.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroTadayuki_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroTadayuki_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroTadayuki_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroTadayuki_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "tadayuki"
+					}
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"magicArrow"
+		]
+	},
+	"aomJapHeroDoman": {
+		"class": "aomJapTsukuyomiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Ashiya Doman",
+			"biography": "An onmyoji of Harima and Abe no Seimei's arch-rival. They fought several duels of magic, and even Seimei did not take lightly his art of turning curses back.",
+			"specialty": {
+				"name": "Curse Reversal",
+				"tooltip": "Curse Reversal",
+				"description": "{Curse Reversal}: whenever the enemy hero casts a spell, your hero regains 30% of the mana it spent.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroDoman_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroDoman_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroDoman_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroDoman_small.png"
+		},
+		"skills": [
+			{
+				"skill": "sorcery",
+				"level": "basic"
+			},
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"chan": {
+					"type": "MANA_CHANNELING",
+					"val": 30,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"curse"
+		]
+	},
+	"aomJapHeroKaguya": {
+		"class": "aomJapTsukuyomiClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Princess Kaguya",
+			"biography": "The girl a bamboo cutter found inside a shining bamboo stalk. She grew up radiant; five noble suitors failed her impossible tasks, and on the fifteenth night of the eighth month she returned to the capital on the moon.",
+			"specialty": {
+				"name": "Moon Capital",
+				"tooltip": "Moon Capital",
+				"description": "{Moon Capital}: your troops take 15% less spell damage.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroKaguya_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroKaguya_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroKaguya_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroKaguya_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "resistance",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"res": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "spellSchool.any",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"shield"
+		]
+	},
+	"aomJapHeroHimiko": {
+		"class": "aomJapTsukuyomiClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Himiko",
+			"biography": "Queen of Yamatai, who held the people in thrall with the Way of Spirits and was raised to the throne by them all. She lived in her palace, rarely seen, and her brother carried her words and governed for her.",
+			"specialty": {
+				"name": "Way of Spirits",
+				"tooltip": "Way of Spirits",
+				"description": "{Way of Spirits}: your whole army is immune to mind spells for the first 2 rounds of battle; +2 mana regenerated per day.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroHimiko_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroHimiko_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroHimiko_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroHimiko_small.png"
+		},
+		"skills": [
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "himiko"
+					}
+				},
+				"mana": {
+					"type": "MANA_REGENERATION",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"weakness"
+		]
+	},
+	"aomJapHeroKukai": {
+		"class": "aomJapTsukuyomiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Kukai",
+			"biography": "The monk who crossed the sea to Tang in search of the Law and on his return founded the Shingon school on Mount Koya; he is known as Kobo Daishi. Tales everywhere tell how springs gushed where he struck the ground with his staff.",
+			"specialty": {
+				"name": "Bless",
+				"tooltip": "Bless",
+				"description": "Casts Bless with increased effect, based on the level of the target unit (the bonus is greater when cast on weaker units). Whole army Morale +1.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroKukai_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroKukai_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroKukai_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroKukai_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "bless",
+			"bonuses": {
+				"morale": {
+					"type": "MORALE",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"aomJapHeroTakamura": {
+		"class": "aomJapTsukuyomiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Ono no Takamura",
+			"biography": "A Heian man of letters who, legend says, served at court by day and by night went down the well of Rokudo Chinno-ji into the underworld to serve as King Enma's deputy.",
+			"specialty": {
+				"name": "Shinigami",
+				"tooltip": "Creature Bonus: Shinigami",
+				"description": "Increases the Attack and Defense of Shinigami and their upgrades by 20% for every 5 levels. Speed +1. Shinigami line Health +10%.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroTakamura_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroTakamura_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroTakamura_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroTakamura_small.png"
+		},
+		"skills": [
+			{
+				"skill": "necromancy",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomJapShinigami",
+			"bonuses": {
+				"hp": {
+					"type": "STACK_HEALTH",
+					"val": 10,
+					"valueType": "PERCENT_TO_BASE",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomJapShinigami",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"slow"
+		]
+	},
+	"aomJapHeroEnnoGyoja": {
+		"class": "aomJapTsukuyomiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "En no Gyoja",
+			"biography": "Founder of Shugendo, who trained on Mount Katsuragi and commanded the two demons Zenki and Goki to fetch his water and firewood.",
+			"specialty": {
+				"name": "Shugenja",
+				"tooltip": "Knowledge +2",
+				"description": "Knowledge +2.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroEnnoGyoja_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroEnnoGyoja_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroEnnoGyoja_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroEnnoGyoja_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "pathfinding",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"know": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.knowledge",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"stoneSkin"
+		]
+	},
+	"aomJapHeroJingu": {
+		"class": "aomJapTsukuyomiClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Empress Jingu",
+			"biography": "Consort of Emperor Chuai, through whom the gods spoke. Legend says she crossed the sea to war while with child and ruled the tides with the Tide-Flowing and Tide-Ebbing Jewels.",
+			"specialty": {
+				"name": "+1 Crystal",
+				"tooltip": "Resource Generation: +1 Crystal/day",
+				"description": "Kingdom receives an additional 1 crystal per day. Level 5 creatures in her town grow +1 per week.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroJingu_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroJingu_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroJingu_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroJingu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "navigation",
+				"level": "basic"
+			},
+			{
+				"skill": "estates",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"crystal": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "crystal",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"growth": {
+					"type": "CREATURE_GROWTH",
+					"subtype": "creatureLevel5",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_TSUKUYOMI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpSwamp": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpSwamp",
+					"val": 25
+				},
+				"affinity_aomJapGpHunt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpHunt",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"aomJapHeroSusanoo": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Susanoo",
+			"biography": "God of storms and the sea, born when Izanagi washed his nose. Cast out of Takamagahara for his rampage, he came to Izumo, got the Yamata no Orochi drunk on Yashiori sake, cut off its eight heads and found the Ame-no-Murakumo sword in its tail.",
+			"specialty": {
+				"name": "Slaying the Orochi",
+				"tooltip": "Slaying the Orochi",
+				"description": "{Slaying the Orochi}: at battle start the living enemy stack with the most Health drinks Yashiori sake and is drunk for 2 rounds: no retaliation, Defense -hero level / 2 (at least 2); your myth units deal +25% damage to it.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroSusanoo_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroSusanoo_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroSusanoo_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroSusanoo_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "susanoo"
+					}
+				}
+			}
+		}
+	},
+	"aomJapHeroRaijin": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Raijin",
+			"biography": "The thunder god with a ring of taiko drums on his back; when he beats them it thunders. Folk say to cover your navel in a storm or he will steal it.",
+			"specialty": {
+				"name": "Thunder Strike",
+				"tooltip": "Thunder Strike",
+				"description": "{Thunder Strike}: in round 2, three rings of lightning fall where enemies are thickest for hero level x 6 damage (air) and stun for a round.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroRaijin_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroRaijin_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroRaijin_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroRaijin_small.png"
+		},
+		"skills": [
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "raijin"
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"lightningBolt"
+		]
+	},
+	"aomJapHeroFujin": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Fujin",
+			"biography": "The wind god with a bag of winds on his shoulders, always seen with Raijin. When he opens the bag, gales sweep the land.",
+			"specialty": {
+				"name": "Gale Strike",
+				"tooltip": "Gale Strike",
+				"description": "{Gale Strike}: the first time enemies enter your half of the field, a gale sweeps their row for hero level x 6 damage and blows ground enemies back 3 hexes.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroFujin_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroFujin_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroFujin_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroFujin_small.png"
+		},
+		"skills": [
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "pathfinding",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "fujin"
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"haste"
+		]
+	},
+	"aomJapHeroWatatsumi": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Watatsumi",
+			"biography": "The sea god who lives in the Ryugu, the palace beneath the sea. His daughter Toyotamahime married Yamasachihiko, and the Tide-Flowing and Tide-Ebbing Jewels are his treasures.",
+			"specialty": {
+				"name": "Dragon Typhoon",
+				"tooltip": "Dragon Typhoon",
+				"description": "{Dragon Typhoon}: from round 3 a typhoon spins for three rounds where enemies are thickest (radius 1, 2, 3), dealing hero level x 8 damage each round.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroWatatsumi_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroWatatsumi_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroWatatsumi_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroWatatsumi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "navigation",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapUltimate",
+					"addInfo": {
+						"mode": "watatsumi"
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"iceBolt"
+		]
+	},
+	"aomJapHeroYamatoTakeru": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Yamato Takeru",
+			"biography": "Son of Emperor Keiko. Trapped by enemy fires on a plain during his eastern campaign, he cut the grass with Ame-no-Murakumo and turned the fire back on his foes; from then on the sword was called Kusanagi, the Grass Cutter.",
+			"specialty": {
+				"name": "Kusanagi",
+				"tooltip": "Kusanagi",
+				"description": "{Kusanagi}: at the start of battle sweeps the enemy stack with the most Health and one beside it for hero level x 10 damage, burning for 2 rounds.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroYamatoTakeru_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroYamatoTakeru_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroYamatoTakeru_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroYamatoTakeru_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "fireMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "takeru"
+					}
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"fireWall"
+		]
+	},
+	"aomJapHeroOtoTachibana": {
+		"class": "aomJapSusanooClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Ototachibana",
+			"biography": "Consort of Yamato Takeru. When the sea god raised a storm during the eastern campaign, she leapt into the sea to calm it so the army could cross.",
+			"specialty": {
+				"name": "Into the Sea",
+				"tooltip": "Into the Sea",
+				"description": "{Into the Sea}: when your first stack is wiped out, the others recover 20% Health and gain +1 Morale.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroOtoTachibana_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroOtoTachibana_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroOtoTachibana_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroOtoTachibana_small.png"
+		},
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "ototachibana"
+					}
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"aomJapHeroUrashima": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Urashima Taro",
+			"biography": "A fisherman who saved a turtle and was taken as a guest to Ryugu. When he came ashore again, centuries had passed; he opened the Tamatebako Otohime gave him, and a wisp of white smoke turned him into an old man.",
+			"specialty": {
+				"name": "Tamatebako",
+				"tooltip": "Tamatebako",
+				"description": "{Tamatebako}: at the start of battle the enemy stack with the most Health gets -3 Attack and Defense and -2 Speed for 3 rounds.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroUrashima_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroUrashima_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroUrashima_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroUrashima_small.png"
+		},
+		"skills": [
+			{
+				"skill": "navigation",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "urashima"
+					}
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"slow"
+		]
+	},
+	"aomJapHeroMomotaro": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Momotaro",
+			"biography": "The boy born from a giant peach that floated down the river. With his millet dumplings he won over a dog, a monkey and a pheasant, and together they crossed the sea to Onigashima and subdued the ogres.",
+			"specialty": {
+				"name": "Dog, Monkey and Pheasant",
+				"tooltip": "Dog, Monkey and Pheasant",
+				"description": "{Dog, Monkey and Pheasant}: your myth units gain +1 Morale and +1 Luck.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroMomotaro_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroMomotaro_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroMomotaro_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroMomotaro_small.png"
+		},
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"mor": {
+					"type": "MORALE",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"parameters": [
+								"AOM_JAP_MYTH"
+							]
+						}
+					]
+				},
+				"luck": {
+					"type": "LUCK",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"parameters": [
+								"AOM_JAP_MYTH"
+							]
+						}
+					]
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"aomJapHeroIssunBoshi": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Issun-boshi",
+			"biography": "A warrior only an inch tall who sailed to the capital in a rice bowl with chopsticks for oars. He crawled into an ogre's belly and stabbed it with a needle, seized its magic mallet and, with one swing, grew to full size.",
+			"specialty": {
+				"name": "Magic Mallet",
+				"tooltip": "Magic Mallet",
+				"description": "{Magic Mallet}: your level 1-3 troops gain +2 Attack and Defense.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroIssunBoshi_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroIssunBoshi_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroIssunBoshi_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroIssunBoshi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "luck",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"atk": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_LEVEL_LIMITER",
+							"minLevel": 1,
+							"maxLevel": 4
+						}
+					]
+				},
+				"def": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.defence",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_LEVEL_LIMITER",
+							"minLevel": 1,
+							"maxLevel": 4
+						}
+					]
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"haste"
+		]
+	},
+	"aomJapHeroMichizane": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Sugawara no Michizane",
+			"biography": "A Heian-period scholar who was slandered, exiled to Dazaifu and died in bitterness. Lightning then struck the capital again and again, so people worshipped him as Tenjin, and in time he became the god of learning.",
+			"specialty": {
+				"name": "Lightning Bolt",
+				"tooltip": "Lightning Bolt",
+				"description": "Casts Lightning Bolt with increased effect, based on the level of the target unit (the bonus is greater when cast on weaker units). Air spell damage +10%.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroMichizane_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroMichizane_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroMichizane_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroMichizane_small.png"
+		},
+		"skills": [
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "lightningBolt",
+			"bonuses": {
+				"air": {
+					"type": "SPELL_DAMAGE",
+					"subtype": "spellSchool.air",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"lightningBolt"
+		]
+	},
+	"aomJapHeroYamasachi": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Yamasachihiko",
+			"biography": "Born Hoori. He lost his brother Umisachihiko's fishhook, went down to Ryugu beneath the sea to find it, married the sea god's daughter Toyotamahime and brought back the Tide-Flowing and Tide-Ebbing Jewels.",
+			"specialty": {
+				"name": "Umibozu",
+				"tooltip": "Creature Bonus: Umibozu",
+				"description": "Increases the Attack and Defense of Umibozu and their upgrades by 5% for every 20 levels. Speed +1. Umibozu line Attack +1.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroYamasachi_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroYamasachi_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroYamasachi_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroYamasachi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "navigation",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomJapUmibozu",
+			"bonuses": {
+				"umiAtk": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "primarySkill.attack",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomJapUmibozu",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"iceBolt"
+		]
+	},
+	"aomJapHeroMasakado": {
+		"class": "aomJapSusanooClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Taira no Masakado",
+			"biography": "A warlord of the Kanto who proclaimed himself the New Emperor and rose against the court. After he fell in battle his head was sent to the capital; legend says it flew back to the Kanto, where he has been worshipped as a guardian ever since.",
+			"specialty": {
+				"name": "Vengeful New Emperor",
+				"tooltip": "Skill Bonus: Mysticism; summons Wretches",
+				"description": "Receives a 5% per level bonus to Mysticism skill percentage. +2 mana regenerated per day. At the start of battle summons hero level x 2 Wretches.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroMasakado_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroMasakado_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroMasakado_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroMasakado_small.png"
+		},
+		"skills": [
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "mysticism",
+			"bonuses": {
+				"mana": {
+					"type": "MANA_REGENERATION",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				},
+				"aomJapMasakado": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapOutside",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapMasakado",
+					"addInfo": {
+						"mode": "masakado"
+					}
+				},
+				"aomJapMasakadoMark": {
+					"type": "AOM_JAP_MASAKADO",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"magicArrow"
+		]
+	},
+	"aomJapHeroToyotama": {
+		"class": "aomJapSusanooClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Toyotamahime",
+			"biography": "Daughter of the sea god Watatsumi and wife of Yamasachihiko. In childbirth she took her true form of a great sea dragon; her husband peeked, and in shame she returned to the sea.",
+			"specialty": {
+				"name": "+1 Gems",
+				"tooltip": "Resource Generation: +1 Gems/day",
+				"description": "Kingdom receives an additional 1 gems per day. Movement at sea +20%.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/jap/heroes/portrait/aomJapHeroToyotama_large.png",
+			"small": "aom/jap/heroes/portrait/aomJapHeroToyotama_small.png",
+			"specialtyLarge": "aom/jap/heroes/specialty/aomJapHeroToyotama_large.png",
+			"specialtySmall": "aom/jap/heroes/specialty/aomJapHeroToyotama_small.png"
+		},
+		"skills": [
+			{
+				"skill": "navigation",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomJapYari",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomJapYumi",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomJapJorogumo",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"gems": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gems",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"sea": {
+					"type": "MOVEMENT",
+					"subtype": "heroMovementSea",
+					"val": 20,
+					"valueType": "PERCENT_TO_ALL"
+				},
+				"aomJapGod": {
+					"type": "AOM_JAP_GOD_SUSANOO",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomJapLv": {
+					"type": "AOM_JAP_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomJapGodN": {
+					"type": "AOM_JAP_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomJapGpKusanagi": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpKusanagi",
+					"val": 25
+				},
+				"affinity_aomJapGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpThunder",
+					"val": 25
+				},
+				"affinity_aomJapGpGust": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpGust",
+					"val": 25
+				},
+				"affinity_aomJapGpTyphoon": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomJapGpTyphoon",
+					"val": 25
+				},
+				"aomJapShinto": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomJapShinto",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomJapShinto"
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	}
+}

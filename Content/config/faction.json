@@ -1,0 +1,2974 @@
+{
+	"aomJapanese": {
+		"name": "Takamagahara",
+		"description": "{Takamagahara}\nAlignment: Evil, Chaos\nNative terrain: Grass\nLocation: Oyashima - Takamagahara\nTakamagahara is the high plain of heaven where the gods dwell, sacred to the three noble children Amaterasu, Tsukuyomi and Susanoo. Ashigaru and archers hold the stone walls, while Jorogumo, Kamaitachi, Umibozu, the shinigami of Yomi, Asura and Yamata no Orochi answer the call of myth. The Sacred Tree grows with each age, veterans train at the dojo to become samurai, and the Floating Bridge of Heaven spans the sea of clouds.",
+		"alignment": "evil",
+		"nativeTerrain": [
+			"grass"
+		],
+		"creatureBackground": {
+			"120px": "aom/jap/town/crbkg120.png",
+			"130px": "aom/jap/town/crbkg130.png"
+		},
+		"puzzleMap": {
+			"prefix": "aom/jap/puzzle/",
+			"pieces": [
+				{
+					"x": 7,
+					"y": 8,
+					"index": 1
+				},
+				{
+					"x": 7,
+					"y": 55,
+					"index": 6
+				},
+				{
+					"x": 61,
+					"y": 54,
+					"index": 15
+				},
+				{
+					"x": 33,
+					"y": 8,
+					"index": 7
+				},
+				{
+					"x": 145,
+					"y": 8,
+					"index": 24
+				},
+				{
+					"x": 286,
+					"y": 31,
+					"index": 26
+				},
+				{
+					"x": 277,
+					"y": 8,
+					"index": 19
+				},
+				{
+					"x": 368,
+					"y": 13,
+					"index": 25
+				},
+				{
+					"x": 434,
+					"y": 8,
+					"index": 3
+				},
+				{
+					"x": 7,
+					"y": 72,
+					"index": 12
+				},
+				{
+					"x": 134,
+					"y": 64,
+					"index": 35
+				},
+				{
+					"x": 219,
+					"y": 58,
+					"index": 34
+				},
+				{
+					"x": 218,
+					"y": 121,
+					"index": 44
+				},
+				{
+					"x": 286,
+					"y": 87,
+					"index": 36
+				},
+				{
+					"x": 370,
+					"y": 112,
+					"index": 33
+				},
+				{
+					"x": 453,
+					"y": 20,
+					"index": 22
+				},
+				{
+					"x": 491,
+					"y": 52,
+					"index": 9
+				},
+				{
+					"x": 552,
+					"y": 72,
+					"index": 8
+				},
+				{
+					"x": 7,
+					"y": 162,
+					"index": 21
+				},
+				{
+					"x": 27,
+					"y": 132,
+					"index": 23
+				},
+				{
+					"x": 64,
+					"y": 150,
+					"index": 37
+				},
+				{
+					"x": 155,
+					"y": 196,
+					"index": 46
+				},
+				{
+					"x": 268,
+					"y": 234,
+					"index": 48
+				},
+				{
+					"x": 356,
+					"y": 189,
+					"index": 43
+				},
+				{
+					"x": 378,
+					"y": 232,
+					"index": 40
+				},
+				{
+					"x": 466,
+					"y": 189,
+					"index": 30
+				},
+				{
+					"x": 475,
+					"y": 196,
+					"index": 17
+				},
+				{
+					"x": 7,
+					"y": 257,
+					"index": 29
+				},
+				{
+					"x": 188,
+					"y": 299,
+					"index": 45
+				},
+				{
+					"x": 133,
+					"y": 252,
+					"index": 47
+				},
+				{
+					"x": 386,
+					"y": 289,
+					"index": 39
+				},
+				{
+					"x": 404,
+					"y": 259,
+					"index": 27
+				},
+				{
+					"x": 555,
+					"y": 304,
+					"index": 13
+				},
+				{
+					"x": 7,
+					"y": 297,
+					"index": 10
+				},
+				{
+					"x": 34,
+					"y": 424,
+					"index": 14
+				},
+				{
+					"x": 21,
+					"y": 282,
+					"index": 31
+				},
+				{
+					"x": 141,
+					"y": 315,
+					"index": 38
+				},
+				{
+					"x": 197,
+					"y": 347,
+					"index": 41
+				},
+				{
+					"x": 301,
+					"y": 284,
+					"index": 42
+				},
+				{
+					"x": 7,
+					"y": 455,
+					"index": 4
+				},
+				{
+					"x": 7,
+					"y": 482,
+					"index": 5
+				},
+				{
+					"x": 114,
+					"y": 464,
+					"index": 18
+				},
+				{
+					"x": 222,
+					"y": 452,
+					"index": 28
+				},
+				{
+					"x": 210,
+					"y": 498,
+					"index": 20
+				},
+				{
+					"x": 335,
+					"y": 422,
+					"index": 32
+				},
+				{
+					"x": 398,
+					"y": 435,
+					"index": 16
+				},
+				{
+					"x": 460,
+					"y": 404,
+					"index": 11
+				},
+				{
+					"x": 457,
+					"y": 449,
+					"index": 2
+				}
+			]
+		},
+		"town": {
+			"names": [
+				"Takamagahara",
+				"Ama-no-Iwato",
+				"Takachiho",
+				"Izumo",
+				"Ise",
+				"Yamato",
+				"Asuka",
+				"Naniwa",
+				"Uji",
+				"Nagato",
+				"Tsukushi",
+				"Hyuga",
+				"Awaji",
+				"Oki",
+				"Koshi",
+				"Hitachi"
+			],
+			"creatures": [
+				[
+					"aomJapYari",
+					"aomJapSakimori",
+					"aomJapBushiYari"
+				],
+				[
+					"aomJapYumi",
+					"aomJapShigeto",
+					"aomJapYumiRider"
+				],
+				[
+					"aomJapJorogumo",
+					"aomJapJorogumoLady",
+					"aomJapTsuchigumo"
+				],
+				[
+					"aomJapKamaitachi",
+					"aomJapKamaitachiGale",
+					"aomJapKamaitachiTrio"
+				],
+				[
+					"aomJapUmibozu",
+					"aomJapUmiNyudo",
+					"aomJapKuroBozu"
+				],
+				[
+					"aomJapShinigami",
+					"aomJapShinigamiRevenant",
+					"aomJapShinigamiVengeful"
+				],
+				[
+					"aomJapAsura",
+					"aomJapAsuraThree",
+					"aomJapAsuraBlaze"
+				],
+				[
+					"aomJapOrochi",
+					"aomJapOrochiKoshi",
+					"aomJapOrochiMurakumo"
+				]
+			],
+			"horde": [
+				0,
+				-1
+			],
+			"primaryResource": "sulfur",
+			"mageGuild": 5,
+			"defaultTavern": 5,
+			"moatAbility": "castleMoat",
+			"hallSlots": [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"shipyard"
+					],
+					[
+						"horde1"
+					]
+				],
+				[
+					[
+						"special1"
+					],
+					[
+						"special2"
+					],
+					[
+						"special3",
+						"special4"
+					],
+					[
+						"extraCapitol",
+						"horde2",
+						"horde2Upgr",
+						"extraTownHall",
+						"extraCityHall"
+					]
+				],
+				[
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1",
+						"dwellingUp2Lvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2",
+						"dwellingUp2Lvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3",
+						"dwellingUp2Lvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4",
+						"dwellingUp2Lvl4"
+					]
+				],
+				[
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5",
+						"dwellingUp2Lvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6",
+						"dwellingUp2Lvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7",
+						"dwellingUp2Lvl7"
+					],
+					[
+						"dwellingLvl8",
+						"dwellingUpLvl8",
+						"dwellingUp2Lvl8"
+					]
+				]
+			],
+			"buildings": {
+				"dwellingLvl1": {
+					"name": "Ashigaru Barracks",
+					"description": "The Ashigaru Barracks allows you to recruit Yari Ashigaru.",
+					"cost": {
+						"gold": 500,
+						"ore": 10
+					},
+					"requires": [
+						"fort"
+					]
+				},
+				"dwellingUpLvl1": {
+					"name": "Upg. Ashigaru Barracks",
+					"description": "The Upg. Ashigaru Barracks allows you to recruit Sakimori and Yari Samurai, and to convert between them in town.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl1"
+				},
+				"dwellingUp2Lvl1": {
+					"name": "Upg. Ashigaru Barracks",
+					"description": "The Upg. Ashigaru Barracks allows you to recruit Sakimori and Yari Samurai, and to convert between them in town.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"upgrades": "dwellingUpLvl1",
+					"mode": "auto"
+				},
+				"dwellingLvl2": {
+					"name": "Archery Range",
+					"description": "The Archery Range allows you to recruit Yumi Archers.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"dwellingUpLvl2": {
+					"name": "Upg. Archery Range",
+					"description": "The Upg. Archery Range allows you to recruit Shigeto Archers and Yabusame Riders, and to convert between them in town.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl2"
+				},
+				"dwellingUp2Lvl2": {
+					"name": "Upg. Archery Range",
+					"description": "The Upg. Archery Range allows you to recruit Shigeto Archers and Yabusame Riders, and to convert between them in town.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"upgrades": "dwellingUpLvl2",
+					"mode": "auto"
+				},
+				"dwellingLvl3": {
+					"name": "Jorogumo Falls",
+					"description": "Jorogumo Falls allows you to recruit Jorogumo.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"requires": [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
+				},
+				"dwellingUpLvl3": {
+					"name": "Upg. Jorogumo Falls",
+					"description": "Upg. Jorogumo Falls allows you to recruit Jorogumo Ladies and Tsuchigumo, and to convert between them in town.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"upgrades": "dwellingLvl3"
+				},
+				"dwellingUp2Lvl3": {
+					"name": "Upg. Jorogumo Falls",
+					"description": "Upg. Jorogumo Falls allows you to recruit Jorogumo Ladies and Tsuchigumo, and to convert between them in town.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"upgrades": "dwellingUpLvl3",
+					"mode": "auto"
+				},
+				"dwellingLvl4": {
+					"name": "Kamaitachi Valley",
+					"description": "Kamaitachi Valley allows you to recruit Kamaitachi.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"dwellingLvl3"
+						]
+					]
+				},
+				"dwellingUpLvl4": {
+					"name": "Upg. Kamaitachi Valley",
+					"description": "Upg. Kamaitachi Valley allows you to recruit Gale Kamaitachi and Kamaitachi Trios, and to convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"upgrades": "dwellingLvl4"
+				},
+				"dwellingUp2Lvl4": {
+					"name": "Upg. Kamaitachi Valley",
+					"description": "Upg. Kamaitachi Valley allows you to recruit Gale Kamaitachi and Kamaitachi Trios, and to convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"upgrades": "dwellingUpLvl4",
+					"mode": "auto"
+				},
+				"dwellingLvl5": {
+					"name": "Umibozu Abyss",
+					"description": "The Umibozu Abyss allows you to recruit Umibozu.",
+					"cost": {
+						"gold": 4500,
+						"wood": 10,
+						"ore": 10,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl5": {
+					"name": "Upg. Umibozu Abyss",
+					"description": "The Upg. Umibozu Abyss allows you to recruit Umi-nyudo and Kuro-bozu, and to convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl5"
+				},
+				"dwellingUp2Lvl5": {
+					"name": "Upg. Umibozu Abyss",
+					"description": "The Upg. Umibozu Abyss allows you to recruit Umi-nyudo and Kuro-bozu, and to convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl5",
+					"mode": "auto"
+				},
+				"dwellingLvl6": {
+					"name": "Yomotsu Hirasaka",
+					"description": "Yomotsu Hirasaka allows you to recruit Shinigami.",
+					"cost": {
+						"gold": 4500,
+						"wood": 10,
+						"ore": 10,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl6": {
+					"name": "Upg. Yomotsu Hirasaka",
+					"description": "Upg. Yomotsu Hirasaka allows you to recruit Revenant Shinigami and Vengeful Shinigami, and to convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl6"
+				},
+				"dwellingUp2Lvl6": {
+					"name": "Upg. Yomotsu Hirasaka",
+					"description": "Upg. Yomotsu Hirasaka allows you to recruit Revenant Shinigami and Vengeful Shinigami, and to convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl6",
+					"mode": "auto"
+				},
+				"dwellingLvl7": {
+					"name": "Asura Hall",
+					"description": "The Asura Hall allows you to recruit Asura.",
+					"cost": {
+						"gold": 5000,
+						"ore": 20,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"anyOf",
+							[
+								"dwellingLvl5"
+							],
+							[
+								"dwellingLvl6"
+							]
+						]
+					]
+				},
+				"dwellingUpLvl7": {
+					"name": "Upg. Asura Hall",
+					"description": "The Upg. Asura Hall allows you to recruit Three-Faced Asura and Blazing Asura, and to convert between them in town.",
+					"cost": {
+						"gold": 3000,
+						"ore": 10,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl7"
+				},
+				"dwellingUp2Lvl7": {
+					"name": "Upg. Asura Hall",
+					"description": "The Upg. Asura Hall allows you to recruit Three-Faced Asura and Blazing Asura, and to convert between them in town.",
+					"cost": {
+						"gold": 3000,
+						"ore": 10,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl7",
+					"mode": "auto"
+				},
+				"dwellingLvl8": {
+					"name": "Yashiori Cellar",
+					"description": "The Yashiori Cellar allows you to recruit Orochi.",
+					"cost": {
+						"gold": 20000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"requires": [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"dwellingLvl7"
+						]
+					]
+				},
+				"dwellingUpLvl8": {
+					"name": "Upg. Yashiori Cellar",
+					"description": "The Upg. Yashiori Cellar allows you to recruit Koshi Orochi and Murakumo Orochi, and to convert between them in town.",
+					"cost": {
+						"gold": 20000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"upgrades": "dwellingLvl8"
+				},
+				"dwellingUp2Lvl8": {
+					"name": "Upg. Yashiori Cellar",
+					"description": "The Upg. Yashiori Cellar allows you to recruit Koshi Orochi and Murakumo Orochi, and to convert between them in town.",
+					"cost": {
+						"gold": 20000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"upgrades": "dwellingUpLvl8",
+					"mode": "auto"
+				},
+				"villageHall": {
+					"name": "Village Hall",
+					"description": "The Village Hall allows you to purchase town buildings and provides 500 gold per day."
+				},
+				"townHall": {
+					"name": "Town Hall",
+					"description": "The Town Hall allows you to purchase town buildings and provides 1000 gold per day.",
+					"cost": {
+						"gold": 2500
+					},
+					"requires": [
+						"tavern"
+					]
+				},
+				"cityHall": {
+					"name": "City Hall",
+					"description": "The City Hall allows you to purchase town buildings and provides 2000 gold per day.",
+					"cost": {
+						"gold": 5000
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					]
+				},
+				"capitol": {
+					"name": "Capitol",
+					"description": "The Capitol provides 4000 gold per day.",
+					"cost": {
+						"gold": 10000
+					},
+					"requires": [
+						"castle"
+					]
+				},
+				"fort": {
+					"name": "Fort",
+					"description": "The Fort gives your town walls.",
+					"cost": {
+						"gold": 5000,
+						"wood": 20,
+						"ore": 20
+					}
+				},
+				"citadel": {
+					"name": "Citadel",
+					"description": "The Citadel increases base creature growth by 50% and strengthens the town's defenses.\nIn sieges the Takamagahara Guardian joins the defenders.",
+					"cost": {
+						"gold": 2500,
+						"ore": 5
+					}
+				},
+				"castle": {
+					"name": "Castle",
+					"description": "The Castle adds 2 more arrow towers to the town's defenses and doubles the base creature growth.",
+					"cost": {
+						"gold": 5000,
+						"wood": 10,
+						"ore": 10
+					}
+				},
+				"tavern": {
+					"name": "Tavern",
+					"description": "The Tavern raises the morale of the garrison.",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"marketplace": {
+					"name": "Marketplace",
+					"description": "The Marketplace lets you trade resources (the more marketplaces you own, the better the rates).",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"shipyard": {
+					"name": "Shipyard",
+					"description": "The Shipyard lets you build boats.",
+					"cost": {
+						"gold": 2000,
+						"wood": 20
+					}
+				},
+				"ship": {},
+				"mageGuild1": {
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					},
+					"name": "Mage Guild Level 1",
+					"description": "Visiting heroes can learn the spells in the Mage Guild."
+				},
+				"mageGuild2": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 4,
+						"sulfur": 4,
+						"crystal": 4,
+						"gems": 4
+					},
+					"name": "Mage Guild Level 2",
+					"description": "Visiting heroes can learn the spells in the Mage Guild."
+				},
+				"mageGuild3": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 6,
+						"sulfur": 6,
+						"crystal": 6,
+						"gems": 6
+					},
+					"name": "Mage Guild Level 3",
+					"description": "Visiting heroes can learn the spells in the Mage Guild."
+				},
+				"mageGuild4": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 8,
+						"sulfur": 8,
+						"crystal": 8,
+						"gems": 8
+					},
+					"name": "Mage Guild Level 4",
+					"description": "Visiting heroes can learn the spells in the Mage Guild."
+				},
+				"mageGuild5": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"name": "Mage Guild Level 5",
+					"description": "Visiting heroes can learn the spells in the Mage Guild."
+				},
+				"resourceSilo": {
+					"name": "Resource Silo",
+					"description": "The Resource Silo provides 1 extra sulfur per day.",
+					"cost": {
+						"gold": 5000,
+						"ore": 5
+					},
+					"produce": {
+						"sulfur": 1
+					},
+					"requires": [
+						"marketplace"
+					]
+				},
+				"blacksmith": {
+					"name": "Blacksmith",
+					"description": "The Blacksmith supplies your army with the Oyumi.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5
+					},
+					"warMachine": "aomJapOyumiArt"
+				},
+				"horde1": {
+					"name": "Water Wheel",
+					"description": "The Water Wheel increases the growth of Yari Ashigaru, Sakimori and Yari Samurai by 6 per week.",
+					"cost": {
+						"gold": 1000
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"extraCapitol": {
+					"name": "Sacred Tree",
+					"description": "A Takamagahara town starts in the Archaic Age, and its Sacred Tree grows with the ages. Once all buildings of an age are built, the town moves into the next age automatically.\nThe town is in the {Archaic Age}.\nThe next age is the {Classical Age}: needs Tavern, Fort, Marketplace, Ashigaru Barracks and Archery Range.",
+					"mode": "auto",
+					"cost": {},
+					"requires": [
+						"villageHall"
+					],
+					"configuration": {
+						"visitMode": "unlimited",
+						"selectMode": "selectAll",
+						"rewards": [
+							{
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomJapYataMirror"
+										}
+									]
+								},
+								"message": "You enshrine the Yata Mirror beneath the Sacred Tree; it catches the morning sun and the whole tree glows. Amaterasu's light now shines on your kingdom: Takamagahara human troops gain +25% stack XP.",
+								"playerBonuses": [
+									{
+										"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+										"val": 25,
+										"limiters": [
+											[
+												"anyOf",
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapYari"
+												},
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapSakimori"
+												},
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapBushiYari"
+												},
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapYumi"
+												},
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapShigeto"
+												},
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapYumiRider"
+												},
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapSamurai"
+												},
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapHatamoto"
+												},
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapBushi"
+												},
+												{
+													"type": "CREATURE_TYPE_LIMITER",
+													"creature": "aomJapNaginataRider"
+												}
+											]
+										],
+										"stacking": "aomJapHounouMirror"
+									},
+									{
+										"type": "AOM_JAP_HOUNOU_MIRROR",
+										"val": 1,
+										"stacking": "aomJapMarkMirror"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Three Sacred Treasures %+d",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouGrowth5"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Three Sacred Treasures %+d",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouGrowth6"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Three Sacred Treasures %+d",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouGrowth7"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomJapTenson",
+										"val": 0,
+										"addInfo": true,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouSpell"
+									}
+								],
+								"takenArtifacts": [
+									"aomJapYataMirror"
+								]
+							},
+							{
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomJapMagatama"
+										}
+									]
+								},
+								"message": "You enshrine the Yasakani Magatama beneath the Sacred Tree; it gives off moonlight in the dark. Tsukuyomi's radiance now shines on your kingdom: every battle the moon starts waxing, and you may Hasten the Moon once more.",
+								"playerBonuses": [
+									{
+										"type": "AOM_JAP_SHRINE_MOON",
+										"val": 1,
+										"valueType": "BASE_NUMBER",
+										"hidden": true,
+										"stacking": "AOM_JAP_SHRINE_MOON"
+									},
+									{
+										"type": "AOM_JAP_HOUNOU_JEWEL",
+										"val": 1,
+										"stacking": "aomJapMarkJewel"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Three Sacred Treasures %+d",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouGrowth5"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Three Sacred Treasures %+d",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouGrowth6"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Three Sacred Treasures %+d",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouGrowth7"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomJapTenson",
+										"val": 0,
+										"addInfo": true,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouSpell"
+									}
+								],
+								"takenArtifacts": [
+									"aomJapMagatama"
+								]
+							},
+							{
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomJapKusanagi"
+										}
+									]
+								},
+								"message": "You enshrine the Kusanagi beneath the Sacred Tree; wind and thunder murmur along its blade. Susanoo's Aramitama now surges through your kingdom: every battle myth units start with half Aramitama.",
+								"playerBonuses": [
+									{
+										"type": "AOM_JAP_SHRINE_ARA",
+										"val": 1,
+										"valueType": "BASE_NUMBER",
+										"hidden": true,
+										"stacking": "AOM_JAP_SHRINE_ARA"
+									},
+									{
+										"type": "AOM_JAP_HOUNOU_SWORD",
+										"val": 1,
+										"stacking": "aomJapMarkSword"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Three Sacred Treasures %+d",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouGrowth5"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Three Sacred Treasures %+d",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouGrowth6"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Three Sacred Treasures %+d",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouGrowth7"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomJapTenson",
+										"val": 0,
+										"addInfo": true,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomJapanese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_MIRROR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_JEWEL"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_JAP_HOUNOU_SWORD"
+											}
+										],
+										"stacking": "aomJapHounouSpell"
+									}
+								],
+								"takenArtifacts": [
+									"aomJapKusanagi"
+								]
+							}
+						]
+					}
+				},
+				"horde2": {
+					"name": "Classical Age",
+					"description": "Reached automatically once all of this age's buildings are built in the town.\nLevel 1-2 creature growth +2 per week.\nOpens the Dojo.\nThe next age is the {Heroic Age}: needs Town Hall, Mage Guild Level 2, Citadel, Blacksmith, Jorogumo Falls and Kamaitachi Valley.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "extraCapitol",
+					"requires": [
+						"allOf",
+						[
+							"tavern"
+						],
+						[
+							"fort"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl2"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel1",
+							"val": 2,
+							"description": "Classical Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel2",
+							"val": 2,
+							"description": "Classical Age %+d"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "The town has entered the {Classical Age}, and the Sacred Tree has grown taller.\n\nLevel 1-2 creature growth +2 per week.\nOpens the Dojo."
+							}
+						]
+					}
+				},
+				"horde2Upgr": {
+					"name": "Heroic Age",
+					"description": "Reached automatically once all of this age's buildings are built in the town.\nLevel 1-2 creature growth +3 per week, level 3-4 +1 per week.\nHuman troops gain +20% experience (counts once however many towns you hold).\nOpens the Tsukuyomi Palace and the Izumo Grand Shrine.\nThe next age is the {Mythic Age}: needs City Hall, Mage Guild Level 3, Castle, Main Shrine, Umibozu Abyss or Yomotsu Hirasaka, and Asura Hall.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "horde2",
+					"requires": [
+						"allOf",
+						[
+							"townHall"
+						],
+						[
+							"mageGuild2"
+						],
+						[
+							"citadel"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"dwellingLvl4"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel1",
+							"val": 3,
+							"description": "Heroic Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel2",
+							"val": 3,
+							"description": "Heroic Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel3",
+							"val": 1,
+							"description": "Heroic Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel4",
+							"val": 1,
+							"description": "Heroic Age %+d"
+						},
+						{
+							"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomJapHeroicAge",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYari"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapSakimori"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapBushiYari"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumi"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapShigeto"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumiRider"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapSamurai"
+									}
+								]
+							]
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "The town has entered the {Heroic Age}, and the Sacred Tree has grown taller.\n\nLevel 1-2 creature growth +3 per week, level 3-4 +1 per week.\nHuman troops gain +20% experience (counts once however many towns you hold).\nOpens the Tsukuyomi Palace and the Izumo Grand Shrine."
+							}
+						]
+					},
+					"upgradeReplacesBonuses": true
+				},
+				"extraTownHall": {
+					"name": "Mythic Age",
+					"description": "Reached automatically once all of this age's buildings are built in the town.\nLevel 1-2 creature growth +3 per week, level 3-4 +2 per week.\nHuman troops gain +20% experience (counts once however many towns you hold).\nThe next age is the {Wonder Age}: needs Capitol, Mage Guild Level 5, Dojo, Resource Silo and Yashiori Cellar.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "horde2Upgr",
+					"requires": [
+						"allOf",
+						[
+							"cityHall"
+						],
+						[
+							"mageGuild3"
+						],
+						[
+							"castle"
+						],
+						[
+							"special1"
+						],
+						[
+							"anyOf",
+							[
+								"dwellingLvl5"
+							],
+							[
+								"dwellingLvl6"
+							]
+						],
+						[
+							"dwellingLvl7"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel1",
+							"val": 3,
+							"description": "Mythic Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel2",
+							"val": 3,
+							"description": "Mythic Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel3",
+							"val": 2,
+							"description": "Mythic Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel4",
+							"val": 2,
+							"description": "Mythic Age %+d"
+						},
+						{
+							"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomJapHeroicAge",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYari"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapSakimori"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapBushiYari"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumi"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapShigeto"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumiRider"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapSamurai"
+									}
+								]
+							]
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "The town has entered the {Mythic Age}, and the Sacred Tree has grown taller.\n\nLevel 1-2 creature growth +3 per week, level 3-4 +2 per week.\nHuman troops gain +20% experience (counts once however many towns you hold)."
+							}
+						]
+					},
+					"upgradeReplacesBonuses": true
+				},
+				"extraCityHall": {
+					"name": "Wonder Age",
+					"description": "Reached automatically once all of this age's buildings are built in the town.\nLevel 1-2 creature growth +3 per week, level 3-4 +2 per week, the two level 5 dwellings +1 per week.\nHuman troops gain +20% experience (counts once however many towns you hold).\nDefending troops +10% Health.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "extraTownHall",
+					"requires": [
+						"allOf",
+						[
+							"capitol"
+						],
+						[
+							"mageGuild5"
+						],
+						[
+							"special2"
+						],
+						[
+							"resourceSilo"
+						],
+						[
+							"dwellingLvl8"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel1",
+							"val": 3,
+							"description": "Wonder Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel2",
+							"val": 3,
+							"description": "Wonder Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel3",
+							"val": 2,
+							"description": "Wonder Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel4",
+							"val": 2,
+							"description": "Wonder Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel5",
+							"val": 1,
+							"description": "Wonder Age %+d"
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel6",
+							"val": 1,
+							"description": "Wonder Age %+d"
+						},
+						{
+							"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomJapHeroicAge",
+							"limiters": [
+								[
+									"anyOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYari"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapSakimori"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapBushiYari"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumi"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapShigeto"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumiRider"
+									},
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapSamurai"
+									}
+								]
+							]
+						},
+						{
+							"type": "STACK_HEALTH",
+							"val": 10,
+							"valueType": "PERCENT_TO_BASE"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "The town has entered the {Wonder Age}, and the Sacred Tree has grown taller.\n\nLevel 1-2 creature growth +3 per week, level 3-4 +2 per week, the two level 5 dwellings +1 per week.\nHuman troops gain +20% experience (counts once however many towns you hold).\nDefending troops +10% Health."
+							}
+						]
+					},
+					"upgradeReplacesBonuses": true
+				},
+				"special1": {
+					"name": "Main Shrine",
+					"description": "The Main Shrine blesses each visiting hero once by the god they serve (click the Main Shrine in town; once per hero):\nAmaterasu heroes Attack +1, Tsukuyomi heroes Knowledge +1, Susanoo heroes Spell Power +1, other heroes Attack +1.\nOffering of the Sacred Treasures: a hero carrying one of the three treasures into town enshrines it beneath the Sacred Tree (the treasure stays in the shrine), and the kingdom gains for good: Yata Mirror - Takamagahara human troops gain +25% stack XP; Yasakani Magatama - every battle the moon starts waxing, and Hasten the Moon once more; Kusanagi - every battle myth units start with half Aramitama. With all three enshrined, level 5-7 dwellings in Takamagahara towns produce +1 per week, and Takamagahara heroes learn {Descent of the Heavenly Grandson}.\nDescent: with a hero in town, veterans of experience level 5 can be raised into hero units in the upgrade window for twice the difference in cost, by the god of the hero leading them:\nYari line: Minamoto no Raiko (Amaterasu), Kuzunoha (Tsukuyomi), Kushinadahime (Susanoo);\nYumi line: Sakata no Kintoki (Amaterasu), Abe no Seimei (Tsukuyomi), Susanoo (Susanoo).\nThe two of one god fighting together share a bond: Four Guardians, Child of the Fox, Yashiori Sake.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"mageGuild1"
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"selectMode": "selectFirst",
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomJapAmaterasuClass"
+									]
+								},
+								"message": "You clap your hands in prayer before Amaterasu's statue, and her light gleams on your blade. (Attack +1, once per hero)",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "attack",
+										"val": 1,
+										"duration": "PERMANENT",
+										"stacking": "aomJapTempleBless"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomJapTsukuyomiClass"
+									]
+								},
+								"message": "You clap your hands in prayer before Tsukuyomi's statue, and his pale light clears your mind. (Knowledge +1, once per hero)",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "knowledge",
+										"val": 1,
+										"duration": "PERMANENT",
+										"stacking": "aomJapTempleBless"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomJapSusanooClass"
+									]
+								},
+								"message": "You clap your hands in prayer before Susanoo's statue, and his wild spirit surges in your breast. (Spell Power +1, once per hero)",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "spellpower",
+										"val": 1,
+										"duration": "PERMANENT",
+										"stacking": "aomJapTempleBless"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"noneOf": [
+										{
+											"heroClasses": [
+												"aomJapAmaterasuClass",
+												"aomJapTsukuyomiClass",
+												"aomJapSusanooClass"
+											]
+										}
+									]
+								},
+								"message": "The statues of the Three Noble Children look down on you in silence, and the clear breeze before them lifts your spirits. (Attack +1, once per hero)",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "attack",
+										"val": 1,
+										"duration": "PERMANENT",
+										"stacking": "aomJapTempleBless"
+									}
+								]
+							}
+						]
+					},
+					"manualHeroVisit": true,
+					"bonuses": [
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomJapKagemasa",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYari",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_JAP_GOD_AMATERASU"
+									}
+								]
+							],
+							"description": "{Descent}\nCan be raised into a descent in the upgrade window of a town with a Main Shrine."
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomJapAzusa",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYari",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_JAP_GOD_TSUKUYOMI"
+									}
+								]
+							],
+							"description": "{Descent}\nCan be raised into a descent in the upgrade window of a town with a Main Shrine."
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomJapYasuko",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYari",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_JAP_GOD_SUSANOO"
+									}
+								]
+							],
+							"description": "{Descent}\nCan be raised into a descent in the upgrade window of a town with a Main Shrine."
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomJapAkari",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumi",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_JAP_GOD_AMATERASU"
+									}
+								]
+							],
+							"description": "{Descent}\nCan be raised into a descent in the upgrade window of a town with a Main Shrine."
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomJapSeimei",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumi",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_JAP_GOD_TSUKUYOMI"
+									}
+								]
+							],
+							"description": "{Descent}\nCan be raised into a descent in the upgrade window of a town with a Main Shrine."
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomJapSusanoo",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumi",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_JAP_GOD_SUSANOO"
+									}
+								]
+							],
+							"description": "{Descent}\nCan be raised into a descent in the upgrade window of a town with a Main Shrine."
+						}
+					]
+				},
+				"special2": {
+					"name": "Dojo",
+					"description": "Training: while a hero is in town, veterans whose stack XP has reached Kachi (rank 2) or higher can train into heroic forms in the upgrade window, paying the difference in cost: the Yari line becomes Samurai (rank 5 Karo or higher may also become Hatamoto), Yumi and Shigeto Archers become Bushi, and Yabusame Riders become Naginata Riders.",
+					"cost": {
+						"gold": 2500,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"horde2"
+					],
+					"bonuses": [
+						{
+							"type": "SPECIAL_UPGRADE",
+							"addInfo": "aomJapSamurai",
+							"propagator": "TOWN_AND_VISITOR",
+							"description": "{Training}\nCan train into Samurai in the upgrade window of a town with a Dojo.",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYari",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 2
+									}
+								]
+							]
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"addInfo": "aomJapHatamoto",
+							"propagator": "TOWN_AND_VISITOR",
+							"description": "{Training}\nCan train into Hatamoto in the upgrade window of a town with a Dojo.",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYari",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									}
+								]
+							]
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"addInfo": "aomJapBushi",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									[
+										"anyOf",
+										{
+											"type": "CREATURE_TYPE_LIMITER",
+											"creature": "aomJapYumi"
+										},
+										{
+											"type": "CREATURE_TYPE_LIMITER",
+											"creature": "aomJapShigeto"
+										}
+									],
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 2
+									}
+								]
+							],
+							"description": "{Training}\nCan train into Bushi in the upgrade window of a town with a Dojo."
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"addInfo": "aomJapNaginataRider",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomJapYumiRider"
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 2
+									}
+								]
+							],
+							"description": "{Training}\nCan train into Naginata Riders in the upgrade window of a town with a Dojo."
+						}
+					]
+				},
+				"special3": {
+					"name": "Tsukuyomi Palace",
+					"description": "A Tsukuyomi hero visiting for the first time each week is blessed by Tsukuyomi: in the next battle the moon starts at waxing, with one more Hasten the Moon.",
+					"cost": {
+						"gold": 3000,
+						"mercury": 5
+					},
+					"requires": [
+						"horde2Upgr"
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"resetParameters": {
+							"days": 7,
+							"visitors": true,
+							"rewards": false
+						},
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomJapTsukuyomiClass"
+									]
+								},
+								"message": "A bright moon lies on the pond as the priest prays for you. In your next battle the moon starts at waxing, with one more Hasten the Moon.",
+								"bonuses": [
+									{
+										"type": "AOM_JAP_SHRINE_MOON",
+										"val": 1,
+										"valueType": "BASE_NUMBER",
+										"hidden": true,
+										"duration": "ONE_BATTLE",
+										"stacking": "AOM_JAP_SHRINE_MOON"
+									}
+								]
+							},
+							{
+								"message": "The Tsukuyomi Palace is silent; the priest prays only for heroes who serve its god."
+							}
+						]
+					}
+				},
+				"special4": {
+					"name": "Izumo Grand Shrine",
+					"description": "A Susanoo hero visiting for the first time each week is blessed by the god of Izumo: in the next battle myth units start with their Aramitama half full.",
+					"cost": {
+						"gold": 3000,
+						"sulfur": 5
+					},
+					"requires": [
+						"horde2Upgr"
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"resetParameters": {
+							"days": 7,
+							"visitors": true,
+							"rewards": false
+						},
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomJapSusanooClass"
+									]
+								},
+								"message": "Beneath the great shimenawa rope the priest beats the taiko and prays for you. In your next battle myth units start with their Aramitama half full.",
+								"bonuses": [
+									{
+										"type": "AOM_JAP_SHRINE_ARA",
+										"val": 1,
+										"valueType": "BASE_NUMBER",
+										"hidden": true,
+										"duration": "ONE_BATTLE",
+										"stacking": "AOM_JAP_SHRINE_ARA"
+									}
+								]
+							},
+							{
+								"message": "The Izumo Grand Shrine is silent; the priest prays only for heroes who serve its god."
+							}
+						]
+					}
+				},
+				"grail": {
+					"name": "Floating Bridge of Heaven",
+					"description": "The Floating Bridge of Heaven adds 5000 gold per day to the town's income and increases creature growth by 50%.\nEight Million Gods: besides their own god's system, all your Takamagahara heroes run the other two at half strength (as with Expert Kannagara).\nHeroes of Takamagahara classes who visit learn the {Spear of Kuniumi}: it raises an island on the battlefield to block the enemy and gives your whole army +3 Defense.",
+					"bonuses": [
+						{
+							"type": "AOM_JAP_GRAIL",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "AOM_JAP_GODN"
+								}
+							],
+							"stacking": "aomJapGrail"
+						}
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomJapAmaterasuClass",
+										"aomJapTsukuyomiClass",
+										"aomJapSusanooClass"
+									]
+								},
+								"message": "You step onto the Floating Bridge of Heaven above a churning sea of clouds. A priest at the bridgehead tells how Izanagi and Izanami stirred the sea with the Ame-no-Nuboko and made islands from the dripping brine, and you memorize the prayer. (Learns Spear of Kuniumi)",
+								"bonuses": [
+									{
+										"type": "SPELL",
+										"subtype": "aomJapKuniumi",
+										"val": 0,
+										"duration": "PERMANENT"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"noneOf": [
+										{
+											"heroClasses": [
+												"aomJapAmaterasuClass",
+												"aomJapTsukuyomiClass",
+												"aomJapSusanooClass"
+											]
+										}
+									]
+								},
+								"message": "The Floating Bridge of Heaven spans only for heroes who serve the gods of Takamagahara."
+							}
+						]
+					}
+				}
+			},
+			"guildSpells": {
+				"summonBoat": 4,
+				"scuttleBoat": 5,
+				"visions": 2,
+				"viewEarth": 3,
+				"disguise": 2,
+				"viewAir": 3,
+				"fly": 11,
+				"waterWalk": 10,
+				"dimensionDoor": 11,
+				"townPortal": 10,
+				"quicksand": 5,
+				"landMine": 8,
+				"forceField": 5,
+				"fireWall": 4,
+				"earthquake": 5,
+				"magicArrow": 30,
+				"iceBolt": 35,
+				"lightningBolt": 19,
+				"implosion": 10,
+				"chainLightning": 10,
+				"frostRing": 16,
+				"fireball": 8,
+				"inferno": 5,
+				"meteorShower": 10,
+				"destroyUndead": 9,
+				"shield": 6,
+				"airShield": 7,
+				"fireShield": 5,
+				"protectAir": 2,
+				"protectFire": 3,
+				"protectWater": 3,
+				"protectEarth": 4,
+				"antiMagic": 9,
+				"dispel": 10,
+				"magicMirror": 10,
+				"cure": 8,
+				"resurrection": 10,
+				"bless": 7,
+				"curse": 1,
+				"precision": 5,
+				"weakness": 2,
+				"stoneSkin": 7,
+				"disruptingRay": 5,
+				"prayer": 7,
+				"mirth": 4,
+				"sorrow": 5,
+				"fortune": 5,
+				"misfortune": 4,
+				"haste": 7,
+				"slow": 8,
+				"slayer": 5,
+				"frenzy": 5,
+				"counterstrike": 7,
+				"berserk": 5,
+				"hypnotize": 5,
+				"forgetfulness": 7,
+				"blind": 4,
+				"teleport": 8,
+				"removeObstacle": 5,
+				"clone": 7,
+				"earthElemental": 10,
+				"waterElemental": 10,
+				"airElemental": 5,
+				"aomJapGpShield": 20,
+				"aomJapGpMoon": 20,
+				"aomJapGpKusanagi": 20,
+				"aomJapGpSwamp": 20,
+				"aomJapGpTree": 20,
+				"aomJapGpHunt": 20,
+				"aomJapGpShogun": 20,
+				"aomJapGpThunder": 20,
+				"aomJapGpGust": 20,
+				"aomJapGpSlash": 20,
+				"aomJapGpTyphoon": 20,
+				"aomJapGpGate": 20
+			},
+			"siege": {
+				"shooter": "aomJapYumiTurret",
+				"imagePrefix": "aom/jap/siege/SgJp",
+				"gate": {
+					"arch": {
+						"x": 470,
+						"y": 224
+					},
+					"gate": {
+						"x": 399,
+						"y": 274
+					}
+				},
+				"moat": {
+					"moat": {
+						"x": 434,
+						"y": 99
+					},
+					"bank": {
+						"x": 423,
+						"y": 89
+					}
+				},
+				"static": {
+					"background": {
+						"x": 643,
+						"y": 64
+					},
+					"top": {
+						"x": 490,
+						"y": 89
+					},
+					"bottom": {
+						"x": 512,
+						"y": 353
+					}
+				},
+				"towers": {
+					"bottom": {
+						"battlement": {
+							"x": 588,
+							"y": 416
+						},
+						"creature": {
+							"x": 404,
+							"y": 264
+						},
+						"tower": {
+							"x": 588,
+							"y": 416
+						}
+					},
+					"keep": {
+						"battlement": {
+							"x": 720,
+							"y": 143
+						},
+						"creature": {
+							"x": 529,
+							"y": 1
+						},
+						"tower": {
+							"x": 720,
+							"y": 143
+						}
+					},
+					"top": {
+						"battlement": {
+							"x": 566,
+							"y": 0
+						},
+						"creature": {
+							"x": 343,
+							"y": -164
+						},
+						"tower": {
+							"x": 566,
+							"y": 0
+						}
+					}
+				},
+				"walls": {
+					"upper": {
+						"x": 564,
+						"y": 69
+					},
+					"upperMid": {
+						"x": 496,
+						"y": 211
+					},
+					"bottomMid": {
+						"x": 500,
+						"y": 348
+					},
+					"bottom": {
+						"x": 543,
+						"y": 365
+					}
+				},
+				"towerIconSmall": "aom/jap/town/icons/tower-small.png",
+				"towerIconLarge": "aom/jap/town/icons/tower-large.png"
+			},
+			"structures": {
+				"villageHall": {
+					"animation": "aom/jap/town/villageHall.json",
+					"area": "aom/jap/town/area/villageHall.png",
+					"border": "aom/jap/town/border/villageHall.png",
+					"x": 328,
+					"y": 122,
+					"z": 270
+				},
+				"townHall": {
+					"animation": "aom/jap/town/townHall.json",
+					"area": "aom/jap/town/area/townHall.png",
+					"border": "aom/jap/town/border/townHall.png",
+					"x": 328,
+					"y": 122,
+					"z": 270
+				},
+				"cityHall": {
+					"animation": "aom/jap/town/cityHall.json",
+					"area": "aom/jap/town/area/cityHall.png",
+					"border": "aom/jap/town/border/cityHall.png",
+					"x": 328,
+					"y": 122,
+					"z": 269
+				},
+				"capitol": {
+					"animation": "aom/jap/town/capitol.json",
+					"area": "aom/jap/town/area/capitol.png",
+					"border": "aom/jap/town/border/capitol.png",
+					"x": 325,
+					"y": 123,
+					"z": 269
+				},
+				"fort": {
+					"animation": "aom/jap/town/fort.json",
+					"area": "aom/jap/town/area/fort.png",
+					"border": "aom/jap/town/border/fort.png",
+					"x": 493,
+					"y": 94,
+					"z": 211
+				},
+				"citadel": {
+					"animation": "aom/jap/town/citadel.json",
+					"area": "aom/jap/town/area/citadel.png",
+					"border": "aom/jap/town/border/citadel.png",
+					"x": 493,
+					"y": 0,
+					"z": 211
+				},
+				"castle": {
+					"animation": "aom/jap/town/castle.json",
+					"area": "aom/jap/town/area/castle.png",
+					"border": "aom/jap/town/border/castle.png",
+					"x": 494,
+					"y": 0,
+					"z": 210
+				},
+				"tavern": {
+					"animation": "aom/jap/town/tavern.json",
+					"area": "aom/jap/town/area/tavern.png",
+					"border": "aom/jap/town/border/tavern.png",
+					"x": 443,
+					"y": 284,
+					"z": 366
+				},
+				"blacksmith": {
+					"animation": "aom/jap/town/blacksmith.json",
+					"area": "aom/jap/town/area/blacksmith.png",
+					"border": "aom/jap/town/border/blacksmith.png",
+					"x": 582,
+					"y": 278,
+					"z": 346
+				},
+				"marketplace": {
+					"animation": "aom/jap/town/marketplace.json",
+					"area": "aom/jap/town/area/marketplace.png",
+					"border": "aom/jap/town/border/marketplace.png",
+					"x": 539,
+					"y": 325,
+					"z": 371
+				},
+				"resourceSilo": {
+					"animation": "aom/jap/town/resourceSilo.json",
+					"area": "aom/jap/town/area/resourceSilo.png",
+					"border": "aom/jap/town/border/resourceSilo.png",
+					"x": 638,
+					"y": 267,
+					"z": 360
+				},
+				"shipyard": {
+					"animation": "aom/jap/town/shipyard.json",
+					"area": "aom/jap/town/area/shipyard.png",
+					"border": "aom/jap/town/border/shipyard.png",
+					"x": 178,
+					"y": 287,
+					"z": 347
+				},
+				"ship": {
+					"animation": "aom/jap/town/ship.json",
+					"area": "aom/jap/town/area/ship.png",
+					"border": "aom/jap/town/border/ship.png",
+					"x": 178,
+					"y": 287,
+					"z": 347,
+					"hidden": true
+				},
+				"special1": {
+					"animation": "aom/jap/town/special1.json",
+					"area": "aom/jap/town/area/special1.png",
+					"border": "aom/jap/town/border/special1.png",
+					"x": 10,
+					"y": 66,
+					"z": 134
+				},
+				"special2": {
+					"animation": "aom/jap/town/special2.json",
+					"area": "aom/jap/town/area/special2.png",
+					"border": "aom/jap/town/border/special2.png",
+					"x": 517,
+					"y": 219,
+					"z": 276
+				},
+				"special3": {
+					"animation": "aom/jap/town/special3.json",
+					"area": "aom/jap/town/area/special3.png",
+					"border": "aom/jap/town/border/special3.png",
+					"x": 233,
+					"y": 194,
+					"z": 250
+				},
+				"special4": {
+					"animation": "aom/jap/town/special4.json",
+					"area": "aom/jap/town/area/special4.png",
+					"border": "aom/jap/town/border/special4.png",
+					"x": 297,
+					"y": 82,
+					"z": 179
+				},
+				"grail": {
+					"animation": "aom/jap/town/grail.json",
+					"area": "aom/jap/town/area/grail.png",
+					"border": "aom/jap/town/border/grail.png",
+					"x": 69,
+					"y": 5,
+					"z": 92
+				},
+				"horde1": {
+					"animation": "aom/jap/town/horde1.json",
+					"area": "aom/jap/town/area/horde1.png",
+					"border": "aom/jap/town/border/horde1.png",
+					"x": 369,
+					"y": 270,
+					"z": 335
+				},
+				"extraCapitol": {
+					"animation": "aom/jap/town/extraCapitol.json",
+					"area": "aom/jap/town/area/extraCapitol.png",
+					"border": "aom/jap/town/border/extraCapitol.png",
+					"x": 203,
+					"y": 71,
+					"z": 181
+				},
+				"horde2": {
+					"animation": "aom/jap/town/horde2.json",
+					"area": "aom/jap/town/area/horde2.png",
+					"border": "aom/jap/town/border/horde2.png",
+					"x": 198,
+					"y": 54,
+					"z": 184
+				},
+				"horde2Upgr": {
+					"animation": "aom/jap/town/horde2Upgr.json",
+					"area": "aom/jap/town/area/horde2Upgr.png",
+					"border": "aom/jap/town/border/horde2Upgr.png",
+					"x": 184,
+					"y": 54,
+					"z": 180
+				},
+				"extraTownHall": {
+					"animation": "aom/jap/town/extraTownHall.json",
+					"area": "aom/jap/town/area/extraTownHall.png",
+					"border": "aom/jap/town/border/extraTownHall.png",
+					"x": 184,
+					"y": 54,
+					"z": 181
+				},
+				"extraCityHall": {
+					"animation": "aom/jap/town/extraCityHall.json",
+					"area": "aom/jap/town/area/extraCityHall.png",
+					"border": "aom/jap/town/border/extraCityHall.png",
+					"x": 184,
+					"y": 54,
+					"z": 181
+				},
+				"mageGuild1": {
+					"animation": "aom/jap/town/mageGuild1.json",
+					"area": "aom/jap/town/area/mageGuild1.png",
+					"border": "aom/jap/town/border/mageGuild1.png",
+					"x": 711,
+					"y": 112,
+					"z": 220
+				},
+				"mageGuild2": {
+					"animation": "aom/jap/town/mageGuild2.json",
+					"area": "aom/jap/town/area/mageGuild2.png",
+					"border": "aom/jap/town/border/mageGuild2.png",
+					"x": 675,
+					"y": 0,
+					"z": 217
+				},
+				"mageGuild3": {
+					"animation": "aom/jap/town/mageGuild3.json",
+					"area": "aom/jap/town/area/mageGuild3.png",
+					"border": "aom/jap/town/border/mageGuild3.png",
+					"x": 675,
+					"y": 0,
+					"z": 216
+				},
+				"mageGuild4": {
+					"animation": "aom/jap/town/mageGuild4.json",
+					"area": "aom/jap/town/area/mageGuild4.png",
+					"border": "aom/jap/town/border/mageGuild4.png",
+					"x": 675,
+					"y": 0,
+					"z": 220
+				},
+				"mageGuild5": {
+					"animation": "aom/jap/town/mageGuild5.json",
+					"area": "aom/jap/town/area/mageGuild5.png",
+					"border": "aom/jap/town/border/mageGuild5.png",
+					"x": 675,
+					"y": 0,
+					"z": 217
+				},
+				"dwellingLvl1": {
+					"animation": "aom/jap/town/dwellingLvl1.json",
+					"area": "aom/jap/town/area/dwellingLvl1.png",
+					"border": "aom/jap/town/border/dwellingLvl1.png",
+					"x": 286,
+					"y": 289,
+					"z": 333
+				},
+				"dwellingUpLvl1": {
+					"animation": "aom/jap/town/dwellingUpLvl1.json",
+					"area": "aom/jap/town/area/dwellingUpLvl1.png",
+					"border": "aom/jap/town/border/dwellingUpLvl1.png",
+					"x": 279,
+					"y": 270,
+					"z": 357
+				},
+				"dwellingUp2Lvl1": {
+					"animation": "aom/jap/town/dwellingUp2Lvl1.json",
+					"area": "aom/jap/town/area/dwellingUp2Lvl1.png",
+					"border": "aom/jap/town/border/dwellingUp2Lvl1.png",
+					"x": 279,
+					"y": 270,
+					"z": 357,
+					"hidden": true
+				},
+				"dwellingLvl2": {
+					"animation": "aom/jap/town/dwellingLvl2.json",
+					"area": "aom/jap/town/area/dwellingLvl2.png",
+					"border": "aom/jap/town/border/dwellingLvl2.png",
+					"x": 420,
+					"y": 290,
+					"z": 315
+				},
+				"dwellingUpLvl2": {
+					"animation": "aom/jap/town/dwellingUpLvl2.json",
+					"area": "aom/jap/town/area/dwellingUpLvl2.png",
+					"border": "aom/jap/town/border/dwellingUpLvl2.png",
+					"x": 419,
+					"y": 275,
+					"z": 309
+				},
+				"dwellingUp2Lvl2": {
+					"animation": "aom/jap/town/dwellingUp2Lvl2.json",
+					"area": "aom/jap/town/area/dwellingUp2Lvl2.png",
+					"border": "aom/jap/town/border/dwellingUp2Lvl2.png",
+					"x": 419,
+					"y": 275,
+					"z": 309,
+					"hidden": true
+				},
+				"dwellingLvl3": {
+					"animation": "aom/jap/town/dwellingLvl3.json",
+					"area": "aom/jap/town/area/dwellingLvl3.png",
+					"border": "aom/jap/town/border/dwellingLvl3.png",
+					"x": 11,
+					"y": 168,
+					"z": 295
+				},
+				"dwellingUpLvl3": {
+					"animation": "aom/jap/town/dwellingUpLvl3.json",
+					"area": "aom/jap/town/area/dwellingUpLvl3.png",
+					"border": "aom/jap/town/border/dwellingUpLvl3.png",
+					"x": 0,
+					"y": 166,
+					"z": 297
+				},
+				"dwellingUp2Lvl3": {
+					"animation": "aom/jap/town/dwellingUp2Lvl3.json",
+					"area": "aom/jap/town/area/dwellingUp2Lvl3.png",
+					"border": "aom/jap/town/border/dwellingUp2Lvl3.png",
+					"x": 0,
+					"y": 166,
+					"z": 297,
+					"hidden": true
+				},
+				"dwellingLvl4": {
+					"animation": "aom/jap/town/dwellingLvl4.json",
+					"area": "aom/jap/town/area/dwellingLvl4.png",
+					"border": "aom/jap/town/border/dwellingLvl4.png",
+					"x": 706,
+					"y": 227,
+					"z": 355
+				},
+				"dwellingUpLvl4": {
+					"animation": "aom/jap/town/dwellingUpLvl4.json",
+					"area": "aom/jap/town/area/dwellingUpLvl4.png",
+					"border": "aom/jap/town/border/dwellingUpLvl4.png",
+					"x": 705,
+					"y": 188,
+					"z": 355
+				},
+				"dwellingUp2Lvl4": {
+					"animation": "aom/jap/town/dwellingUp2Lvl4.json",
+					"area": "aom/jap/town/area/dwellingUp2Lvl4.png",
+					"border": "aom/jap/town/border/dwellingUp2Lvl4.png",
+					"x": 705,
+					"y": 188,
+					"z": 355,
+					"hidden": true
+				},
+				"dwellingLvl5": {
+					"animation": "aom/jap/town/dwellingLvl5.json",
+					"area": "aom/jap/town/area/dwellingLvl5.png",
+					"border": "aom/jap/town/border/dwellingLvl5.png",
+					"x": 39,
+					"y": 280,
+					"z": 349
+				},
+				"dwellingUpLvl5": {
+					"animation": "aom/jap/town/dwellingUpLvl5.json",
+					"area": "aom/jap/town/area/dwellingUpLvl5.png",
+					"border": "aom/jap/town/border/dwellingUpLvl5.png",
+					"x": 39,
+					"y": 280,
+					"z": 348
+				},
+				"dwellingUp2Lvl5": {
+					"animation": "aom/jap/town/dwellingUp2Lvl5.json",
+					"area": "aom/jap/town/area/dwellingUp2Lvl5.png",
+					"border": "aom/jap/town/border/dwellingUp2Lvl5.png",
+					"x": 39,
+					"y": 280,
+					"z": 348,
+					"hidden": true
+				},
+				"dwellingLvl6": {
+					"animation": "aom/jap/town/dwellingLvl6.json",
+					"area": "aom/jap/town/area/dwellingLvl6.png",
+					"border": "aom/jap/town/border/dwellingLvl6.png",
+					"x": 100,
+					"y": 216,
+					"z": 246
+				},
+				"dwellingUpLvl6": {
+					"animation": "aom/jap/town/dwellingUpLvl6.json",
+					"area": "aom/jap/town/area/dwellingUpLvl6.png",
+					"border": "aom/jap/town/border/dwellingUpLvl6.png",
+					"x": 99,
+					"y": 205,
+					"z": 251
+				},
+				"dwellingUp2Lvl6": {
+					"animation": "aom/jap/town/dwellingUp2Lvl6.json",
+					"area": "aom/jap/town/area/dwellingUp2Lvl6.png",
+					"border": "aom/jap/town/border/dwellingUp2Lvl6.png",
+					"x": 99,
+					"y": 205,
+					"z": 251,
+					"hidden": true
+				},
+				"dwellingLvl7": {
+					"animation": "aom/jap/town/dwellingLvl7.json",
+					"area": "aom/jap/town/area/dwellingLvl7.png",
+					"border": "aom/jap/town/border/dwellingLvl7.png",
+					"x": 623,
+					"y": 207,
+					"z": 276
+				},
+				"dwellingUpLvl7": {
+					"animation": "aom/jap/town/dwellingUpLvl7.json",
+					"area": "aom/jap/town/area/dwellingUpLvl7.png",
+					"border": "aom/jap/town/border/dwellingUpLvl7.png",
+					"x": 622,
+					"y": 207,
+					"z": 278
+				},
+				"dwellingUp2Lvl7": {
+					"animation": "aom/jap/town/dwellingUp2Lvl7.json",
+					"area": "aom/jap/town/area/dwellingUp2Lvl7.png",
+					"border": "aom/jap/town/border/dwellingUp2Lvl7.png",
+					"x": 622,
+					"y": 207,
+					"z": 278,
+					"hidden": true
+				},
+				"dwellingLvl8": {
+					"animation": "aom/jap/town/dwellingLvl8.json",
+					"area": "aom/jap/town/area/dwellingLvl8.png",
+					"border": "aom/jap/town/border/dwellingLvl8.png",
+					"x": 167,
+					"y": 202,
+					"z": 252
+				},
+				"dwellingUpLvl8": {
+					"animation": "aom/jap/town/dwellingUpLvl8.json",
+					"area": "aom/jap/town/area/dwellingUpLvl8.png",
+					"border": "aom/jap/town/border/dwellingUpLvl8.png",
+					"x": 150,
+					"y": 201,
+					"z": 256
+				},
+				"dwellingUp2Lvl8": {
+					"animation": "aom/jap/town/dwellingUp2Lvl8.json",
+					"area": "aom/jap/town/area/dwellingUp2Lvl8.png",
+					"border": "aom/jap/town/border/dwellingUp2Lvl8.png",
+					"x": 150,
+					"y": 201,
+					"z": 256,
+					"hidden": true
+				},
+				"animatedSea": {
+					"animation": "aom/jap/town/animatedSea.json",
+					"x": 0,
+					"y": 68,
+					"z": -1
+				},
+				"animatedSea2": {
+					"animation": "aom/jap/town/animatedSea2.json",
+					"x": 0,
+					"y": 261,
+					"z": -1
+				}
+			},
+			"mapObject": {
+				"filters": {
+					"fort": [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"castle": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					]
+				},
+				"templates": {
+					"village": {
+						"animation": "aom/jap/map/aomJapVillage.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"fort": {
+						"animation": "aom/jap/map/aomJapFort.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"castle": {
+						"animation": "aom/jap/map/aomJapCastle.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"capitol": {
+						"animation": "aom/jap/map/aomJapCapitol.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					}
+				}
+			},
+			"musicTheme": [
+				"music/aomJapTown"
+			],
+			"tavernVideo": "aomJapTavern.ogv",
+			"guildBackground": [
+				"aom/jap/town/guild-bg.png"
+			],
+			"guildWindow": [
+				"aom/jap/town/guild-window.png"
+			],
+			"hallBackground": "aom/jap/town/hall-bg",
+			"icons": {
+				"village": {
+					"normal": {
+						"large": "aom/jap/town/icons/village-large.png",
+						"small": "aom/jap/town/icons/village-small.png"
+					},
+					"built": {
+						"large": "aom/jap/town/icons/village-large-built.png",
+						"small": "aom/jap/town/icons/village-small-built.png"
+					}
+				},
+				"fort": {
+					"normal": {
+						"large": "aom/jap/town/icons/fort-large.png",
+						"small": "aom/jap/town/icons/fort-small.png"
+					},
+					"built": {
+						"large": "aom/jap/town/icons/fort-large-built.png",
+						"small": "aom/jap/town/icons/fort-small-built.png"
+					}
+				}
+			},
+			"townBackground": "aom/jap/town/background.png",
+			"buildingsIcons": "aom/jap/town/hall.json"
+		},
+		"boat": "boatAomJapanese"
+	}
+}

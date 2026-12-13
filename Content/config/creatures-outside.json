@@ -1,0 +1,5094 @@
+{
+	"aomJapKappa": {
+		"name": {
+			"singular": "Kappa",
+			"plural": "Kappa"
+		},
+		"description": "A river imp with a dish of water on top of its head. It drags people playing on the bank into the river.",
+		"faction": "neutral",
+		"level": 2,
+		"cost": {
+			"gold": 130
+		},
+		"speed": 6,
+		"hitPoints": 16,
+		"attack": 7,
+		"defense": 6,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": false,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"drown": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 20,
+				"description": "{Drag Under}\n20% on an active hit: target loses its next turn",
+				"icon": "aom/jap/abicons/drown.png",
+				"addInfo": {
+					"mode": "drown"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapKappa/battle.json",
+			"map": "aom/jap/aomJapKappa/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapKappa/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapKappa/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapKappa/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapKappa/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 190,
+		"fightValue": 173,
+		"sound": {
+			"attack": "aom/jap/aomJapKappa_attack.ogg",
+			"defend": "aom/jap/aomJapKappa_defend.ogg",
+			"wince": "aom/jap/aomJapKappa_wince.ogg",
+			"killed": "aom/jap/aomJapKappa_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomJapMiko": {
+		"name": {
+			"singular": "Miko",
+			"plural": "Miko"
+		},
+		"description": "A shrine maiden. She shakes her kagura bells to cleanse her allies of impurity and heal their wounds.",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 300
+		},
+		"speed": 6,
+		"hitPoints": 24,
+		"attack": 6,
+		"defense": 8,
+		"damage": {
+			"min": 3,
+			"max": 5
+		},
+		"doubleWide": false,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"casts": {
+				"type": "CASTS",
+				"val": 3,
+				"stacking": "aomJapMikoExpCasts"
+			},
+			"power": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 100
+			},
+			"cure": {
+				"type": "SPELLCASTER",
+				"subtype": "cure",
+				"val": 2,
+				"description": "{Purification}\n3 times per battle: cleanses an allied stack of negative effects and heals it",
+				"icon": "aom/jap/abicons/purify.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapMiko/battle.json",
+			"map": "aom/jap/aomJapMiko/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapMiko/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapMiko/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapMiko/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapMiko/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 280,
+		"fightValue": 232,
+		"sound": {
+			"attack": "aom/jap/aomJapMiko_attack.ogg",
+			"defend": "aom/jap/aomJapMiko_defend.ogg",
+			"wince": "aom/jap/aomJapMiko_wince.ogg",
+			"killed": "aom/jap/aomJapMiko_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CASTS",
+					"stacking": "aomJapMikoExpCasts"
+				},
+				"values": [
+					3,
+					3,
+					4,
+					4,
+					4,
+					5,
+					5,
+					5,
+					6,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
+		]
+	},
+	"aomJapTengu": {
+		"name": {
+			"singular": "Tengu",
+			"plural": "Tengu"
+		},
+		"description": "A red-faced, long-nosed winged goblin of the deep mountains and a master swordsman. The young Minamoto no Yoshitsune is said to have learned the sword from the tengu of Mount Kurama.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 420
+		},
+		"speed": 9,
+		"hitPoints": 40,
+		"attack": 12,
+		"defense": 8,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": false,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"leap": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 30,
+				"description": "{Leaping Slash}\nActive melee hits deal 30% of the blow to enemies around the target",
+				"icon": "aom/jap/abicons/leap.png",
+				"addInfo": {
+					"mode": "leap"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapTengu/battle.json",
+			"map": "aom/jap/aomJapTengu/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapTengu/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapTengu/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapTengu/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapTengu/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 600,
+		"fightValue": 500,
+		"sound": {
+			"attack": "aom/jap/aomJapTengu_attack.ogg",
+			"defend": "aom/jap/aomJapTengu_defend.ogg",
+			"wince": "aom/jap/aomJapTengu_wince.ogg",
+			"killed": "aom/jap/aomJapTengu_killed.ogg",
+			"move": "aom/jap/aomJapTengu_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
+		]
+	},
+	"aomJapOnmyoji": {
+		"name": {
+			"singular": "Onmyoji",
+			"plural": "Onmyoji"
+		},
+		"description": "A master of yin-yang and the five elements whose thrown talismans unsettle the enemy's mind.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 420
+		},
+		"speed": 6,
+		"hitPoints": 30,
+		"attack": 11,
+		"defense": 8,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": false,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"curse": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 25,
+				"description": "{Talisman}\n25% on a hit: one random negative spell on the target",
+				"icon": "aom/jap/abicons/ofuda.png",
+				"addInfo": {
+					"mode": "curse"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapOnmyoji/battle.json",
+			"map": "aom/jap/aomJapOnmyoji/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapOnmyoji/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapOnmyoji/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapOnmyoji/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapOnmyoji/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 10,
+				"projectile": "PLCBOWX.DEF",
+				"offset": {
+					"upperX": -7,
+					"upperY": -66,
+					"middleX": 11,
+					"middleY": -65,
+					"lowerX": 11,
+					"lowerY": -59
+				}
+			}
+		},
+		"shots": 12,
+		"aiValue": 620,
+		"fightValue": 516,
+		"sound": {
+			"attack": "aom/jap/aomJapOnmyoji_attack.ogg",
+			"defend": "aom/jap/aomJapOnmyoji_defend.ogg",
+			"wince": "aom/jap/aomJapOnmyoji_wince.ogg",
+			"killed": "aom/jap/aomJapOnmyoji_killed.ogg",
+			"move": "SWRDMOVE.wav",
+			"shoot": "aom/jap/aomJapOnmyoji_shoot.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomJapOni": {
+		"name": {
+			"singular": "Oni",
+			"plural": "Oni"
+		},
+		"description": "A two-horned giant ogre with a spiked iron club. The more it is hurt, the wilder it gets.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 620
+		},
+		"speed": 6,
+		"hitPoints": 85,
+		"attack": 15,
+		"defense": 12,
+		"damage": {
+			"min": 12,
+			"max": 16
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"rage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 50,
+				"description": "{Oni Rage}\nAttack +50% while below half health (checked at round start)",
+				"icon": "aom/jap/abicons/rage.png",
+				"addInfo": {
+					"mode": "rage"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapOni/battle.json",
+			"map": "aom/jap/aomJapOni/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapOni/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapOni/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapOni/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapOni/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1150,
+		"fightValue": 1122,
+		"sound": {
+			"attack": "aom/jap/aomJapOni_attack.ogg",
+			"defend": "aom/jap/aomJapOni_defend.ogg",
+			"wince": "aom/jap/aomJapOni_wince.ogg",
+			"killed": "aom/jap/aomJapOni_killed.ogg",
+			"move": "aom/jap/aomJapOni_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomJapYukiOnna": {
+		"name": {
+			"singular": "Yuki-onna",
+			"plural": "Yuki-onna"
+		},
+		"description": "A woman in white who appears on snowy nights; her breath freezes men stiff. She is the cold snow of Nasu moor and wanders the snowfields.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 600
+		},
+		"speed": 7,
+		"hitPoints": 55,
+		"attack": 14,
+		"defense": 10,
+		"damage": {
+			"min": 9,
+			"max": 12
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"chill": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 2,
+				"description": "{Freezing Breath}\nHit target: Speed -2 for 2 rounds",
+				"icon": "aom/jap/abicons/chill.png",
+				"addInfo": {
+					"mode": "chill"
+				}
+			},
+			"cold": {
+				"type": "SPELL_SCHOOL_IMMUNITY",
+				"subtype": "water"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapYukiOnna/battle.json",
+			"map": "aom/jap/aomJapYukiOnna/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapYukiOnna/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapYukiOnna/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapYukiOnna/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapYukiOnna/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 9,
+				"projectile": "PLCBOWX.DEF",
+				"offset": {
+					"upperX": 4,
+					"upperY": -66,
+					"middleX": 11,
+					"middleY": -62,
+					"lowerX": 0,
+					"lowerY": -59
+				}
+			}
+		},
+		"shots": 10,
+		"aiValue": 1100,
+		"fightValue": 1074,
+		"sound": {
+			"attack": "aom/jap/aomJapYukiOnna_attack.ogg",
+			"defend": "aom/jap/aomJapYukiOnna_defend.ogg",
+			"wince": "aom/jap/aomJapYukiOnna_wince.ogg",
+			"killed": "aom/jap/aomJapYukiOnna_killed.ogg",
+			"move": "SWRDMOVE.wav",
+			"shoot": "aom/jap/aomJapYukiOnna_shoot.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomJapWanyudo": {
+		"name": {
+			"singular": "Wanyudo",
+			"plural": "Wanyudo"
+		},
+		"description": "A burning oxcart wheel with a tormented human face at its hub. Wherever it rolls, fire breaks out.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 640
+		},
+		"speed": 8,
+		"hitPoints": 90,
+		"attack": 16,
+		"defense": 11,
+		"damage": {
+			"min": 11,
+			"max": 15
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"fire": {
+				"type": "SPELL_SCHOOL_IMMUNITY",
+				"subtype": "fire"
+			},
+			"wheel": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 3,
+				"description": "{Wheel of Fire}\nAfter an active attack, enemies around burn 2 rounds (3 x stack size per round)",
+				"icon": "aom/jap/abicons/wheel.png",
+				"addInfo": {
+					"mode": "wheel"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapWanyudo/battle.json",
+			"map": "aom/jap/aomJapWanyudo/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapWanyudo/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapWanyudo/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapWanyudo/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapWanyudo/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1250,
+		"fightValue": 1220,
+		"sound": {
+			"attack": "aom/jap/aomJapWanyudo_attack.ogg",
+			"defend": "aom/jap/aomJapWanyudo_defend.ogg",
+			"wince": "aom/jap/aomJapWanyudo_wince.ogg",
+			"killed": "aom/jap/aomJapWanyudo_killed.ogg",
+			"move": "aom/jap/aomJapWanyudo_move.ogg",
+			"shoot": "aom/jap/aomJapWanyudo_shoot.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomJapRaiju": {
+		"name": {
+			"singular": "Raiju",
+			"plural": "Raiju"
+		},
+		"description": "A thunder beast that falls from the sky with the lightning, sparking all over. The Aragami heroes ride it to war.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1000
+		},
+		"speed": 10,
+		"hitPoints": 130,
+		"attack": 19,
+		"defense": 14,
+		"damage": {
+			"min": 18,
+			"max": 24
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"air": {
+				"type": "SPELL_SCHOOL_IMMUNITY",
+				"subtype": "air"
+			},
+			"chain": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 60,
+				"description": "{Lightning Strike}\nEvery 3rd active attack: lightning jumps to 2 more enemies (60%, 30%)",
+				"icon": "aom/jap/abicons/chain.png",
+				"addInfo": {
+					"mode": "chain"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapRaiju/battle.json",
+			"map": "aom/jap/aomJapRaiju/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapRaiju/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapRaiju/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapRaiju/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapRaiju/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 2700,
+		"fightValue": 2306,
+		"sound": {
+			"attack": "aom/jap/aomJapRaiju_attack.ogg",
+			"defend": "aom/jap/aomJapRaiju_defend.ogg",
+			"wince": "aom/jap/aomJapRaiju_wince.ogg",
+			"killed": "aom/jap/aomJapRaiju_killed.ogg",
+			"move": "aom/jap/aomJapRaiju_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	},
+	"aomJapOnmoraki": {
+		"name": {
+			"singular": "Onmoraki",
+			"plural": "Onmoraki"
+		},
+		"description": "An eerie bird born of the vapours of the newly dead, breathing pale blue ghost fire.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 980
+		},
+		"speed": 9,
+		"hitPoints": 100,
+		"attack": 18,
+		"defense": 13,
+		"damage": {
+			"min": 16,
+			"max": 22
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"ghost": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 2,
+				"description": "{Ghost Fire}\nHit target burns 2 rounds (2 x stack size damage per round)",
+				"icon": "aom/jap/abicons/onibi.png",
+				"addInfo": {
+					"mode": "ghostfire"
+				}
+			},
+			"wretch": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 2,
+				"addInfo": {
+					"mode": "wretch"
+				},
+				"icon": "aom/jap/abicons/wretch.png",
+				"description": "{Summon Wretches}\nAt battle start summons (stack size x 2) Wretches"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapOnmoraki/battle.json",
+			"map": "aom/jap/aomJapOnmoraki/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapOnmoraki/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapOnmoraki/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapOnmoraki/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapOnmoraki/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 5,
+				"projectile": "PLCBOWX.DEF",
+				"offset": {
+					"upperX": 23,
+					"upperY": -65,
+					"middleX": 38,
+					"middleY": -59,
+					"lowerX": 23,
+					"lowerY": -52
+				}
+			}
+		},
+		"shots": 10,
+		"aiValue": 2750,
+		"fightValue": 2348,
+		"sound": {
+			"attack": "aom/jap/aomJapOnmoraki_attack.ogg",
+			"defend": "aom/jap/aomJapOnmoraki_defend.ogg",
+			"wince": "aom/jap/aomJapOnmoraki_wince.ogg",
+			"killed": "aom/jap/aomJapOnmoraki_killed.ogg",
+			"move": "aom/jap/aomJapOnmoraki_move.ogg",
+			"shoot": "aom/jap/aomJapOnmoraki_shoot.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"aomJapHonengyo": {
+		"name": {
+			"singular": "Honengyo",
+			"plural": "Honengyo"
+		},
+		"description": "A giant fish of the seas beyond the Ryugu whose coming foretells a good harvest. It is also met at sea.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 6,
+		"hitPoints": 220,
+		"attack": 17,
+		"defense": 18,
+		"damage": {
+			"min": 15,
+			"max": 22
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"water": {
+				"type": "SPELL_SCHOOL_IMMUNITY",
+				"subtype": "water"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapHonengyo/battle.json",
+			"map": "aom/jap/aomJapHonengyo/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapHonengyo/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapHonengyo/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapHonengyo/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapHonengyo/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 2400,
+		"fightValue": 2050,
+		"sound": {
+			"attack": "aom/jap/aomJapHonengyo_attack.ogg",
+			"defend": "aom/jap/aomJapHonengyo_defend.ogg",
+			"wince": "aom/jap/aomJapHonengyo_wince.ogg",
+			"killed": "aom/jap/aomJapHonengyo_killed.ogg",
+			"move": "aom/jap/aomJapHonengyo_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	},
+	"aomJapSojobo": {
+		"name": {
+			"singular": "Sojobo",
+			"plural": "Sojobo"
+		},
+		"description": "The great tengu of Mount Kurama, lord of all tengu and sword master of Minamoto no Yoshitsune.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 8000
+		},
+		"speed": 12,
+		"hitPoints": 900,
+		"attack": 30,
+		"defense": 24,
+		"damage": {
+			"min": 40,
+			"max": 55
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"leap": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 50,
+				"description": "{Great Tengu Slash}\nActive melee hits deal 50% of the blow to enemies around the target",
+				"icon": "aom/jap/abicons/leap.png",
+				"addInfo": {
+					"mode": "leap"
+				}
+			},
+			"nr": {
+				"type": "BLOCKS_RETALIATION"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapSojobo/battle.json",
+			"map": "aom/jap/aomJapSojobo/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapSojobo/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapSojobo/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapSojobo/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapSojobo/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 14000,
+		"fightValue": 10318,
+		"special": true,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapSojobo_attack.ogg",
+			"defend": "aom/jap/aomJapSojobo_defend.ogg",
+			"wince": "aom/jap/aomJapSojobo_wince.ogg",
+			"killed": "aom/jap/aomJapSojobo_killed.ogg",
+			"move": "aom/jap/aomJapSojobo_move.ogg"
+		}
+	},
+	"aomJapShutenDoji": {
+		"name": {
+			"singular": "Shuten-doji",
+			"plural": "Shuten-doji"
+		},
+		"description": "The oni king of Mount Oe, who loved sake more than life. Minamoto no Raiko came disguised as a mountain monk, got him drunk on demon-poison sake and only then took his head.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 8000
+		},
+		"speed": 6,
+		"hitPoints": 1200,
+		"attack": 32,
+		"defense": 28,
+		"damage": {
+			"min": 50,
+			"max": 65
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"rage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 50,
+				"description": "{Oni Rage}\nBelow half health at round start: Attack +50%",
+				"icon": "aom/jap/abicons/rage.png",
+				"addInfo": {
+					"mode": "rage"
+				}
+			},
+			"crush": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 40,
+				"description": "{Iron Club}\nIgnores 40% of the target's Defense",
+				"icon": "aom/jap/abicons/kanabo.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapShutenDoji/battle.json",
+			"map": "aom/jap/aomJapShutenDoji/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapShutenDoji/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapShutenDoji/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapShutenDoji/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapShutenDoji/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 20000,
+		"fightValue": 14740,
+		"special": true,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapShutenDoji_attack.ogg",
+			"defend": "aom/jap/aomJapShutenDoji_defend.ogg",
+			"wince": "aom/jap/aomJapShutenDoji_wince.ogg",
+			"killed": "aom/jap/aomJapShutenDoji_killed.ogg",
+			"move": "aom/jap/aomJapShutenDoji_move.ogg"
+		}
+	},
+	"aomJapMagumo": {
+		"name": {
+			"singular": "Magumo",
+			"plural": "Magumo"
+		},
+		"description": "The spider-woman of the Tsuchigumo nest on Mount Katsuragi, with a spider's eight long legs below the waist.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 8000
+		},
+		"speed": 9,
+		"hitPoints": 1000,
+		"attack": 30,
+		"defense": 26,
+		"damage": {
+			"min": 42,
+			"max": 56
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"bind": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapBind",
+				"val": 40,
+				"addInfo": {
+					"bleed": 3
+				},
+				"description": "{Silk Bind}\n40% after attacking: target bound and bleeding",
+				"icon": "aom/jap/abicons/web.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapMagumo/battle.json",
+			"map": "aom/jap/aomJapMagumo/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapMagumo/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapMagumo/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapMagumo/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapMagumo/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 17000,
+		"fightValue": 12529,
+		"special": true,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapMagumo_attack.ogg",
+			"defend": "aom/jap/aomJapMagumo_defend.ogg",
+			"wince": "aom/jap/aomJapMagumo_wince.ogg",
+			"killed": "aom/jap/aomJapMagumo_killed.ogg",
+			"move": "aom/jap/aomJapMagumo_move.ogg"
+		}
+	},
+	"aomJapKyubi": {
+		"name": {
+			"singular": "Nine-Tailed Fox",
+			"plural": "Nine-Tailed Foxes"
+		},
+		"description": "The golden nine-tailed fox who became a beautiful woman to bewitch an emperor; unmasked by an onmyoji, she died and became the Sessho-seki, the killing stone of Nasu moor.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 8000
+		},
+		"speed": 13,
+		"hitPoints": 1100,
+		"attack": 32,
+		"defense": 25,
+		"damage": {
+			"min": 45,
+			"max": 60
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"ghost": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 4,
+				"description": "{Foxfire}\nHit target burns 2 rounds (4 x stack size damage per round)",
+				"icon": "aom/jap/abicons/foxfire.png",
+				"addInfo": {
+					"mode": "ghostfire"
+				}
+			},
+			"mind": {
+				"type": "MIND_IMMUNITY"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapKyubi/battle.json",
+			"map": "aom/jap/aomJapKyubi/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapKyubi/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapKyubi/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapKyubi/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapKyubi/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 20000,
+		"fightValue": 14740,
+		"special": true,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapKitsune_attack.ogg",
+			"defend": "aom/jap/aomJapKitsune_defend.ogg",
+			"wince": "aom/jap/aomJapKitsune_wince.ogg",
+			"killed": "aom/jap/aomJapKitsune_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomJapYamata": {
+		"name": {
+			"singular": "Yamata no Orochi",
+			"plural": "Yamata no Orochi"
+		},
+		"description": "The eight-headed, eight-tailed serpent of the upper Hi River, long enough to span eight valleys. Susanoo made it drunk on eight-fold brewed sake, slew it, and found the Kusanagi sword in its tail.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 20000
+		},
+		"speed": 8,
+		"hitPoints": 3000,
+		"attack": 40,
+		"defense": 35,
+		"damage": {
+			"min": 80,
+			"max": 110
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"all": {
+				"type": "ATTACKS_ALL_ADJACENT"
+			},
+			"heads": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapHeads",
+				"val": 0,
+				"description": "{Eight Heads}\nRetaliations = heads; each 1/8 of health lost: one head and 1 Attack fewer",
+				"icon": "aom/jap/abicons/heads.png"
+			},
+			"storm": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapStorm",
+				"val": 30,
+				"description": "{Murakumo}\nMelee hits deal 30% of the blow as storm damage to enemies around the target",
+				"icon": "aom/jap/abicons/storm.png"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapYamata/battle.json",
+			"map": "aom/jap/aomJapYamata/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapYamata/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapYamata/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapYamata/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapYamata/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 51000,
+		"fightValue": 37587,
+		"special": true,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapOrochi_attack.ogg",
+			"defend": "aom/jap/aomJapOrochi_defend.ogg",
+			"wince": "aom/jap/aomJapOrochi_wince.ogg",
+			"killed": "aom/jap/aomJapOrochi_killed.ogg",
+			"move": "aom/jap/aomJapOrochi_move.ogg"
+		}
+	},
+	"aomJapHatamoto": {
+		"name": {
+			"singular": "Hatamoto",
+			"plural": "Hatamoto"
+		},
+		"description": "The shogun's own guard samurai.\n\n{Training}: Yari-line veterans of Karo rank (experience level 5) can train at the Dojo into Hatamoto.",
+		"faction": "aomJapanese",
+		"level": 3,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 6,
+		"hitPoints": 36,
+		"attack": 12,
+		"defense": 11,
+		"damage": {
+			"min": 5,
+			"max": 8
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"heal": {
+				"type": "HP_REGENERATION",
+				"val": 5,
+				"description": "{Bushido}\nRegains 5 Health at the start of each round",
+				"icon": "aom/jap/abicons/bushido.png",
+				"stacking": "aomJapHatamotoExpHpRegeneration"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapHatamoto/battle.json",
+			"map": "aom/jap/aomJapHatamoto/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapHatamoto/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapHatamoto/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapHatamoto/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapHatamoto/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 360,
+		"fightValue": 298,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapHatamoto_attack.ogg",
+			"defend": "aom/jap/aomJapHatamoto_defend.ogg",
+			"wince": "aom/jap/aomJapHatamoto_wince.ogg",
+			"killed": "aom/jap/aomJapHatamoto_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "HP_REGENERATION",
+					"description": "{Bushido Rank}\nRegains 7-17 Health per round (by rank); the hero earns more gold each day",
+					"stacking": "aomJapHatamotoExpHpRegeneration"
+				},
+				"values": [
+					7,
+					9,
+					9,
+					11,
+					11,
+					13,
+					13,
+					15,
+					15,
+					17
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"description": "{Samurai General}\nMorale +1"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"propagator": "HERO",
+					"stacking": "aomJapBushidoGold",
+					"hidden": true
+				},
+				"values": [
+					0,
+					50,
+					50,
+					100,
+					100,
+					150,
+					150,
+					200,
+					200,
+					250
+				]
+			}
+		]
+	},
+	"aomJapBushi": {
+		"name": {
+			"singular": "Bushi",
+			"plural": "Bushi"
+		},
+		"description": "A samurai skilled with bow and horse, the heroic form of the Yumi line.\n\n{Training}: Yumi and Shigeto Archers of Kachi rank (experience level 2) can train at the Dojo into Bushi.",
+		"faction": "aomJapanese",
+		"level": 2,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 6,
+		"hitPoints": 22,
+		"attack": 12,
+		"defense": 8,
+		"damage": {
+			"min": 4,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"first": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapFirstShot",
+				"val": 50,
+				"description": "{First Arrow}\nFirst shot of each battle deals +50% damage",
+				"icon": "aom/jap/abicons/firstArrow.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapBushi/battle.json",
+			"map": "aom/jap/aomJapBushi/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapBushi/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapBushi/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapBushi/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapBushi/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 12,
+				"projectile": "PLCBOWX.DEF",
+				"offset": {
+					"upperX": 11,
+					"upperY": -66,
+					"middleX": 29,
+					"middleY": -54,
+					"lowerX": -1,
+					"lowerY": -46
+				}
+			}
+		},
+		"shots": 16,
+		"aiValue": 420,
+		"fightValue": 383,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapBushi_attack.ogg",
+			"defend": "aom/jap/aomJapBushi_defend.ogg",
+			"wince": "aom/jap/aomJapBushi_wince.ogg",
+			"killed": "aom/jap/aomJapBushi_killed.ogg",
+			"move": "SWRDMOVE.wav",
+			"shoot": "aom/jap/aomJapBushi_shoot.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "HP_REGENERATION",
+					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+				},
+				"values": [
+					2,
+					4,
+					4,
+					6,
+					6,
+					8,
+					8,
+					10,
+					10,
+					12
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"description": "{Samurai General}\nMorale +1"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"propagator": "HERO",
+					"stacking": "aomJapBushidoGold",
+					"hidden": true
+				},
+				"values": [
+					0,
+					50,
+					50,
+					100,
+					100,
+					150,
+					150,
+					200,
+					200,
+					250
+				]
+			}
+		]
+	},
+	"aomJapNaginataRider": {
+		"name": {
+			"singular": "Naginata Rider",
+			"plural": "Naginata Riders"
+		},
+		"description": "A mounted samurai wielding a naginata, the heroic form of the Yabusame Rider.\n\n{Training}: Yabusame Riders of Kachi rank (experience level 2) can train at the Dojo into Naginata Riders.",
+		"faction": "aomJapanese",
+		"level": 2,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 9,
+		"hitPoints": 35,
+		"attack": 13,
+		"defense": 9,
+		"damage": {
+			"min": 5,
+			"max": 8
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"joust": {
+				"type": "JOUSTING",
+				"val": 5
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "blackKnight",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapNaginataRider/battle.json",
+			"map": "aom/jap/aomJapNaginataRider/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapNaginataRider/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapNaginataRider/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapNaginataRider/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapNaginataRider/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 450,
+		"fightValue": 410,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapNaginataRider_attack.ogg",
+			"defend": "aom/jap/aomJapNaginataRider_defend.ogg",
+			"wince": "aom/jap/aomJapNaginataRider_wince.ogg",
+			"killed": "aom/jap/aomJapNaginataRider_killed.ogg",
+			"move": "aom/jap/aomJapNaginataRider_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "HP_REGENERATION",
+					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+				},
+				"values": [
+					2,
+					4,
+					4,
+					6,
+					6,
+					8,
+					8,
+					10,
+					10,
+					12
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"description": "{Samurai General}\nMorale +1"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"propagator": "HERO",
+					"stacking": "aomJapBushidoGold",
+					"hidden": true
+				},
+				"values": [
+					0,
+					50,
+					50,
+					100,
+					100,
+					150,
+					150,
+					200,
+					200,
+					250
+				]
+			}
+		]
+	},
+	"aomJapSeimei": {
+		"name": {
+			"singular": "Abe no Seimei",
+			"plural": "Abe no Seimei"
+		},
+		"description": "The most famous onmyoji of the Heian period, said to be the son of the white fox Kuzunoha. One of Tsukuyomi's descents.\n\n{Descent}: Yumi Archers, Shigeto Archers and Yabusame Riders of experience level 5 can be raised into Abe no Seimei at the Main Shrine when their hero serves Tsukuyomi.",
+		"faction": "aomJapanese",
+		"level": 2,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 6,
+		"hitPoints": 30,
+		"attack": 10,
+		"defense": 10,
+		"damage": {
+			"min": 4,
+			"max": 8
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"curse": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 40,
+				"description": "{Shikigami Talisman}\n40% on a hit: one negative spell on the target",
+				"icon": "aom/jap/abicons/shikigami.png",
+				"addInfo": {
+					"mode": "curse"
+				}
+			},
+			"plot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapPlot",
+				"val": 30,
+				"addInfo": {
+					"mode": "kuzu"
+				},
+				"icon": "aom/jap/abicons/kitsuneChild.png",
+				"description": "{Child of the Fox}\nWith Kuzunoha on your side: Seimei takes 30% less damage, Kuzunoha Speed +2"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapSeimei/battle.json",
+			"map": "aom/jap/aomJapSeimei/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapSeimei/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapSeimei/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapSeimei/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapSeimei/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 6,
+				"projectile": "PLCBOWX.DEF",
+				"offset": {
+					"upperX": 9,
+					"upperY": -53,
+					"middleX": 17,
+					"middleY": -46,
+					"lowerX": -3,
+					"lowerY": -42
+				}
+			}
+		},
+		"shots": 12,
+		"aiValue": 450,
+		"fightValue": 410,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapSeimei_attack.ogg",
+			"defend": "aom/jap/aomJapSeimei_defend.ogg",
+			"wince": "aom/jap/aomJapSeimei_wince.ogg",
+			"killed": "aom/jap/aomJapSeimei_killed.ogg",
+			"move": "SWRDMOVE.wav",
+			"shoot": "aom/jap/aomJapSeimei_shoot.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "HP_REGENERATION",
+					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+				},
+				"values": [
+					2,
+					4,
+					4,
+					6,
+					6,
+					8,
+					8,
+					10,
+					10,
+					12
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"description": "{Samurai General}\nMorale +1"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"propagator": "HERO",
+					"stacking": "aomJapBushidoGold",
+					"hidden": true
+				},
+				"values": [
+					0,
+					50,
+					50,
+					100,
+					100,
+					150,
+					150,
+					200,
+					200,
+					250
+				]
+			}
+		]
+	},
+	"aomJapAzusa": {
+		"name": {
+			"singular": "Kuzunoha",
+			"plural": "Kuzunoha"
+		},
+		"description": "The white fox of Shinoda forest who took a woman's form, married Abe no Yasuna and bore Seimei. One of Tsukuyomi's descents.\n\n{Descent}: Yari Ashigaru, Sakimori and Yari Samurai of experience level 5 can be raised into Kuzunoha at the Main Shrine when their hero serves Tsukuyomi.",
+		"faction": "aomJapanese",
+		"level": 1,
+		"cost": {
+			"gold": 300
+		},
+		"speed": 8,
+		"hitPoints": 28,
+		"attack": 10,
+		"defense": 9,
+		"damage": {
+			"min": 4,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"ghost": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 2,
+				"description": "{Foxfire}\nHit target burns for 2 rounds",
+				"icon": "aom/jap/abicons/foxfire.png",
+				"addInfo": {
+					"mode": "ghostfire"
+				}
+			},
+			"plot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapPlot",
+				"val": 30,
+				"addInfo": {
+					"mode": "kuzu"
+				},
+				"icon": "aom/jap/abicons/kitsuneChild.png",
+				"description": "{Child of the Fox}\nWith Abe no Seimei on your side: Kuzunoha Speed +2, Seimei takes 30% less damage"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapAzusa/battle.json",
+			"map": "aom/jap/aomJapAzusa/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapAzusa/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapAzusa/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapAzusa/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapAzusa/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 420,
+		"fightValue": 420,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapAzusa_attack.ogg",
+			"defend": "aom/jap/aomJapAzusa_defend.ogg",
+			"wince": "aom/jap/aomJapAzusa_wince.ogg",
+			"killed": "aom/jap/aomJapAzusa_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
+		]
+	},
+	"aomJapKagemasa": {
+		"name": {
+			"singular": "Minamoto no Raiko",
+			"plural": "Minamoto no Raiko"
+		},
+		"description": "A Heian-period general who, with his Four Guardians, slew Shuten-doji of Mount Oe and the Tsuchigumo of Mount Katsuragi. One of Amaterasu's descents.\n\n{Descent}: Yari Ashigaru, Sakimori and Yari Samurai of experience level 5 can be raised into Minamoto no Raiko at the Main Shrine when their hero serves Amaterasu.",
+		"faction": "aomJapanese",
+		"level": 1,
+		"cost": {
+			"gold": 300
+		},
+		"speed": 6,
+		"hitPoints": 40,
+		"attack": 12,
+		"defense": 10,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"onikiri": {
+				"type": "HATE",
+				"subtype": "aomJapShutenDoji",
+				"val": 100,
+				"description": "{Oni Slayer}\n+100% damage against Shuten-doji",
+				"icon": "aom/jap/abicons/onikiri.png"
+			},
+			"onikiri2": {
+				"type": "HATE",
+				"subtype": "aomJapMagumo",
+				"val": 100,
+				"hidden": true
+			},
+			"plot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapPlot",
+				"val": 3,
+				"addInfo": {
+					"mode": "raiko"
+				},
+				"icon": "aom/jap/abicons/shitenno.png",
+				"description": "{Four Guardians}\nWith Sakata no Kintoki on your side, both gain +3 Attack and Defense each round"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapKagemasa/battle.json",
+			"map": "aom/jap/aomJapKagemasa/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapKagemasa/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapKagemasa/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapKagemasa/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapKagemasa/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 450,
+		"fightValue": 450,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapKagemasa_attack.ogg",
+			"defend": "aom/jap/aomJapKagemasa_defend.ogg",
+			"wince": "aom/jap/aomJapKagemasa_wince.ogg",
+			"killed": "aom/jap/aomJapKagemasa_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "HP_REGENERATION",
+					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+				},
+				"values": [
+					2,
+					4,
+					4,
+					6,
+					6,
+					8,
+					8,
+					10,
+					10,
+					12
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"description": "{Samurai General}\nMorale +1"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"propagator": "HERO",
+					"stacking": "aomJapBushidoGold",
+					"hidden": true
+				},
+				"values": [
+					0,
+					50,
+					50,
+					100,
+					100,
+					150,
+					150,
+					200,
+					200,
+					250
+				]
+			}
+		]
+	},
+	"aomJapAkari": {
+		"name": {
+			"singular": "Sakata no Kintoki",
+			"plural": "Sakata no Kintoki"
+		},
+		"description": "Kintaro of Mount Ashigara, strong enough to carry a bear, who later became one of Minamoto no Raiko's Four Guardians. One of Amaterasu's descents.\n\n{Descent}: Yumi Archers, Shigeto Archers and Yabusame Riders of experience level 5 can be raised into Sakata no Kintoki at the Main Shrine when their hero serves Amaterasu.",
+		"faction": "aomJapanese",
+		"level": 2,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 6,
+		"hitPoints": 44,
+		"attack": 13,
+		"defense": 8,
+		"damage": {
+			"min": 6,
+			"max": 10
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"dd": {
+				"type": "DOUBLE_DAMAGE_CHANCE",
+				"val": 20,
+				"description": "{Mighty Strength}\n20% chance to deal double damage",
+				"icon": "aom/jap/abicons/kairiki.png"
+			},
+			"plot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapPlot",
+				"val": 3,
+				"addInfo": {
+					"mode": "raiko"
+				},
+				"icon": "aom/jap/abicons/shitenno.png",
+				"description": "{Four Guardians}\nWith Minamoto no Raiko on your side, both gain +3 Attack and Defense each round"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapAkari/battle.json",
+			"map": "aom/jap/aomJapAkari/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapAkari/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapAkari/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapAkari/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapAkari/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 470,
+		"fightValue": 428,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapAkari_attack.ogg",
+			"defend": "aom/jap/aomJapAkari_defend.ogg",
+			"wince": "aom/jap/aomJapAkari_wince.ogg",
+			"killed": "aom/jap/aomJapAkari_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					6
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "HP_REGENERATION",
+					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+				},
+				"values": [
+					2,
+					4,
+					4,
+					6,
+					6,
+					8,
+					8,
+					10,
+					10,
+					12
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"description": "{Samurai General}\nMorale +1"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"propagator": "HERO",
+					"stacking": "aomJapBushidoGold",
+					"hidden": true
+				},
+				"values": [
+					0,
+					50,
+					50,
+					100,
+					100,
+					150,
+					150,
+					200,
+					200,
+					250
+				]
+			}
+		]
+	},
+	"aomJapYasuko": {
+		"name": {
+			"singular": "Kushinadahime",
+			"plural": "Kushinadahime"
+		},
+		"description": "The daughter of Ashinazuchi and Tenazuchi, meant as an offering to the Yamata no Orochi; Susanoo slew the serpent and married her. One of Susanoo's descents.\n\n{Descent}: Yari Ashigaru, Sakimori and Yari Samurai of experience level 5 can be raised into Kushinadahime at the Main Shrine when their hero serves Susanoo.",
+		"faction": "aomJapanese",
+		"level": 1,
+		"cost": {
+			"gold": 300
+		},
+		"speed": 7,
+		"hitPoints": 34,
+		"attack": 11,
+		"defense": 9,
+		"damage": {
+			"min": 5,
+			"max": 8
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"fs": {
+				"type": "FIRST_STRIKE",
+				"val": 0,
+				"description": "{Spear Wall}\nStrikes back first when attacked in melee",
+				"icon": "aom/jap/abicons/spearWall.png"
+			},
+			"plot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapPlot",
+				"val": 1,
+				"addInfo": {
+					"mode": "susa"
+				},
+				"icon": "aom/jap/abicons/yashiori.png",
+				"description": "{Yashiori Sake}\nWith Susanoo on your side: the strongest enemy stack is drunk for round 1"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapYasuko/battle.json",
+			"map": "aom/jap/aomJapYasuko/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapYasuko/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapYasuko/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapYasuko/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapYasuko/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 400,
+		"fightValue": 400,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapYasuko_attack.ogg",
+			"defend": "aom/jap/aomJapYasuko_defend.ogg",
+			"wince": "aom/jap/aomJapYasuko_wince.ogg",
+			"killed": "aom/jap/aomJapYasuko_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			},
+			{
+				"bonus": {
+					"type": "HP_REGENERATION",
+					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+				},
+				"values": [
+					2,
+					4,
+					4,
+					6,
+					6,
+					8,
+					8,
+					10,
+					10,
+					12
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"description": "{Samurai General}\nMorale +1"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"propagator": "HERO",
+					"stacking": "aomJapBushidoGold",
+					"hidden": true
+				},
+				"values": [
+					0,
+					50,
+					50,
+					100,
+					100,
+					150,
+					150,
+					200,
+					200,
+					250
+				]
+			}
+		]
+	},
+	"aomJapShinobi": {
+		"name": {
+			"singular": "Shinobi",
+			"plural": "Shinobi"
+		},
+		"description": "The ninja who marches with the hero as commander. He hides in the dark and throws his shuriken out of the smoke; he picks the stacks that matter most to his lord and shields them from arrows with his shadows.",
+		"faction": "aomJapanese",
+		"level": 0,
+		"cost": {
+			"gold": 550
+		},
+		"speed": 6,
+		"hitPoints": 45,
+		"attack": 6,
+		"defense": 4,
+		"damage": {
+			"min": 8,
+			"max": 14
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"castsAmount": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"spellpower": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 100
+			},
+			"canCast": {
+				"type": "SPELLCASTER",
+				"subtype": "disruptingRay",
+				"val": 3
+			},
+			"kage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapOutside",
+				"val": 30,
+				"addInfo": {
+					"mode": "kage"
+				},
+				"icon": "aom/jap/abicons/kage.png",
+				"description": "{Shadow Strike}\nEach round 1 allied stack takes -30% ranged damage (+1 stack per 10 hero levels)"
+			},
+			"nr": {
+				"type": "BLOCKS_RETALIATION",
+				"description": "{Smoke Escape}\nThrows smoke after attacking: the target cannot retaliate",
+				"icon": "aom/jap/abicons/smoke.png"
+			},
+			"noSpellcastByDefault": {
+				"type": "NO_SPELLCAST_BY_DEFAULT"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapShinobi/battle.json",
+			"map": "aom/jap/aomJapShinobi/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapShinobi/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapShinobi/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapShinobi/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapShinobi/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 7,
+				"projectile": "aom/jap/missile/jp_shuriken.json",
+				"offset": {
+					"upperX": 15,
+					"upperY": -52,
+					"middleX": 22,
+					"middleY": -42,
+					"lowerX": 12,
+					"lowerY": -33
+				}
+			}
+		},
+		"aiValue": 860,
+		"fightValue": 820,
+		"special": true,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapShinobi_attack.ogg",
+			"defend": "aom/jap/aomJapShinobi_defend.ogg",
+			"wince": "aom/jap/aomJapShinobi_wince.ogg",
+			"killed": "aom/jap/aomJapShinobi_killed.ogg",
+			"move": "SWRDMOVE.wav",
+			"shoot": "aom/jap/aomJapShinobi_attack.ogg"
+		},
+		"shots": 24
+	},
+	"aomJapOyumi": {
+		"name": {
+			"singular": "Oyumi",
+			"plural": "Oyumi"
+		},
+		"description": "The Takamagahara war machine: a great crossbow on a wooden stand, drawn by a windlass, whose heavy bolts pierce armour. Its damage grows with the hero's Attack.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 2500
+		},
+		"speed": 0,
+		"hitPoints": 250,
+		"attack": 10,
+		"defense": 10,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": true,
+		"abilities": {
+			"warMachine": {
+				"type": "SIEGE_WEAPON",
+				"val": 0
+			},
+			"shooter": {
+				"type": "SHOOTER",
+				"val": 0
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"val": 0
+			},
+			"blocksRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"val": 0,
+				"hidden": true
+			},
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"val": 0,
+				"hidden": true
+			},
+			"heroAttackDamage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "ballistaDamage",
+				"val": 5
+			},
+			"pierce": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 30,
+				"icon": "aom/jap/abicons/armorPierce.png",
+				"description": "{Armor Pierce}\nIgnores 30% of the target's Defense"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapOyumi/battle.json",
+			"map": "aom/jap/aomJapOyumi/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapOyumi/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapOyumi/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapOyumi/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapOyumi/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 21,
+				"projectile": "PLCBOWX.DEF",
+				"offset": {
+					"upperX": 20,
+					"upperY": -66,
+					"middleX": 20,
+					"middleY": -66,
+					"lowerX": 20,
+					"lowerY": -66
+				}
+			}
+		},
+		"shots": 24,
+		"aiValue": 650,
+		"fightValue": 650,
+		"special": true,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapOyumi_attack.ogg",
+			"defend": "aom/jap/aomJapOyumi_defend.ogg",
+			"wince": "aom/jap/aomJapOyumi_wince.ogg",
+			"killed": "aom/jap/aomJapOyumi_killed.ogg",
+			"move": "aom/jap/aomJapOyumi_move.ogg",
+			"shoot": "aom/jap/aomJapOyumi_shoot.ogg"
+		},
+		"growth": 1
+	},
+	"aomJapSusanoo": {
+		"name": {
+			"singular": "Susanoo",
+			"plural": "Susanoo"
+		},
+		"description": "Cast out of Takamagahara, Susanoo came down to the Hi River in Izumo as a warrior in rough cloth; he made the Yamata no Orochi drunk on Yashiori sake, cut off its eight heads and drew the Ame-no-Murakumo sword from its tail. One of Susanoo's descents.\n\n{Descent}: Yumi Archers, Shigeto Archers and Yabusame Riders of experience level 5 can be raised into Susanoo at the Main Shrine when their hero serves Susanoo.",
+		"faction": "aomJapanese",
+		"level": 2,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 7,
+		"hitPoints": 38,
+		"attack": 13,
+		"defense": 9,
+		"damage": {
+			"min": 5,
+			"max": 9
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"orochi": {
+				"type": "HATE",
+				"subtype": "aomJapOrochi",
+				"val": 50,
+				"icon": "aom/jap/abicons/orochiSlayer.png",
+				"description": "{Serpent Slayer}\n+50% damage against the Orochi kin"
+			},
+			"orochi2": {
+				"type": "HATE",
+				"subtype": "aomJapOrochiKoshi",
+				"val": 50,
+				"hidden": true
+			},
+			"orochi3": {
+				"type": "HATE",
+				"subtype": "aomJapOrochiMurakumo",
+				"val": 50,
+				"hidden": true
+			},
+			"orochi4": {
+				"type": "HATE",
+				"subtype": "aomJapYamata",
+				"val": 50,
+				"hidden": true
+			},
+			"plot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomJapPlot",
+				"val": 1,
+				"addInfo": {
+					"mode": "susa"
+				},
+				"icon": "aom/jap/abicons/yashiori.png",
+				"description": "{Yashiori Sake}\nWith Kushinadahime on your side: the strongest enemy stack is drunk for round 1"
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapSusanoo/battle.json",
+			"map": "aom/jap/aomJapSusanoo/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapSusanoo/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapSusanoo/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapSusanoo/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapSusanoo/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 460,
+		"fightValue": 419,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapKagemasa_attack.ogg",
+			"defend": "aom/jap/aomJapKagemasa_defend.ogg",
+			"wince": "aom/jap/aomJapKagemasa_wince.ogg",
+			"killed": "aom/jap/aomJapKagemasa_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomJapWretch": {
+		"name": {
+			"singular": "Wretch",
+			"plural": "Wretches"
+		},
+		"description": "Doomed spirits brought by the Onmoraki, nothing but skin and bone, wailing in the ghost fire as they throw themselves at the living. Only summoned by Onmoraki at the start of battle; they fade away when it ends.",
+		"faction": "neutral",
+		"level": 1,
+		"cost": {
+			"gold": 40
+		},
+		"speed": 5,
+		"hitPoints": 8,
+		"attack": 4,
+		"defense": 2,
+		"damage": {
+			"min": 1,
+			"max": 3
+		},
+		"doubleWide": false,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 0,
+			"max": 0
+		},
+		"abilities": {
+			"myth": {
+				"type": "AOM_JAP_MYTH",
+				"val": 1,
+				"hidden": true
+			},
+			"undeadLike": {
+				"type": "NON_LIVING",
+				"val": 0
+			}
+		},
+		"graphics": {
+			"animation": "aom/jap/aomJapWretch/battle.json",
+			"map": "aom/jap/aomJapWretch/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/jap/aomJapWretch/map/atkR.png",
+			"mapAttackFromLeft": "aom/jap/aomJapWretch/map/atkL.png",
+			"iconLarge": "aom/jap/aomJapWretch/iconLarge.png",
+			"iconSmall": "aom/jap/aomJapWretch/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 60,
+		"fightValue": 60,
+		"special": true,
+		"excludeFromRandomization": true,
+		"sound": {
+			"attack": "aom/jap/aomJapOnmoraki_attack.ogg",
+			"defend": "aom/jap/aomJapOnmoraki_defend.ogg",
+			"wince": "aom/jap/aomJapOnmoraki_wince.ogg",
+			"killed": "aom/jap/aomJapOnmoraki_killed.ogg",
+			"move": "SWRDMOVE.wav"
+		}
+	}
+}

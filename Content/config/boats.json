@@ -1,0 +1,33 @@
+{
+	"core:boat": {
+		"types": {
+			"boatAomJapanese": {
+				"name": "Bezaisen",
+				"actualAnimation": "aom/jap/boat/aomJapBoat.def",
+				"overlayAnimation": "ABM01_.def",
+				"flagAnimations": [
+					"aom/jap/boat/aomJapBoatFL",
+					"aom/jap/boat/aomJapBoatFG",
+					"aom/jap/boat/aomJapBoatFR",
+					"aom/jap/boat/aomJapBoatFD",
+					"aom/jap/boat/aomJapBoatFB",
+					"aom/jap/boat/aomJapBoatFP",
+					"aom/jap/boat/aomJapBoatFW",
+					"aom/jap/boat/aomJapBoatFK"
+				],
+				"templates": {
+					"default": {
+						"animation": "aom/jap/boat/aomJapBoatMap",
+						"mask": [
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/jap/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomJapSesshoShard_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomJapSesshoShard_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomJapSesshoShard_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomJapSesshoShard_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomJapSesshoShard_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomJapSesshoShard_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomJapSesshoShard_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomJapSesshoShard_7.png"
+		}
+	]
+}

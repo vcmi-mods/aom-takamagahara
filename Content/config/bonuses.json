@@ -1,0 +1,1150 @@
+{
+	"AOM_JAP_MYTH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_LOG": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s's first arrow finds a vital spot: +%d% damage.",
+			"2": "%s is bound in silk and cannot move for a round.",
+			"3": "%s's whirling blades slash %s for %d damage.",
+			"4": "%s suddenly appears: %d enemy stacks take %d damage in total.",
+			"5": "%s burns and loses %d Health.",
+			"6": "%s bleeds and loses %d Health.",
+			"7": "Return from Yomi: %s rises again (%d).",
+			"8": "%s is terrified by the dread howl and loses its next turn.",
+			"9": "%s's burning envy becomes fireballs: %d enemy stacks hit for %d damage in total.",
+			"10": "%s whips up a storm: %d enemy stacks take %d damage in total.",
+			"11": "%s raises a raging tide and pushes %s back one hex.",
+			"20": "%s makes the Eight-Boat Leap and passes over every obstacle this round.",
+			"21": "The Fan Target: one arrow strikes %s for %d damage.",
+			"22": "The Kusanagi sweeps %d enemy stacks for %d damage in total, and fire flares up.",
+			"23": "White smoke from the Tamatebako envelops %s, and it ages for three rounds.",
+			"24": "Shikigami take the field (%d).",
+			"25": "Standing Death: %s rises with one soldier and fights on to the death!",
+			"26": "Into the Sea: %d allied stacks recover %d Health in total, and their morale soars.",
+			"27": "Standing Death: %s is your main force; the first time it is wiped out it rises with one soldier and fights on.",
+			"28": "Way of Spirits: your whole army is immune to mind spells for the first two rounds.",
+			"30": "%s leaps and slashes: %d enemy stacks take %d damage in total.",
+			"31": "%s flies into an oni rage: Attack greatly increased!",
+			"32": "%s is dragged under the water and loses its next turn.",
+			"33": "%s's wheel of fire sets %d enemy stacks alight.",
+			"34": "%s calls down lightning: %d enemy stacks take %d damage in total.",
+			"35": "%s is set alight by ghost fire.",
+			"36": "%s is chilled stiff and slowed.",
+			"37": "%s is struck by a talisman.",
+			"45": "%s departs.",
+			"60": "The Kusanagi falls: %d enemy stacks hit, %d washed back by the torrent.",
+			"61": "The kappa swamp mires %d enemy stacks and drags %s under for %d damage.",
+			"62": "Lightning ring %d hits %d enemy stacks for %d damage in total.",
+			"63": "The typhoon catches %d enemy stacks for %d damage and sweeps away %d.",
+			"64": "The gale sweeps %d enemy stacks and blows back %d.",
+			"65": "Divine Slash cleaves %d enemy stacks and stuns %d.",
+			"66": "The kappa swamp mires %d enemy stacks.",
+			"67": "The Kusanagi falls on open ground; no enemies around.",
+			"68": "The gale sweeps the row but finds no ground enemies.",
+			"69": "Divine Slash cleaves empty air: no enemies in this row.",
+			"70": "The moon phase becomes %s.",
+			"71": "%s unleashes its full Aramitama: a finishing blow for %d damage.",
+			"72": "Under the full moon %s strikes again for %d damage.",
+			"74": "Thunder Strike's first ring hit no enemies; the thundercloud stays and will strike again each round.",
+			"75": "Dragon Typhoon's first ring caught no enemies; the eye stays and will catch them each round.",
+			"76": "No enemies are in the Kappa Swamp yet; enemies who step into it will be slowed.",
+			"77": "Bushido: %d human stacks each recover %d Health.",
+			"78": "The new moon returns: %d Kitsune answer the call and will leave after the battle.",
+			"79": "The Sacred Tree takes root and shelters %d myth stacks.",
+			"80": "Amaterasu steps out of the Rock Cave! Your army recovers %d Health, and human troops gain +2 Attack and Defense.",
+			"81": "Moonlit Night: the full moon shines for two rounds.",
+			"82": "Hachiman's Blessing: ranged troops +50% damage, and %d Samurai answer the call.",
+			"83": "Takemikazuchi's Divine Slash: %d enemy stacks hit for %d damage.",
+			"84": "Ame-no-Uzume dances: your side is cleansed of negative effects, Morale +2.",
+			"85": "Inari's Kappa Swamp traps %d enemy stacks.",
+			"86": "Takeminakata releases %d wolves.",
+			"87": "Raijin's Thunder Strike: %d enemy stacks hit for %d damage.",
+			"88": "Fujin's Gale Strike: %d enemy stacks swept for %d damage, %d blown back.",
+			"89": "Watatsumi's Dragon Typhoon, ring %d: %d enemy stacks caught for %d damage.",
+			"90": "Okuninushi raises the Sacred Gate: the god power is cast once more.",
+			"91": "Four Guardians together: Minamoto no Raiko and Sakata no Kintoki gain +%d Attack and Defense.",
+			"92": "Child of the Fox together: Kuzunoha guards Seimei; Seimei takes less damage and Kuzunoha grows faster.",
+			"93": "Kushinadahime offers Yashiori sake; %s gets blind drunk and cannot act in round 1.",
+			"94": "The Shinobi's Shadow Strike shields %d allied stacks: less ranged damage taken this round.",
+			"95": "%s brings %d Wretches.",
+			"96": "The tanuki beat their bellies: %d enemy stacks lose Morale.",
+			"97": "Taira no Masakado's vengeful spirit calls %d Wretches.",
+			"98": "The Sacred Gate rises: %d allied stacks take half spell damage.",
+			"99": "Susanoo slays the Orochi: %s drinks Yashiori sake and is drunk for 2 rounds, no retaliation, Defense -%d, your myth units deal +25% damage to it.",
+			"700": "The attacker's moon is new: ranged and spell damage taken -30%.",
+			"701": "The attacker's moon waxes: Silk Bind and Dread Howl chances and Return from Yomi numbers +50%.",
+			"702": "The attacker's moon is full: troops have a 30% chance to strike again after an active attack.",
+			"703": "The attacker's moon wanes: enemy Morale -1, terrified enemies stay terrified one round longer.",
+			"710": "The defender's moon is new: ranged and spell damage taken -30%.",
+			"711": "The defender's moon waxes: Silk Bind and Dread Howl chances and Return from Yomi numbers +50%.",
+			"712": "The defender's moon is full: troops have a 30% chance to strike again after an active attack.",
+			"713": "The defender's moon wanes: enemy Morale -1, terrified enemies stay terrified one round longer.",
+			"720": "[Tsukuyomi · Moon] The attacker's moon starts new (ranged and spell damage taken -30%): it advances at %d Moonshadow; Hasten the Moon %d times.",
+			"721": "[Tsukuyomi · Moon] The defender's moon starts new (ranged and spell damage taken -30%): it advances at %d Moonshadow; Hasten the Moon %d times.",
+			"722": "[Tsukuyomi · Moon] Tsukuyomi Palace: the attacker's moon starts waxing (Silk Bind, Dread Howl, Return from Yomi +50%). It advances at %d Moonshadow; Hasten the Moon %d times.",
+			"723": "[Tsukuyomi · Moon] Tsukuyomi Palace: the defender's moon starts waxing (Silk Bind, Dread Howl, Return from Yomi +50%). It advances at %d Moonshadow; Hasten the Moon %d times.",
+			"730": "Attacker Moonshadow %d/%d, Hasten the Moon left: %d.",
+			"731": "Defender Moonshadow %d/%d, Hasten the Moon left: %d.",
+			"741": "%s unleashes its full Aramitama: a finishing blow for %d damage, with thunder stun.",
+			"742": "%s unleashes its full Aramitama: a finishing blow for %d damage, with wind push.",
+			"743": "%s unleashes its full Aramitama: a finishing blow for %d damage, with thunder stun, wind push.",
+			"744": "%s unleashes its full Aramitama: a finishing blow for %d damage, with tide slow.",
+			"745": "%s unleashes its full Aramitama: a finishing blow for %d damage, with thunder stun, tide slow.",
+			"746": "%s unleashes its full Aramitama: a finishing blow for %d damage, with wind push, tide slow.",
+			"747": "%s unleashes its full Aramitama: a finishing blow for %d damage, with thunder stun, wind push, tide slow.",
+			"750": "[Kotodama] The attacker varies god powers: +%d%; each god power adds 1 Moonshadow and Aramitama each.",
+			"751": "[Kotodama] The defender varies god powers: +%d%; each god power adds 1 Moonshadow and Aramitama each.",
+			"762": "[Ultimate] Attacker's Ama-no-Iwato is ready: fires the first time your total Health falls below half of what it was at the start of battle.",
+			"763": "[Ultimate] Defender's Ama-no-Iwato is ready: fires the first time your total Health falls below half of what it was at the start of battle.",
+			"764": "[Ultimate] Attacker's Moonlit Night is ready: fires at the start of round 3.",
+			"765": "[Ultimate] Defender's Moonlit Night is ready: fires at the start of round 3.",
+			"768": "[Ultimate] Attacker's Divine Slash is ready: fires at the start of round 2.",
+			"769": "[Ultimate] Defender's Divine Slash is ready: fires at the start of round 2.",
+			"770": "[Ultimate] Attacker's Dance at the Rock Cave is ready: fires the first time your troops are hit by a negative spell.",
+			"771": "[Ultimate] Defender's Dance at the Rock Cave is ready: fires the first time your troops are hit by a negative spell.",
+			"772": "[Ultimate] Attacker's Kappa Swamp is ready: fires the first time enemies enter your half of the field.",
+			"773": "[Ultimate] Defender's Kappa Swamp is ready: fires the first time enemies enter your half of the field.",
+			"774": "[Ultimate] Attacker's Sacred Gate is ready: fires after your hero casts their first god power.",
+			"775": "[Ultimate] Defender's Sacred Gate is ready: fires after your hero casts their first god power.",
+			"778": "[Ultimate] Attacker's Thunder Strike is ready: fires at the start of round 2.",
+			"779": "[Ultimate] Defender's Thunder Strike is ready: fires at the start of round 2.",
+			"780": "[Ultimate] Attacker's Gale Strike is ready: fires the first time ground enemies (not flyers) enter your half of the field.",
+			"781": "[Ultimate] Defender's Gale Strike is ready: fires the first time ground enemies (not flyers) enter your half of the field.",
+			"782": "[Ultimate] Attacker's Dragon Typhoon is ready: fires at the start of round 3.",
+			"783": "[Ultimate] Defender's Dragon Typhoon is ready: fires at the start of round 3.",
+			"100": "Night Parade of Demons: %s step out of the scroll and join you (%d).",
+			"101": "A New Moon night: the parade is strong, each yokai stack arriving now has +50% Health.",
+			"102": "The cock crows, dawn breaks, and the yokai disperse."
+		}
+	},
+	"AOM_JAP_SHOT_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_REBORN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_FIREBALL": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_KNOCK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_BURNING": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Burning}\nTakes ${val} fire damage at the start of each round",
+		"graphics": {
+			"icon": "aom/jap/abicons/burning.png"
+		}
+	},
+	"AOM_JAP_BLEEDING": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Bleeding}\nTakes ${val} damage at the start of each round",
+		"graphics": {
+			"icon": "aom/jap/abicons/bleeding.png"
+		}
+	},
+	"AOM_JAP_BOUND": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Silk Bind}\nBound in silk: cannot move",
+		"graphics": {
+			"icon": "aom/jap/abicons/bound.png"
+		}
+	},
+	"AOM_JAP_TERROR": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Dread}\nLoses its next turn",
+		"graphics": {
+			"icon": "aom/jap/abicons/terror.png"
+		}
+	},
+	"AOM_JAP_HEADS": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Eight Heads}\n${val} heads left",
+		"graphics": {
+			"icon": "aom/jap/abicons/heads.png"
+		}
+	},
+	"AOM_JAP_SKIRMISH": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Shoot, then move}\nShoot once, then move again this turn",
+		"valueDescriptions": {
+			"1": "Already shot this turn; you can only move."
+		}
+	},
+	"AOM_JAP_SHOT_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_GOD_AMATERASU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_GOD_TSUKUYOMI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_GOD_SUSANOO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HEROLV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_BENKEI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_BENKEI_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_SHOW_BENKEI": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Standing Death}",
+		"graphics": {
+			"icon": "aom/jap/abicons/bushido.png"
+		},
+		"valueDescriptions": {
+			"1": "{Standing Death (ready)}\nFirst time wiped out: rises with 1 and fights on (once per battle)"
+		}
+	},
+	"AOM_JAP_OTO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_AGED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Tamatebako}\nAttack and Defense -3, Speed -2",
+		"graphics": {
+			"icon": "aom/jap/abicons/tamatebako.png"
+		}
+	},
+	"AOM_JAP_GODN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_GATE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_GP_NEXT": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_GP_MOON": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_GP_LEAVE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{God Power Summon}\nLeaves in ${val} rounds",
+		"graphics": {
+			"icon": "aom/jap/abicons/gpLeave.png"
+		}
+	},
+	"AOM_JAP_GP_SHIELD": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Sun Shield}\nDamage taken -${val}%",
+		"graphics": {
+			"icon": "aom/jap/abicons/sunShield.png"
+		}
+	},
+	"AOM_JAP_GP_TREE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Sacred Tree}\nWhen wiped out, rises once with ${val}% of its number",
+		"graphics": {
+			"icon": "aom/jap/abicons/sacredTree.png"
+		}
+	},
+	"AOM_JAP_SD_LV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_SD_MYST": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_YAN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_YAN_WIS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_YAN_AIR": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_GP_LAST": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_MOON_PH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_MOON_SH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_MOON_CH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_MOON_WAX": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_MOON_FULL": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_MOON_WANE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_ARA_RAI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_ARA_FU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_ARA_SHIO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_ARA_HEAD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_MOON": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Moon Phase}",
+		"graphics": {
+			"icon": "aom/jap/abicons/moon.png"
+		},
+		"valueDescriptions": {
+			"1": "{Moon Phase: New Moon}\nRanged and spell damage taken -30%",
+			"2": "{Moon Phase: Waxing}\nSilk Bind, Dread Howl chance and Return from Yomi +50%",
+			"3": "{Moon Phase: Full Moon}\n30% chance to strike again after an active attack",
+			"4": "{Moon Phase: Waning}\nEnemy Morale -1; terror lasts one round longer"
+		}
+	},
+	"AOM_JAP_ARA": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_AMA": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_UL_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_UL_RD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_UL_HP0": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_SHRINE_MOON": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_SHRINE_ARA": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_RAGE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Oni Rage}\nAttack +${val}%",
+		"graphics": {
+			"icon": "aom/jap/abicons/rage.png"
+		}
+	},
+	"AOM_JAP_CHILLED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Freezing Breath}\nSpeed -${val}",
+		"graphics": {
+			"icon": "aom/jap/abicons/chill.png"
+		}
+	},
+	"AOM_JAP_RAI_N": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HOUNOU_MIRROR": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HOUNOU_JEWEL": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HOUNOU_SWORD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_TENSON_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_TENSON_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_GRAIL": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_KAGE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Shadow Strike}\nRanged damage taken this round -${val}%",
+		"graphics": {
+			"icon": "aom/jap/abicons/kage.png"
+		}
+	},
+	"AOM_JAP_PLOT": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Bond}\nTwo descents of the same god on your side",
+		"graphics": {
+			"icon": "aom/jap/abicons/shitenno.png"
+		}
+	},
+	"AOM_JAP_DRUNK": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Drunk}\nDrank Yashiori sake: cannot act this round",
+		"graphics": {
+			"icon": "aom/jap/abicons/yashiori.png"
+		}
+	},
+	"AOM_JAP_YAMATA_DRUNK": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Slaying the Orochi}\nDrunk on Yashiori sake: no retaliation, Defense lowered; enemy myth units deal +25% damage to it",
+		"graphics": {
+			"icon": "aom/jap/abicons/yashiori.png"
+		}
+	},
+	"AOM_JAP_MASAKADO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_SHOW_SHADOW": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Moonshadow}",
+		"graphics": {
+			"icon": "aom/jap/abicons/moonShadow.png"
+		},
+		"valueDescriptions": {
+			"5": "{Moonshadow}\n0/5 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"105": "{Moonshadow}\n1/5 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"205": "{Moonshadow}\n2/5 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"305": "{Moonshadow}\n3/5 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"405": "{Moonshadow}\n4/5 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"6": "{Moonshadow}\n0/6 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"106": "{Moonshadow}\n1/6 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"206": "{Moonshadow}\n2/6 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"306": "{Moonshadow}\n3/6 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"406": "{Moonshadow}\n4/6 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"506": "{Moonshadow}\n5/6 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"8": "{Moonshadow}\n0/8 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"108": "{Moonshadow}\n1/8 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"208": "{Moonshadow}\n2/8 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"308": "{Moonshadow}\n3/8 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"408": "{Moonshadow}\n4/8 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"508": "{Moonshadow}\n5/8 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"608": "{Moonshadow}\n6/8 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"708": "{Moonshadow}\n7/8 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"10": "{Moonshadow}\n0/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"110": "{Moonshadow}\n1/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"210": "{Moonshadow}\n2/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"310": "{Moonshadow}\n3/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"410": "{Moonshadow}\n4/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"510": "{Moonshadow}\n5/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"610": "{Moonshadow}\n6/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"710": "{Moonshadow}\n7/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"810": "{Moonshadow}\n8/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"910": "{Moonshadow}\n9/10 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"12": "{Moonshadow}\n0/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"112": "{Moonshadow}\n1/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"212": "{Moonshadow}\n2/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"312": "{Moonshadow}\n3/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"412": "{Moonshadow}\n4/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"512": "{Moonshadow}\n5/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"612": "{Moonshadow}\n6/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"712": "{Moonshadow}\n7/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"812": "{Moonshadow}\n8/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"912": "{Moonshadow}\n9/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"1012": "{Moonshadow}\n10/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"1112": "{Moonshadow}\n11/12 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"16": "{Moonshadow}\n0/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"116": "{Moonshadow}\n1/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"216": "{Moonshadow}\n2/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"316": "{Moonshadow}\n3/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"416": "{Moonshadow}\n4/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"516": "{Moonshadow}\n5/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"616": "{Moonshadow}\n6/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"716": "{Moonshadow}\n7/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"816": "{Moonshadow}\n8/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"916": "{Moonshadow}\n9/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"1016": "{Moonshadow}\n10/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"1116": "{Moonshadow}\n11/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"1216": "{Moonshadow}\n12/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"1316": "{Moonshadow}\n13/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"1416": "{Moonshadow}\n14/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"1516": "{Moonshadow}\n15/16 Moonshadow; when full, the moon advances\n+1 when your troops wait, defend or survive a hit",
+			"9999": "{Moonshadow}\nThe moon has come full circle to new; no more phases this battle"
+		}
+	},
+	"AOM_JAP_SHOW_CHARGE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Hasten the Moon}\n${val} left: your hero's god power advances the moon at once",
+		"graphics": {
+			"icon": "aom/jap/abicons/moonCharge.png"
+		}
+	},
+	"AOM_JAP_FX_WANE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Waning Moon}\nEnemy Tsukuyomi's waning moon: Morale -${val}, terror lasts a round longer",
+		"graphics": {
+			"icon": "aom/jap/abicons/moonWane.png"
+		}
+	},
+	"AOM_JAP_SHOW_ARA": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Aramitama}",
+		"graphics": {
+			"icon": "aom/jap/abicons/ara.png"
+		},
+		"valueDescriptions": {
+			"2": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"12": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"22": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"3": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"13": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"23": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"33": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"4": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"14": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"24": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"34": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"44": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"5": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"15": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"25": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"35": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"45": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"55": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"6": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"16": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"26": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"36": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"46": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"56": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"66": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move",
+			"102": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"112": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"122": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"103": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"113": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"123": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"133": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"104": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"114": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"124": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"134": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"144": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"105": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"115": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"125": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"135": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"145": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"155": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"106": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"116": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"126": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"136": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"146": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"156": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"166": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun",
+			"202": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"212": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"222": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"203": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"213": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"223": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"233": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"204": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"214": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"224": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"234": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"244": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"205": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"215": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"225": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"235": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"245": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"255": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"206": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"216": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"226": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"236": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"246": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"256": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"266": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push",
+			"302": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"312": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"322": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"303": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"313": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"323": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"333": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"304": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"314": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"324": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"334": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"344": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"305": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"315": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"325": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"335": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"345": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"355": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"306": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"316": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"326": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"336": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"346": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"356": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"366": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"402": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"412": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"422": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"403": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"413": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"423": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"433": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"404": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"414": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"424": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"434": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"444": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"405": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"415": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"425": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"435": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"445": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"455": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"406": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"416": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"426": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"436": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"446": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"456": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"466": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: tide slow",
+			"502": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"512": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"522": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"503": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"513": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"523": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"533": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"504": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"514": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"524": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"534": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"544": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"505": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"515": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"525": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"535": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"545": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"555": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"506": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"516": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"526": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"536": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"546": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"556": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"566": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"602": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"612": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"622": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"603": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"613": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"623": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"633": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"604": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"614": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"624": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"634": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"644": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"605": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"615": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"625": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"635": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"645": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"655": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"606": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"616": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"626": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"636": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"646": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"656": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"666": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"702": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"712": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"722": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"703": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"713": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"723": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"733": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"704": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"714": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"724": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"734": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"744": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"705": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"715": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"725": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"735": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"745": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"755": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"706": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"716": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"726": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"736": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"746": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"756": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"766": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +50% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"802": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"812": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"822": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"803": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"813": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"823": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"833": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"804": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"814": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"824": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"834": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"844": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"805": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"815": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"825": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"835": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"845": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"855": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"806": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"816": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"826": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"836": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"846": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"856": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"866": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move",
+			"902": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"912": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"922": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"903": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"913": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"923": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"933": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"904": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"914": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"924": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"934": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"944": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"905": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"915": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"925": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"935": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"945": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"955": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"906": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"916": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"926": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"936": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"946": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"956": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"966": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun",
+			"1002": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1012": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1022": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1003": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1013": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1023": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1033": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1004": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1014": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1024": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1034": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1044": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1005": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1015": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1025": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1035": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1045": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1055": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1006": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1016": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1026": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1036": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1046": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1056": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1066": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push",
+			"1102": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1112": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1122": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1103": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1113": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1123": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1133": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1104": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1114": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1124": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1134": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1144": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1105": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1115": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1125": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1135": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1145": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1155": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1106": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1116": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1126": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1136": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1146": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1156": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1166": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push",
+			"1202": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1212": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1222": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1203": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1213": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1223": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1233": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1204": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1214": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1224": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1234": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1244": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1205": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1215": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1225": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1235": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1245": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1255": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1206": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1216": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1226": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1236": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1246": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1256": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1266": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: tide slow",
+			"1302": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1312": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1322": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1303": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1313": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1323": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1333": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1304": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1314": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1324": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1334": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1344": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1305": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1315": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1325": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1335": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1345": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1355": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1306": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1316": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1326": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1336": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1346": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1356": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1366": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, tide slow",
+			"1402": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1412": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1422": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1403": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1413": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1423": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1433": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1404": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1414": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1424": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1434": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1444": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1405": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1415": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1425": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1435": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1445": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1455": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1406": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1416": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1426": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1436": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1446": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1456": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1466": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: wind push, tide slow",
+			"1502": "{Aramitama}\n0/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1512": "{Aramitama}\n1/2 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1522": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1503": "{Aramitama}\n0/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1513": "{Aramitama}\n1/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1523": "{Aramitama}\n2/3 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1533": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1504": "{Aramitama}\n0/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1514": "{Aramitama}\n1/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1524": "{Aramitama}\n2/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1534": "{Aramitama}\n3/4 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1544": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1505": "{Aramitama}\n0/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1515": "{Aramitama}\n1/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1525": "{Aramitama}\n2/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1535": "{Aramitama}\n3/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1545": "{Aramitama}\n4/5 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1555": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1506": "{Aramitama}\n0/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1516": "{Aramitama}\n1/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1526": "{Aramitama}\n2/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1536": "{Aramitama}\n3/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1546": "{Aramitama}\n4/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1556": "{Aramitama}\n5/6 stored; when full, the next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow",
+			"1566": "{Aramitama: Full}\nThe next blow is a finisher\nFinisher: +75% damage plus the unit's own move\nAdds: thunder stun, wind push, tide slow"
+		}
+	},
+	"AOM_JAP_SHOW_ULT": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Ultimate Ready}",
+		"graphics": {
+			"icon": "aom/jap/abicons/whirl.png"
+		},
+		"valueDescriptions": {
+			"1": "{Ultimate: Ama-no-Iwato (ready)}\nFires when your total Health first falls below half\nCleanses; army heals/revives (hero level x 10); humans +2 Att/Def",
+			"2": "{Ultimate: Moonlit Night (ready)}\nFires at the start of round 3\nFull moon 2 rounds: 50% chance to strike again after attacking",
+			"4": "{Ultimate: Divine Slash (ready)}\nFires at the start of round 2\nCleaves the enemy row with most Health: hero level x 20 damage, stun 1 round",
+			"5": "{Ultimate: Dance at the Rock Cave (ready)}\nFires after your troops are first hit by a negative spell\nArmy cleansed, Morale +2 for 2 rounds",
+			"6": "{Ultimate: Kappa Swamp (ready)}\nFires when enemies first enter your half (checked each round and after enemy melee)\nEnemy ground troops in your half: Speed -3 for 2 rounds; humanoids bleed",
+			"7": "{Ultimate: Sacred Gate (ready)}\nFires after your hero casts the first god power\nThat god power is cast again at once for free",
+			"9": "{Ultimate: Thunder Strike (ready)}\nFires at the start of round 2\n3 lightning rings where enemies are thickest: hero level x 6 damage, stun",
+			"10": "{Ultimate: Gale Strike (ready)}\nFires when ground enemies first enter your half (not flyers; checked each round and after enemy melee)\nGround enemies in that row: hero level x 6 damage, blown back 3 hexes",
+			"11": "{Ultimate: Dragon Typhoon (ready)}\nFires at the start of round 3, spins for 3 rounds\nA typhoon grows ring by ring where enemies are thickest: hero level x 8 damage per round"
+		}
+	},
+	"AOM_JAP_SHOW_YAN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kotodama}",
+		"graphics": {
+			"icon": "aom/jap/abicons/shikigami.png"
+		},
+		"valueDescriptions": {
+			"1": "{Kotodama}\nNo god power cast this battle yet.\nGod power chain: next god power +30%.",
+			"3": "{Kotodama}\nNo god power cast this battle yet.\nFirst god power +10% (Wisdom link).\nGod power chain: next god power +30%.",
+			"10": "{Kotodama}\nNo god power cast this battle yet.\nEach god power: +1 Moonshadow and Aramitama.",
+			"11": "{Kotodama}\nNo god power cast this battle yet.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"12": "{Kotodama}\nNo god power cast this battle yet.\nFirst god power +10% (Wisdom link).\nEach god power: +1 Moonshadow and Aramitama.",
+			"13": "{Kotodama}\nNo god power cast this battle yet.\nFirst god power +10% (Wisdom link).\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"20": "{Kotodama}\nNo god power cast this battle yet.\nEach god power: +1 Moonshadow and Aramitama.",
+			"21": "{Kotodama}\nNo god power cast this battle yet.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"22": "{Kotodama}\nNo god power cast this battle yet.\nFirst god power +10% (Wisdom link).\nEach god power: +1 Moonshadow and Aramitama.",
+			"23": "{Kotodama}\nNo god power cast this battle yet.\nFirst god power +10% (Wisdom link).\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"30": "{Kotodama}\nNo god power cast this battle yet.\nEach god power: +1 Moonshadow and Aramitama.",
+			"31": "{Kotodama}\nNo god power cast this battle yet.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"32": "{Kotodama}\nNo god power cast this battle yet.\nFirst god power +10% (Wisdom link).\nEach god power: +1 Moonshadow and Aramitama.",
+			"33": "{Kotodama}\nNo god power cast this battle yet.\nFirst god power +10% (Wisdom link).\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"101": "{Kotodama}\nLast god power: Sun Shield.\nGod power chain: next god power +30%.",
+			"110": "{Kotodama}\nLast god power: Sun Shield.\nA different one next: +10%; Sun Shield again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"111": "{Kotodama}\nLast god power: Sun Shield.\nA different one next: +10%; Sun Shield again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"120": "{Kotodama}\nLast god power: Sun Shield.\nA different one next: +15%; Sun Shield again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"121": "{Kotodama}\nLast god power: Sun Shield.\nA different one next: +15%; Sun Shield again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"130": "{Kotodama}\nLast god power: Sun Shield.\nA different one next: +20%; Sun Shield again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"131": "{Kotodama}\nLast god power: Sun Shield.\nA different one next: +20%; Sun Shield again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"201": "{Kotodama}\nLast god power: New Moon.\nGod power chain: next god power +30%.",
+			"210": "{Kotodama}\nLast god power: New Moon.\nA different one next: +10%; New Moon again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"211": "{Kotodama}\nLast god power: New Moon.\nA different one next: +10%; New Moon again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"220": "{Kotodama}\nLast god power: New Moon.\nA different one next: +15%; New Moon again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"221": "{Kotodama}\nLast god power: New Moon.\nA different one next: +15%; New Moon again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"230": "{Kotodama}\nLast god power: New Moon.\nA different one next: +20%; New Moon again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"231": "{Kotodama}\nLast god power: New Moon.\nA different one next: +20%; New Moon again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"301": "{Kotodama}\nLast god power: Kusanagi Sword.\nGod power chain: next god power +30%.",
+			"310": "{Kotodama}\nLast god power: Kusanagi Sword.\nA different one next: +10%; Kusanagi Sword again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"311": "{Kotodama}\nLast god power: Kusanagi Sword.\nA different one next: +10%; Kusanagi Sword again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"320": "{Kotodama}\nLast god power: Kusanagi Sword.\nA different one next: +15%; Kusanagi Sword again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"321": "{Kotodama}\nLast god power: Kusanagi Sword.\nA different one next: +15%; Kusanagi Sword again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"330": "{Kotodama}\nLast god power: Kusanagi Sword.\nA different one next: +20%; Kusanagi Sword again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"331": "{Kotodama}\nLast god power: Kusanagi Sword.\nA different one next: +20%; Kusanagi Sword again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"401": "{Kotodama}\nLast god power: Kappa Swamp.\nGod power chain: next god power +30%.",
+			"410": "{Kotodama}\nLast god power: Kappa Swamp.\nA different one next: +10%; Kappa Swamp again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"411": "{Kotodama}\nLast god power: Kappa Swamp.\nA different one next: +10%; Kappa Swamp again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"420": "{Kotodama}\nLast god power: Kappa Swamp.\nA different one next: +15%; Kappa Swamp again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"421": "{Kotodama}\nLast god power: Kappa Swamp.\nA different one next: +15%; Kappa Swamp again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"430": "{Kotodama}\nLast god power: Kappa Swamp.\nA different one next: +20%; Kappa Swamp again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"431": "{Kotodama}\nLast god power: Kappa Swamp.\nA different one next: +20%; Kappa Swamp again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"501": "{Kotodama}\nLast god power: Sacred Tree Spirit.\nGod power chain: next god power +30%.",
+			"510": "{Kotodama}\nLast god power: Sacred Tree Spirit.\nA different one next: +10%; Sacred Tree Spirit again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"511": "{Kotodama}\nLast god power: Sacred Tree Spirit.\nA different one next: +10%; Sacred Tree Spirit again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"520": "{Kotodama}\nLast god power: Sacred Tree Spirit.\nA different one next: +15%; Sacred Tree Spirit again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"521": "{Kotodama}\nLast god power: Sacred Tree Spirit.\nA different one next: +15%; Sacred Tree Spirit again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"530": "{Kotodama}\nLast god power: Sacred Tree Spirit.\nA different one next: +20%; Sacred Tree Spirit again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"531": "{Kotodama}\nLast god power: Sacred Tree Spirit.\nA different one next: +20%; Sacred Tree Spirit again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"601": "{Kotodama}\nLast god power: Hunting Shrine.\nGod power chain: next god power +30%.",
+			"610": "{Kotodama}\nLast god power: Hunting Shrine.\nA different one next: +10%; Hunting Shrine again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"611": "{Kotodama}\nLast god power: Hunting Shrine.\nA different one next: +10%; Hunting Shrine again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"620": "{Kotodama}\nLast god power: Hunting Shrine.\nA different one next: +15%; Hunting Shrine again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"621": "{Kotodama}\nLast god power: Hunting Shrine.\nA different one next: +15%; Hunting Shrine again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"630": "{Kotodama}\nLast god power: Hunting Shrine.\nA different one next: +20%; Hunting Shrine again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"631": "{Kotodama}\nLast god power: Hunting Shrine.\nA different one next: +20%; Hunting Shrine again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"701": "{Kotodama}\nLast god power: Shogunate.\nGod power chain: next god power +30%.",
+			"710": "{Kotodama}\nLast god power: Shogunate.\nA different one next: +10%; Shogunate again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"711": "{Kotodama}\nLast god power: Shogunate.\nA different one next: +10%; Shogunate again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"720": "{Kotodama}\nLast god power: Shogunate.\nA different one next: +15%; Shogunate again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"721": "{Kotodama}\nLast god power: Shogunate.\nA different one next: +15%; Shogunate again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"730": "{Kotodama}\nLast god power: Shogunate.\nA different one next: +20%; Shogunate again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"731": "{Kotodama}\nLast god power: Shogunate.\nA different one next: +20%; Shogunate again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"801": "{Kotodama}\nLast god power: Thunder Strike.\nGod power chain: next god power +30%.",
+			"810": "{Kotodama}\nLast god power: Thunder Strike.\nA different one next: +10%; Thunder Strike again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"811": "{Kotodama}\nLast god power: Thunder Strike.\nA different one next: +10%; Thunder Strike again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"820": "{Kotodama}\nLast god power: Thunder Strike.\nA different one next: +15%; Thunder Strike again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"821": "{Kotodama}\nLast god power: Thunder Strike.\nA different one next: +15%; Thunder Strike again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"830": "{Kotodama}\nLast god power: Thunder Strike.\nA different one next: +20%; Thunder Strike again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"831": "{Kotodama}\nLast god power: Thunder Strike.\nA different one next: +20%; Thunder Strike again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"901": "{Kotodama}\nLast god power: Gale Strike.\nGod power chain: next god power +30%.",
+			"910": "{Kotodama}\nLast god power: Gale Strike.\nA different one next: +10%; Gale Strike again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"911": "{Kotodama}\nLast god power: Gale Strike.\nA different one next: +10%; Gale Strike again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"920": "{Kotodama}\nLast god power: Gale Strike.\nA different one next: +15%; Gale Strike again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"921": "{Kotodama}\nLast god power: Gale Strike.\nA different one next: +15%; Gale Strike again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"930": "{Kotodama}\nLast god power: Gale Strike.\nA different one next: +20%; Gale Strike again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"931": "{Kotodama}\nLast god power: Gale Strike.\nA different one next: +20%; Gale Strike again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1001": "{Kotodama}\nLast god power: Divine Slash.\nGod power chain: next god power +30%.",
+			"1010": "{Kotodama}\nLast god power: Divine Slash.\nA different one next: +10%; Divine Slash again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1011": "{Kotodama}\nLast god power: Divine Slash.\nA different one next: +10%; Divine Slash again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1020": "{Kotodama}\nLast god power: Divine Slash.\nA different one next: +15%; Divine Slash again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1021": "{Kotodama}\nLast god power: Divine Slash.\nA different one next: +15%; Divine Slash again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1030": "{Kotodama}\nLast god power: Divine Slash.\nA different one next: +20%; Divine Slash again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1031": "{Kotodama}\nLast god power: Divine Slash.\nA different one next: +20%; Divine Slash again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1101": "{Kotodama}\nLast god power: Dragon Typhoon.\nGod power chain: next god power +30%.",
+			"1110": "{Kotodama}\nLast god power: Dragon Typhoon.\nA different one next: +10%; Dragon Typhoon again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1111": "{Kotodama}\nLast god power: Dragon Typhoon.\nA different one next: +10%; Dragon Typhoon again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1120": "{Kotodama}\nLast god power: Dragon Typhoon.\nA different one next: +15%; Dragon Typhoon again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1121": "{Kotodama}\nLast god power: Dragon Typhoon.\nA different one next: +15%; Dragon Typhoon again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1130": "{Kotodama}\nLast god power: Dragon Typhoon.\nA different one next: +20%; Dragon Typhoon again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1131": "{Kotodama}\nLast god power: Dragon Typhoon.\nA different one next: +20%; Dragon Typhoon again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1201": "{Kotodama}\nLast god power: Sacred Gate.\nGod power chain: next god power +30%.",
+			"1210": "{Kotodama}\nLast god power: Sacred Gate.\nA different one next: +10%; Sacred Gate again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1211": "{Kotodama}\nLast god power: Sacred Gate.\nA different one next: +10%; Sacred Gate again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1220": "{Kotodama}\nLast god power: Sacred Gate.\nA different one next: +15%; Sacred Gate again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1221": "{Kotodama}\nLast god power: Sacred Gate.\nA different one next: +15%; Sacred Gate again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1230": "{Kotodama}\nLast god power: Sacred Gate.\nA different one next: +20%; Sacred Gate again: no bonus.\nEach god power: +1 Moonshadow and Aramitama.",
+			"1231": "{Kotodama}\nLast god power: Sacred Gate.\nA different one next: +20%; Sacred Gate again: no bonus.\nGod power chain: next god power +30%.\nEach god power: +1 Moonshadow and Aramitama."
+		}
+	},
+	"AOM_JAP_STUNNED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Stunned}\nLoses its next turn",
+		"graphics": {
+			"icon": "aom/jap/abicons/stunned.png"
+		}
+	},
+	"AOM_JAP_MOON_FOX": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_SCR_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_TINT_STUN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_TINT_TERROR": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_TINT_AGED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_TINT_DRUNK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_TINT_SWAMP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HYAKKI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HYAKKI_SEEN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HYAKKI_TICK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HYAKKI_PICK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HYAKKI_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_JAP_HYAKKI_LEFT": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Night Parade of Demons}\nDawn in ${val} rounds, then the yokai leave",
+		"graphics": {
+			"icon": "aom/jap/abicons/gpLeave.png"
+		}
+	}
+}
