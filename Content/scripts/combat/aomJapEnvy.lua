@@ -18,7 +18,9 @@ function Script:onRoundStart(server, battle, unit)
 	for i = 1, math.min(self.balls or 1, #foes) do list[#list + 1] = { u = foes[i], hp = hp }; us[#us + 1] = foes[i] end
 	G.anim(server, battle, us, G.FX.fireball, true)
 	local total = G.hurt(server, battle, list)
-	server:refreshBattleUnits(battle)
-	if total > 0 then G.log(server, battle, 9, { G.name(unit) }, { #us, total }) end
+	if G.real(server) then      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
+		server:refreshBattleUnits(battle)
+		if total > 0 then G.log(server, battle, 9, { G.name(unit) }, { #us, total }) end
+	end
 end
 return Script

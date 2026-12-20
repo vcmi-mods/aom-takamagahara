@@ -13,8 +13,11 @@ function Script:onRoundStart(server, battle, unit)
 	local hp = self.val or 0
 	if hp <= 0 then return end
 	G.anim(server, battle, { unit }, bleed and G.FX.bleed or G.FX.fire, true)
+	local name = G.name(unit)      -- 2026-12-13 (QA14): take the name before the damage (singular or plural by the count before the damage)
 	local d = G.hurt(server, battle, { { u = unit, hp = hp } })
-	server:refreshBattleUnits(battle)
-	if d > 0 then G.log(server, battle, bleed and 6 or 5, { G.name(unit) }, { d }) end
+	if G.real(server) then      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
+		server:refreshBattleUnits(battle)
+		if d > 0 then G.log(server, battle, bleed and 6 or 5, { name }, { d }) end
+	end
 end
 return Script

@@ -2880,6 +2880,9 @@
 		"class": "aomJapSusanooClass",
 		"female": false,
 		"special": false,
+		"spellbook": [
+			"iceBolt"
+		],
 		"texts": {
 			"name": "Susanoo",
 			"biography": "God of storms and the sea, born when Izanagi washed his nose. Cast out of Takamagahara for his rampage, he came to Izumo, got the Yamata no Orochi drunk on Yashiori sake, cut off its eight heads and found the Ame-no-Murakumo sword in its tail.",

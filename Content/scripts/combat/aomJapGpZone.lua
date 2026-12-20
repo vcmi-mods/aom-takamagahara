@@ -44,20 +44,21 @@ function Script.settle(server, battle, side, info, val, real)
 			if G.human(battle, u) and not u:isInvincible() and not immune(u, "water") and (pick == nil or u:getAvailableHealth() > pick:getAvailableHealth()) then pick = u end
 		end
 		local n, total = 0, 0
+		local pname = pick and G.name(pick)      -- 2026-12-13 (QA14): take the name before the damage
 		if pick then
 			n, total = hurt(server, battle, { pick }, val, info.animation, real)
 			if pick:isAlive() then G.stun(server, battle, pick, 1) end
 		end
 		if real then
 			if #foes > 0 then      -- 826: when nobody was dragged, use a line without a name (an empty string would be read as a text ID and raise an error)
-				if pick then Sac.log(server, battle, 61, { G.name(pick) }, { #foes, total }) else Sac.log(server, battle, 66, {}, { #foes }) end
+				if pick then Sac.log(server, battle, 61, { pname }, { #foes, total }) else Sac.log(server, battle, 66, {}, { #foes }) end
 			elseif info.cast then Sac.log(server, battle, 76, {}, {}) end      -- 828
 			server:refreshBattleUnits(battle)
 		end
 	elseif kind == "tree" then
 		local nt = 0
 		for _, u in ipairs(units(battle, function(u) return u:getSide() == side and d(u) <= r and G.myth(u) and not u:copy():isSummoned() and not u:hasBonuses({ type = "AOM_JAP_REBORN" }) end)) do
-			add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomJapRebirth", val = val, turns = 1, stacking = "aomJapGpTree", hidden = true })
+			add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-takamagahara:aomJapRebirth", val = val, turns = 1, stacking = "aomJapGpTree", hidden = true })
 			add(server, battle, u, { type = "AOM_JAP_GP_TREE", val = val, turns = 1, stacking = "aomJapGpTreeMark" })
 			nt = nt + 1
 		end
@@ -142,7 +143,7 @@ function Script:onRoundStart(server, battle, unit, other)
 		if mine:size() > 0 then
 			P.removeExact(server, battle, u, mine)
 			if info.left > 0 and u:isAlive() then
-				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomJapGpZone", val = self.val or 0, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-takamagahara:aomJapGpZone", val = self.val or 0, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 					sourceType = ENUM.BonusSource.other, stacking = tag, addInfo = info }, true)
 			end
 		end

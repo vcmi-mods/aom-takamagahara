@@ -57,9 +57,10 @@ function Script:onBattleStart(server, battle, unit)
 		local t = strongest(foes(battle, unit))
 		if t == nil then return end
 		G.anim(server, battle, { t }, G.FX.aim, true)
+		local tname = G.name(t)      -- 2026-12-13 (QA14): take the name before the damage
 		local d = G.hurt(server, battle, { { u = t, hp = 15 * lv(unit) } })
 		server:refreshBattleUnits(battle)
-		G.log(server, battle, 21, { G.name(t) }, { d })
+		G.log(server, battle, 21, { tname }, { d })
 	elseif m == "takeru" then
 		local t = strongest(foes(battle, unit))
 		if t == nil then return end
@@ -135,7 +136,7 @@ function Script:onActionFinished(server, battle, unit, other)
 			G.add(server, battle, v, { type = "MORALE", val = 1, tag = "aomJapOto" })
 			local miss = v:getBaseAmount() * v:getMaxHealth() - v:getAvailableHealth()
 			local hp = math.min(miss, math.floor(v:getBaseAmount() * v:getMaxHealth() * 0.2))
-			if hp > 0 then server:healUnit(battle, v, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent); total = total + hp end
+			if hp > 0 then total = total + (server:healUnit(battle, v, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0) end      -- 2026-12-13 (QA14): add up the amount actually restored (heal only tops up the first unit)
 		end
 		G.anim(server, battle, mine_, G.FX.revive, true)
 		server:refreshBattleUnits(battle)

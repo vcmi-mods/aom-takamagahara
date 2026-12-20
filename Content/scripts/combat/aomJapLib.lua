@@ -78,7 +78,7 @@ function M.hurt(server, battle, list)   -- list = { {u, hp} }, returns total dam
 	local total = 0
 	for _, h in ipairs(list) do
 		local d = math.min(h.hp, h.u:getAvailableHealth())
-		if d > 0 then server:damageUnit(battle, h.u, d); total = total + d end
+		if d > 0 then total = total + (server:damageUnit(battle, h.u, d) or 0) end      -- 2026-12-13 (QA14): add up the damage actually dealt by damageUnit
 	end
 	return total
 end
@@ -123,7 +123,7 @@ function M.tint(server, battle, u, kind)
 	if not ok then return end
 	local v = battle:getUnitByID(u:unitID())
 	if v and v:hasBonuses({ type = e[2] }) and v:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomJapTint" end):size() == 0 then
-		M.add(server, battle, v, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomJapTint", val = 1, hidden = true, tag = "aomJapTint" })
+		M.add(server, battle, v, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-takamagahara:aomJapTint", val = 1, hidden = true, tag = "aomJapTint" })
 	end
 end
 --- Burning (aomJapBurn): dmg fire damage at the start of each turn, for turns turns; fire-immune units are not affected (bleeding uses the same script, see M.bleed)
@@ -131,7 +131,7 @@ function M.ignite(server, battle, u, dmg, turns)
 	if not u:isAlive() or M.immune(u, "fire") or dmg <= 0 then return false end
 	M.drop(server, battle, u, "AOM_JAP_BURNING")
 	M.dropTag(server, battle, u, "aomJapBurn")
-	M.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomJapBurn", val = dmg, turns = turns + 1, tag = "aomJapBurn", hidden = true })
+	M.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-takamagahara:aomJapBurn", val = dmg, turns = turns + 1, tag = "aomJapBurn", hidden = true })
 	M.add(server, battle, u, { type = "AOM_JAP_BURNING", val = dmg, turns = turns + 1 })
 	return true
 end
@@ -140,7 +140,7 @@ function M.bleed(server, battle, u, dmg, turns)
 	if not u:isAlive() or not u:isLiving() or dmg <= 0 then return false end
 	M.dropTag(server, battle, u, "aomJapBleed")
 	M.drop(server, battle, u, "AOM_JAP_BLEEDING")
-	M.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomJapBurn", val = dmg, addInfo = { mode = "bleed" }, turns = turns + 1, tag = "aomJapBleed", hidden = true })
+	M.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-takamagahara:aomJapBurn", val = dmg, addInfo = { mode = "bleed" }, turns = turns + 1, tag = "aomJapBleed", hidden = true })
 	M.add(server, battle, u, { type = "AOM_JAP_BLEEDING", val = dmg, turns = turns + 1 })
 	return true
 end

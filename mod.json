@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"author": "yche2990",
 	"contact": "https://github.com/vcmi-mods/aom-takamagahara",
 	"modType": "Expansion",
@@ -19,6 +19,14 @@
 	"changelog": {
 		"0.1.0": [
 			"First public release"
+		],
+		"0.1.1": [
+			"Susanoo starts with a spell book (Ice Bolt)",
+			"Fixed the ambient sounds of the Jorogumo Falls, the Riverbank and Mount Katsuragi (they referred to a sound that does not exist)",
+			"Own spell-targeting cursors for god powers (no other mod needed)",
+			"Outside dwellings can now appear as random dwellings on random maps",
+			"Battle scripts: damage, healing and counters now use the amounts actually dealt or restored; nothing is shown or logged while the AI simulates; shooters without ammo count as melee units",
+			"The town hall background is a palette image again (fixes a blue strip in the lower left corner)"
 		]
 	},
 	"creatures": [

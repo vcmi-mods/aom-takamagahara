@@ -298,7 +298,9 @@ function Script:onRoundStart(server, battle, unit)
 		local hp = (k >= 1) and 2 or 1
 		local n = 0
 		for _, u in ipairs(mine(battle, side)) do
-			if G.human(battle, u) and u:getAvailableHealth() < u:getTotalHealth() then server:healUnit(battle, u, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent); n = n + 1 end
+			if G.human(battle, u) and u:getAvailableHealth() < u:getTotalHealth() then
+				if (server:healUnit(battle, u, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0) > 0 then n = n + 1 end      -- 2026-12-13 (QA14): count only if health was really restored
+			end
 		end
 		if n > 0 and G.real(server) then G.log(server, battle, 77, {}, { n, hp }) end
 	end

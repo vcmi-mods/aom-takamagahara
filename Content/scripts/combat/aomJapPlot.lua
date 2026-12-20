@@ -31,17 +31,16 @@ local function round(self, server, battle, unit)
 		G.add(server, battle, unit, { type = "PRIMARY_SKILL", subtype = "primarySkill.attack", val = v, turns = 1, tag = "aomJapPlotRaiko" })
 		G.add(server, battle, unit, { type = "PRIMARY_SKILL", subtype = "primarySkill.defence", val = v, turns = 1, tag = "aomJapPlotRaikoDef" })
 		G.add(server, battle, unit, { type = "AOM_JAP_PLOT", val = 1, turns = 1, tag = "aomJapPlotMark" })
-		if k == "aomJapKagemasa" then G.screenOnce(server, battle, unit:getSide(), "Shitenno"); G.log(server, battle, 91, {}, { v }) end
+		if k == "aomJapKagemasa" and G.real(server) then G.screenOnce(server, battle, unit:getSide(), "Shitenno"); G.log(server, battle, 91, {}, { v }) end      -- 2026-12-13 (QA14): no battle log during AI simulation
 	elseif k == "aomJapSeimei" then
 		G.add(server, battle, unit, { type = "GENERAL_DAMAGE_REDUCTION", subtype = "damageTypeAll", val = self.val or 30, turns = 1, tag = "aomJapPlotKuzu" })
 		G.add(server, battle, unit, { type = "AOM_JAP_PLOT", val = 2, turns = 1, tag = "aomJapPlotMark" })
 	elseif k == "aomJapAzusa" then
 		G.add(server, battle, unit, { type = "STACKS_SPEED", val = 2, turns = 1, tag = "aomJapPlotKuzuSpd" })
 		G.add(server, battle, unit, { type = "AOM_JAP_PLOT", val = 2, turns = 1, tag = "aomJapPlotMark" })
-		G.screenOnce(server, battle, unit:getSide(), "Kuzunoha")
-		G.log(server, battle, 92, {}, {})
+		if G.real(server) then G.screenOnce(server, battle, unit:getSide(), "Kuzunoha"); G.log(server, battle, 92, {}, {}) end      -- 2026-12-13 (QA14): no battle log during AI simulation
 	end
-	server:refreshBattleUnits(battle)
+	if G.real(server) then server:refreshBattleUnits(battle) end      -- 2026-12-13 (QA14): no refresh during AI simulation
 end
 
 function Script:onRoundStart(server, battle, unit) round(self, server, battle, unit) end
