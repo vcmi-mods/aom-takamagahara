@@ -42,7 +42,7 @@ function Script:apply(mechanics, server, target)
 			L.setValue(server, battle, u, L.SEEN, 0)
 			L.setValue(server, battle, u, L.TICK, 0)
 			if not u:hasBonuses({ type = "BATTLE_EVENT_TRIGGER" }) or u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomJapHyakki" end):size() == 0 then
-				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomJapHyakki", val = 1, hidden = true, stacking = "aomJapHyakki",
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-takamagahara:aomJapHyakki", val = 1, hidden = true, stacking = "aomJapHyakki",
 					sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle }, false)
 			end
 		end

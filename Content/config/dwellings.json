@@ -78,7 +78,7 @@
 				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapDwell3",
 				"sounds": {
 					"ambient": [
-						"LOOPSWAM"
+						"LOOPFALL"
 					],
 					"visit": [
 						"MILITARY"
@@ -303,7 +303,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 7400, "rarity" : 40 }
 			},
 			"aomJapKappaRiver": {
 				"name": "Riverbank",
@@ -319,7 +320,7 @@
 				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapKappaRiver",
 				"sounds": {
 					"ambient": [
-						"LOOPSWAM"
+						"LOOPSWAR"
 					],
 					"visit": [
 						"MILITARY"
@@ -340,7 +341,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 3920, "rarity" : 40 }
 			},
 			"aomJapOnmyoryo": {
 				"name": "Onmyoryo",
@@ -386,7 +388,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": true
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 11610, "rarity" : 40 }
 			}
 		}
 	}

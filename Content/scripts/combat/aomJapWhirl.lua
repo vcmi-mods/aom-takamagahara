@@ -19,9 +19,10 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	if best == nil then return end
 	local hp = math.max(1, math.floor(main.damage * (self.val or 70) / 100))
 	G.anim(server, battle, { best }, G.FX.whirl, true)
+	local bname = G.name(best)      -- 2026-12-13 (QA14): take the name before the damage
 	local d = G.hurt(server, battle, { { u = best, hp = hp } })
 	if bl > 0 and best:isAlive() then G.bleed(server, battle, best, bl, 2) end
 	server:refreshBattleUnits(battle)
-	if d > 0 then G.log(server, battle, 3, { G.name(unit), G.name(best) }, { d }) end
+	if d > 0 then G.log(server, battle, 3, { G.name(unit), bname }, { d }) end
 end
 return Script

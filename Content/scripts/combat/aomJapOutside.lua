@@ -34,7 +34,7 @@ local function kage(self, server, battle, unit)
 		G.add(server, battle, v, { type = "AOM_JAP_KAGE", val = self.val or 30, turns = 1, tag = "aomJapKageMark" })
 		got[#got + 1] = v
 	end
-	if #got == 0 then return end
+	if #got == 0 or not G.real(server) then return end      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
 	server:refreshBattleUnits(battle)
 	G.log(server, battle, 94, {}, { #got })
 end
@@ -97,12 +97,14 @@ function Script:onRoundStart(server, battle, unit)
 		G.add(server, battle, unit, { type = "PRIMARY_SKILL", subtype = "primarySkill.attack", val = add, tag = "aomJapRage" })
 		G.add(server, battle, unit, { type = "AOM_JAP_RAGE", val = self.val or 50, tag = "aomJapRageMark" })
 		G.anim(server, battle, { unit }, G.FX.fire, true)
-		server:refreshBattleUnits(battle)
-		G.log(server, battle, 31, { G.name(unit) }, {})
+		if G.real(server) then      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
+			server:refreshBattleUnits(battle)
+			G.log(server, battle, 31, { G.name(unit) }, {})
+		end
 	elseif on and not low then
 		G.dropTag(server, battle, unit, "aomJapRage")
 		G.dropTag(server, battle, unit, "aomJapRageMark")
-		server:refreshBattleUnits(battle)
+		if G.real(server) then server:refreshBattleUnits(battle) end      -- 2026-12-13 (QA14)
 	end
 end
 

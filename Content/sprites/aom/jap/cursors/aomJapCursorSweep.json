@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/jap/cursors/aomJapCursorSweep/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomJapCursorSweep.png"
+		}
+	]
+}

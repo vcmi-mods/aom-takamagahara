@@ -71,7 +71,7 @@ function M.drop(server, battle, side, budget, left, tick)
 	M.setValue(server, battle, u, M.SEEN, math.max(0, tick - 1))
 	M.setValue(server, battle, u, M.TICK, tick)
 	M.setValue(server, battle, u, M.LEFT, left, true)
-	server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomJapHyakki", val = 1, hidden = true, stacking = "aomJapHyakki",
+	server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-takamagahara:aomJapHyakki", val = 1, hidden = true, stacking = "aomJapHyakki",
 		sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle }, false)
 	G.log(server, battle, 100, { c:getNameTextID(count) }, { count })
 	if not born then

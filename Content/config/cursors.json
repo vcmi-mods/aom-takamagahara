@@ -1,0 +1,7 @@
+// aom-takamagahara's own spell-targeting cursors (no other mod needed): the engine merges the config/cursors.json of every mod
+{
+	"aomJapCursorBless" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/jap/cursors/aomJapCursorBless", "frame" : 0 },
+	"aomJapCursorPlace" : { "pivotX" : 16, "pivotY" : 31, "animation" : "aom/jap/cursors/aomJapCursorPlace", "frame" : 0 },
+	"aomJapCursorStrike" : { "pivotX" : 16, "pivotY" : 31, "animation" : "aom/jap/cursors/aomJapCursorStrike", "frame" : 0 },
+	"aomJapCursorSweep" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/jap/cursors/aomJapCursorSweep", "frame" : 0 }
+}
