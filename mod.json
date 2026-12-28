@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"author": "yche2990",
 	"contact": "https://github.com/vcmi-mods/aom-takamagahara",
 	"modType": "Expansion",
@@ -31,6 +31,11 @@
 		"0.1.2": [
 			"Adventure map towns redrawn: the hard base plate is gone; towns now sit on original-style earth mounds with a short road and two player-coloured flags at the gate (a third flag on the capitol)",
 			"Battle creatures now come with ready-made outline images, so the selection outline follows the body and no longer traces the shadow baked into the sprite"
+		],
+		"0.1.3": [
+			"Wandering dwellings that hold several creatures now offer every one of them for recruitment; dwellings already placed on saved maps keep working",
+			"The computer's damage estimates follow the engine's higher limit on the attack and defence difference",
+			"Images use 256-colour palettes, so the download is much smaller; the game looks the same"
 		]
 	},
 	"creatures": [

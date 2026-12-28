@@ -1,4 +1,135 @@
 {
+	// Dwellings with several creatures belong here, so that every one of them can be recruited; the entries of the same name under Common only serve old saves
+	"core:creatureGeneratorSpecial": {
+		"types": {
+			"aomJapKappaRiver": {
+				"name": "Riverbank",
+				"creatures": [
+					[
+						"aomJapKappa"
+					],
+					[
+						"aomJapHonengyo"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapKappaRiver",
+				"sounds": {
+					"ambient": [
+						"LOOPSWAR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapKappaRiver.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 3920, "rarity" : 40 }
+			},
+			"aomJapOnmyoryo": {
+				"name": "Onmyoryo",
+				"creatures": [
+					[
+						"aomJapMiko"
+					],
+					[
+						"aomJapOnmyoji"
+					],
+					[
+						"aomJapWanyudo"
+					],
+					[
+						"aomJapOnmoraki"
+					],
+					[
+						"aomJapYukiOnna"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapOnmyoryo",
+				"sounds": {
+					"ambient": [
+						"LOOPCURS"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapOnmyoryo.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 11610, "rarity" : 40 }
+			},
+			"aomJapYokaiMountain": {
+				"name": "Yokai Mountain",
+				"creatures": [
+					[
+						"aomJapTengu"
+					],
+					[
+						"aomJapOni"
+					],
+					[
+						"aomJapRaiju"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-takamagahara/aomJapYokaiMountain",
+				"sounds": {
+					"ambient": [
+						"LOOPWIND"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/jap/map/aomJapYokaiMountain.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": false,
+				"rmg" : { "value" : 7400, "rarity" : 40 }
+			}
+		}
+	},
 	"core:creatureGeneratorCommon": {
 		"types": {
 			"aomJapDwell1": {
@@ -303,8 +434,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": false,
-				"rmg" : { "value" : 7400, "rarity" : 40 }
+				"bannedForRandomDwelling": true,
+				"rmg": {"value": 999999999, "rarity": 1}
 			},
 			"aomJapKappaRiver": {
 				"name": "Riverbank",
@@ -341,8 +472,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": false,
-				"rmg" : { "value" : 3920, "rarity" : 40 }
+				"bannedForRandomDwelling": true,
+				"rmg": {"value": 999999999, "rarity": 1}
 			},
 			"aomJapOnmyoryo": {
 				"name": "Onmyoryo",
@@ -388,8 +519,8 @@
 						]
 					}
 				},
-				"bannedForRandomDwelling": false,
-				"rmg" : { "value" : 11610, "rarity" : 40 }
+				"bannedForRandomDwelling": true,
+				"rmg": {"value": 999999999, "rarity": 1}
 			}
 		}
 	}
