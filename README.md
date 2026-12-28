@@ -2,7 +2,9 @@
 
 **神话时代：高天原** — the Takamagahara town of *Age of Mythology: Retold*, the High Plain of Heaven of Amaterasu, Tsukuyomi and Susanoo, for [VCMI](https://vcmi.eu).
 
-![Loading screen](screenshots/01-takamagahara-loading.png)
+![Town](screenshots/01-town.png)
+
+![Creatures and their upgrades](screenshots/03-creatures-high.png)
 
 ## Contents
 
