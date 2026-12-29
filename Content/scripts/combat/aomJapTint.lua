@@ -25,4 +25,6 @@ local function sweep(server, battle, unit)
 	if left == 0 then G.dropTag(server, battle, unit, "aomJapTint") end
 end
 function Script:onRoundStart(server, battle, unit) sweep(server, battle, unit) end
+-- dispelled or cured in between: the tint goes at the end of that action, not at the next round
+function Script:onActionFinished(server, battle, unit) sweep(server, battle, unit) end
 return Script

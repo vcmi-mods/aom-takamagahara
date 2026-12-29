@@ -726,7 +726,8 @@
 					"rings": {
 						"type": "aomJapGpZoneEffect",
 						"kind": "thunder",
-						"turns": 3,
+						"turns": 2,
+						"extraTurns": 0,
 						"gods": [
 							3
 						],
@@ -966,22 +967,22 @@
 				}
 			},
 			"none": {
-				"description": "{Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 20) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"description": "{Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 20) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect and 1 more round when cast by a hero of Susanoo.",
 				"cost": 25,
 				"power": 20
 			},
 			"basic": {
-				"description": "{Basic Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 20) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"description": "{Basic Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 20) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect and 1 more round when cast by a hero of Susanoo.",
 				"cost": 20,
 				"power": 20
 			},
 			"advanced": {
-				"description": "{Advanced Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 30) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"description": "{Advanced Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 30) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect and 1 more round when cast by a hero of Susanoo.",
 				"cost": 18,
 				"power": 30
 			},
 			"expert": {
-				"description": "{Expert Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 40) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect when cast by a hero of Susanoo.",
+				"description": "{Expert Dragon Typhoon}\n\nWatatsumi descends as a dragon and raises a typhoon on the chosen hex for 3 rounds: it catches the ring around it when cast and one more ring at the start of each round; enemies caught take (Power x 8 + 40) damage each time and are flung to empty hexes at the storm's edge.\n{Affinity}: +25% effect and 1 more round when cast by a hero of Susanoo.",
 				"cost": 15,
 				"power": 40
 			}

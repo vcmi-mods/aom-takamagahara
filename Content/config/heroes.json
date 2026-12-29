@@ -3434,7 +3434,7 @@
 			"specialty": {
 				"name": "Into the Sea",
 				"tooltip": "Into the Sea",
-				"description": "{Into the Sea}: when your first stack is wiped out, the others recover 20% Health and gain +1 Morale.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "{Into the Sea}: when your first stack is wiped out, the others recover 20% Health (no resurrection) and gain +1 Morale.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {

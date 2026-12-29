@@ -320,7 +320,7 @@
 				0,
 				-1
 			],
-			"primaryResource": "sulfur",
+			"primaryResource": "crystal",
 			"mageGuild": 5,
 			"defaultTavern": 5,
 			"moatAbility": "castleMoat",
@@ -892,13 +892,13 @@
 				},
 				"resourceSilo": {
 					"name": "Resource Silo",
-					"description": "The Resource Silo provides 1 extra sulfur per day.",
+					"description": "The Resource Silo provides 1 extra crystal per day.",
 					"cost": {
 						"gold": 5000,
 						"ore": 5
 					},
 					"produce": {
-						"sulfur": 1
+						"crystal": 1
 					},
 					"requires": [
 						"marketplace"

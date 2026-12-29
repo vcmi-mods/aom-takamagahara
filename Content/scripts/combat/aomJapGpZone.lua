@@ -47,7 +47,7 @@ function Script.settle(server, battle, side, info, val, real)
 		local pname = pick and G.name(pick)      -- 2026-12-13 (QA14): take the name before the damage
 		if pick then
 			n, total = hurt(server, battle, { pick }, val, info.animation, real)
-			if pick:isAlive() then G.stun(server, battle, pick, 1) end
+			if pick:isAlive() then G.stun(server, battle, pick, 1, nil, info.fresh) end
 		end
 		if real then
 			if #foes > 0 then      -- 826: when nobody was dragged, use a line without a name (an empty string would be read as a text ID and raise an error)
@@ -72,7 +72,7 @@ function Script.settle(server, battle, side, info, val, real)
 			return dd == ring
 		end)
 		local n, total = hurt(server, battle, foes, val, info.animation, real)
-		for _, u in ipairs(foes) do if u:isAlive() then G.stun(server, battle, u, 1) end end
+		for _, u in ipairs(foes) do if u:isAlive() then G.stun(server, battle, u, 1, nil, info.fresh) end end
 		if real then
 			if n > 0 then Sac.log(server, battle, 62, {}, { ring, n, total })
 			elseif info.cast then      -- 828: the first ring must be visible even when it hits nothing
@@ -133,10 +133,11 @@ function Script:onRoundStart(server, battle, unit, other)
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:isAlive() and u:getSide() == side and u:unitID() < unit:unitID() end)) do
 		if myTag(u, x, y) == tag then return end      -- not the leader
 	end
-	local info = { kind = self.kind, x = x, y = y, radius = self.radius or 1, animation = self.animation or "", left = self.left or 1, ring = self.ring or 1, spell = self.spell or "" }
+	local info = { kind = self.kind, x = x, y = y, radius = self.radius or 1, animation = self.animation or "", left = self.left or 1, ring = self.ring or 1, spell = self.spell or "", fresh = true }
 	local real = Sac.real(server)
 	if info.kind == "thunder" or info.kind == "typhoon" then info.ring = info.ring + 1 end
 	Script.settle(server, battle, side, info, self.val or 0, real)
+	info.fresh = nil      -- only for this settlement; it is not one of the parameters written back below
 	info.left = info.left - 1
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:getSide() == side end)) do
 		local mine = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end)
