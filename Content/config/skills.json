@@ -38,7 +38,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Kannagara}\n\nWorks by the hero's class:\nAmaterasu (Buke): human troops' stack XP +50%;\nTsukuyomi (Onmyoryo): moon advances at 8 Moonshadow; Hasten 1 times;\nSusanoo (Aragami): finisher at 3 Aramitama.\n(Unlearned: Amaterasu human XP +25%, moon at 8 Moonshadow,\nfinisher at 4 Aramitama.)\n\n{#F800F8|Synergies}\n{#D7D7D7|Leadership}: human troops of Samurai General rank or higher +1 Morale.\n{#D7D7D7|Mysticism}: Hasten the Moon once more each battle.\n{#002366|Yamata no Orochi}: one extra retaliation when Aramitama is full.\n{#D7D7D7|Kotodama}: each god power adds 1 Moonshadow and Aramitama each.",
+			"description": "{Basic Kannagara}\n\nWorks by the hero's class:\n\n{Buke} (Amaterasu): human troops' stack experience +50%.\n\n{Onmyoryo} (Tsukuyomi): each time a unit waits, defends or is hit you gain 1 Moonshadow; at 8 the moon changes phase. A god power changes it at once, 1 time per battle (hastening). New: ranged and spell damage taken -30%; Waxing: silk, dread roar and Yomi return +50%; Full: 30% chance to strike again after attacking; Waning: enemy Morale -1.\n\n{Aragami} (Susanoo): mythic troops gain 1 Aramitama whenever they attack or are hit; the blow that reaches 3 becomes a finisher for +50% damage.\n\n{#F800F8|Synergies}\n{#D7D7D7|Leadership}: human troops of Samurai General rank (experience rank 6) or higher +1 Morale.\n{#D7D7D7|Mysticism}: hasten the moon once more each battle.\n{#002366|Yamata no Orochi}: one extra retaliation when Aramitama is full.\n{#D7D7D7|Kotodama}: each god power adds 1 Moonshadow and 1 Aramitama.\n\nFull rules: Takamagahara page of the in-game wiki.",
 			"images": {
 				"small": "aom/jap/skills/aomJapShinto_basic_32",
 				"medium": "aom/jap/skills/aomJapShinto_basic_44",
@@ -84,7 +84,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Kannagara}\n\nWorks by the hero's class:\nAmaterasu (Buke): human troops' stack XP +75%;\nTsukuyomi (Onmyoryo): moon advances at 6 Moonshadow; Hasten 2 times;\nSusanoo (Aragami): finisher at 3 Aramitama, +75% damage.\n(Unlearned: Amaterasu human XP +25%, moon at 8 Moonshadow,\nfinisher at 4 Aramitama.)\n\n{#F800F8|Synergies}\n{#D7D7D7|Leadership}: human troops of Samurai General rank or higher +1 Morale.\n{#D7D7D7|Mysticism}: Hasten the Moon once more each battle.\n{#002366|Yamata no Orochi}: one extra retaliation when Aramitama is full.\n{#D7D7D7|Kotodama}: each god power adds 1 Moonshadow and Aramitama each.",
+			"description": "{Advanced Kannagara}\n\nWorks by the hero's class:\n\n{Buke} (Amaterasu): human troops' stack experience +75%.\n\n{Onmyoryo} (Tsukuyomi): each time a unit waits, defends or is hit you gain 1 Moonshadow; at 6 the moon changes phase. A god power changes it at once, 2 times per battle (hastening). New: ranged and spell damage taken -30%; Waxing: silk, dread roar and Yomi return +50%; Full: 30% chance to strike again after attacking; Waning: enemy Morale -1.\n\n{Aragami} (Susanoo): mythic troops gain 1 Aramitama whenever they attack or are hit; the blow that reaches 3 becomes a finisher for +75% damage.\n\n{#F800F8|Synergies}\n{#D7D7D7|Leadership}: human troops of Samurai General rank (experience rank 6) or higher +1 Morale.\n{#D7D7D7|Mysticism}: hasten the moon once more each battle.\n{#002366|Yamata no Orochi}: one extra retaliation when Aramitama is full.\n{#D7D7D7|Kotodama}: each god power adds 1 Moonshadow and 1 Aramitama.\n\nFull rules: Takamagahara page of the in-game wiki.",
 			"images": {
 				"small": "aom/jap/skills/aomJapShinto_advanced_32",
 				"medium": "aom/jap/skills/aomJapShinto_advanced_44",
@@ -130,7 +130,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Kannagara}\n\nWorks by the hero's class:\nAmaterasu (Buke): human troops' stack XP +100%,\nhuman troops recover 2 Health each round;\nTsukuyomi (Onmyoryo): moon advances at 5 Moonshadow; Hasten 3 times;\nSusanoo (Aragami): finisher at 2 Aramitama, adds thunder, wind, tide.\nThe other two systems also work, at half effect.\n(Unlearned: Amaterasu human XP +25%, moon at 8 Moonshadow,\nfinisher at 4 Aramitama.)\n\n{#F800F8|Synergies}\n{#D7D7D7|Leadership}: human troops of Samurai General rank or higher +1 Morale.\n{#D7D7D7|Mysticism}: Hasten the Moon once more each battle.\n{#002366|Yamata no Orochi}: one extra retaliation when Aramitama is full.\n{#D7D7D7|Kotodama}: each god power adds 1 Moonshadow and Aramitama each.",
+			"description": "{Expert Kannagara}\n\nWorks by the hero's class:\n\n{Buke} (Amaterasu): human troops' stack experience +100%, and they recover 2 Health each round.\n\n{Onmyoryo} (Tsukuyomi): each time a unit waits, defends or is hit you gain 1 Moonshadow; at 5 the moon changes phase. A god power changes it at once, 3 times per battle (hastening). New: ranged and spell damage taken -30%; Waxing: silk, dread roar and Yomi return +50%; Full: 30% chance to strike again after attacking; Waning: enemy Morale -1.\n\n{Aragami} (Susanoo): mythic troops gain 1 Aramitama whenever they attack or are hit; the blow that reaches 2 becomes a finisher for +75% damage that also stuns, pushes and slows the target.\n\nThe other two systems also run, but need more points to fill.\n\n{#F800F8|Synergies}\n{#D7D7D7|Leadership}: human troops of Samurai General rank (experience rank 6) or higher +1 Morale.\n{#D7D7D7|Mysticism}: hasten the moon once more each battle.\n{#002366|Yamata no Orochi}: one extra retaliation when Aramitama is full.\n{#D7D7D7|Kotodama}: each god power adds 1 Moonshadow and 1 Aramitama.\n\nFull rules: Takamagahara page of the in-game wiki.",
 			"images": {
 				"small": "aom/jap/skills/aomJapShinto_expert_32",
 				"medium": "aom/jap/skills/aomJapShinto_expert_44",
@@ -229,7 +229,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Kotodama}\n\nCasts the twelve god powers at Basic (or at\nthe Elemental Magic level if higher); mana -20%;\na god power unlike the last one gets +10%.\nEach god power: +1 Moonshadow and Aramitama.\n\n{#F800F8|Synergies}\n{#D7D7D7|Wisdom}: first god power each battle +10%.\n{#D7D7D7|Air Magic}: Thunder Strike spreads one more ring.\n{#D7D7D7|Kannagara}: each god power adds 1 Moonshadow and Aramitama each.",
+			"description": "{Basic Kotodama}\n\nCasts the twelve god powers at Basic (or at\nthe Elemental Magic level if higher); mana -20%;\na god power unlike the last one gets +10%.\n\n{#F800F8|Synergies}\n{#D7D7D7|Wisdom}: first god power each battle +10%.\n{#D7D7D7|Air Magic}: Thunder Strike spreads one more ring.\n{#D7D7D7|Kannagara}: each god power adds 1 Moonshadow and Aramitama each.",
 			"images": {
 				"small": "aom/jap/skills/aomJapKotodama_basic_32",
 				"medium": "aom/jap/skills/aomJapKotodama_basic_44",
@@ -251,7 +251,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Kotodama}\n\nCasts the twelve god powers at Advanced (or at\nthe Elemental Magic level if higher); mana -30%;\na god power unlike the last one gets +15%.\nEach god power: +1 Moonshadow and Aramitama.\n\n{#F800F8|Synergies}\n{#D7D7D7|Wisdom}: first god power each battle +10%.\n{#D7D7D7|Air Magic}: Thunder Strike spreads one more ring.\n{#D7D7D7|Kannagara}: each god power adds 1 Moonshadow and Aramitama each.",
+			"description": "{Advanced Kotodama}\n\nCasts the twelve god powers at Advanced (or at\nthe Elemental Magic level if higher); mana -30%;\na god power unlike the last one gets +15%.\n\n{#F800F8|Synergies}\n{#D7D7D7|Wisdom}: first god power each battle +10%.\n{#D7D7D7|Air Magic}: Thunder Strike spreads one more ring.\n{#D7D7D7|Kannagara}: each god power adds 1 Moonshadow and Aramitama each.",
 			"images": {
 				"small": "aom/jap/skills/aomJapKotodama_advanced_32",
 				"medium": "aom/jap/skills/aomJapKotodama_advanced_44",
@@ -273,7 +273,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Kotodama}\n\nCasts the twelve god powers at Expert (or at\nthe Elemental Magic level if higher); mana -40%;\na god power unlike the last one gets +20%.\nEach god power: +1 Moonshadow and Aramitama.\n\n{#F800F8|Synergies}\n{#D7D7D7|Wisdom}: first god power each battle +10%.\n{#D7D7D7|Air Magic}: Thunder Strike spreads one more ring.\n{#D7D7D7|Kannagara}: each god power adds 1 Moonshadow and Aramitama each.",
+			"description": "{Expert Kotodama}\n\nCasts the twelve god powers at Expert (or at\nthe Elemental Magic level if higher); mana -40%;\na god power unlike the last one gets +20%.\n\n{#F800F8|Synergies}\n{#D7D7D7|Wisdom}: first god power each battle +10%.\n{#D7D7D7|Air Magic}: Thunder Strike spreads one more ring.\n{#D7D7D7|Kannagara}: each god power adds 1 Moonshadow and Aramitama each.",
 			"images": {
 				"small": "aom/jap/skills/aomJapKotodama_expert_32",
 				"medium": "aom/jap/skills/aomJapKotodama_expert_44",

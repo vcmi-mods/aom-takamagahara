@@ -145,7 +145,7 @@ function A.takemikazuchi(server, battle, side)
 	local list = {}
 	for _, u in ipairs(hit) do list[#list + 1] = { u = u, hp = 20 * L(battle, side) } end
 	local total = G.hurt(server, battle, list)
-	for _, u in ipairs(hit) do if u:isAlive() then G.stun(server, battle, u, 1) end end
+	for _, u in ipairs(hit) do if u:isAlive() then G.stun(server, battle, u, 1, nil, true) end end
 	fire(server, battle, side, 83, {}, { #hit, total })
 	if G.real(server) then server:refreshBattleUnits(battle) end
 end
@@ -189,7 +189,7 @@ function A.raijin(server, battle, side)
 	local list = {}
 	for _, u in ipairs(hit) do list[#list + 1] = { u = u, hp = 6 * L(battle, side) } end
 	local total = G.hurt(server, battle, list)
-	for _, u in ipairs(hit) do if u:isAlive() then G.stun(server, battle, u, 1) end end
+	for _, u in ipairs(hit) do if u:isAlive() then G.stun(server, battle, u, 1, nil, true) end end
 	fire(server, battle, side, 87, {}, { #hit, total })
 	if G.real(server) then server:refreshBattleUnits(battle) end
 end

@@ -103,10 +103,11 @@ function M.strike(a, d, pct, ranged)
 	return math.max(1, math.floor(avg * (1 + k) * (pct or 100) / 100))
 end
 --- a state for one round (rest of this round + the whole next round): nTurns drops at the end of this round, so use turns+1
-function M.stun(server, battle, u, turns, mark)
-	M.add(server, battle, u, { type = "NOT_ACTIVE", val = 0, turns = (turns or 1) + 1, hidden = true })
-	M.add(server, battle, u, { type = "NO_RETALIATION", val = 0, turns = (turns or 1) + 1, hidden = true })      -- S14: stunned units cannot retaliate
-	M.add(server, battle, u, { type = mark or "AOM_JAP_STUNNED", val = turns or 1, turns = (turns or 1) + 1 })      -- 826: stuns without a marker also get the visible "Stunned" icon
+--- fresh = true: triggered at round start, before the stack has acted this round: lasts exactly `turns` rounds, without the extra one (it would lose two full rounds)
+function M.stun(server, battle, u, turns, mark, fresh)
+	M.add(server, battle, u, { type = "NOT_ACTIVE", val = 0, turns = (turns or 1) + (fresh and 0 or 1), hidden = true })
+	M.add(server, battle, u, { type = "NO_RETALIATION", val = 0, turns = (turns or 1) + (fresh and 0 or 1), hidden = true })      -- stunned stacks cannot retaliate
+	M.add(server, battle, u, { type = mark or "AOM_JAP_STUNNED", val = turns or 1, turns = (turns or 1) + (fresh and 0 or 1) })      -- a stun without its own marker also shows the visible Stunned icon
 	M.tint(server, battle, u, mark == "AOM_JAP_TERROR" and "terror" or "stun")
 end
 --- 832 tint when hit (as the kad H6 frost): cast a hidden spell aomJapTint* (its animation has a colorMuxer, config/battleEffects.json); the tint stays as long as the spell's marker does;

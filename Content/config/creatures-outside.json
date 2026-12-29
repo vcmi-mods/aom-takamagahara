@@ -679,7 +679,7 @@
 					-90
 				],
 				"attackClimaxFrame": 10,
-				"projectile": "PLCBOWX.DEF",
+				"projectile": "aom/jap/missile/jp_ofuda.json",
 				"offset": {
 					"upperX": -7,
 					"upperY": -66,
@@ -1120,7 +1120,7 @@
 					-90
 				],
 				"attackClimaxFrame": 9,
-				"projectile": "PLCBOWX.DEF",
+				"projectile": "aom/jap/missile/jp_icebreath.json",
 				"offset": {
 					"upperX": 4,
 					"upperY": -66,
@@ -1775,7 +1775,7 @@
 					-90
 				],
 				"attackClimaxFrame": 5,
-				"projectile": "PLCBOWX.DEF",
+				"projectile": "aom/jap/missile/jp_ghostfire.json",
 				"offset": {
 					"upperX": 23,
 					"upperY": -65,
@@ -3387,7 +3387,7 @@
 					-90
 				],
 				"attackClimaxFrame": 6,
-				"projectile": "PLCBOWX.DEF",
+				"projectile": "aom/jap/missile/jp_ofuda.json",
 				"offset": {
 					"upperX": 9,
 					"upperY": -53,
