@@ -34,7 +34,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 20,
-				"description": "{Drag Under}\n20% on an active hit: target loses its next turn",
+				"description": "{Drag Under}\nHas a 20% chance to make the target lose its next turn after it attacks.",
 				"icon": "aom/jap/abicons/drown.png",
 				"addInfo": {
 					"mode": "drown"
@@ -234,7 +234,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "cure",
 				"val": 2,
-				"description": "{Purification}\n3 times per battle: cleanses an allied stack of negative effects and heals it",
+				"description": "{Purification}\nCan remove negative spells from an ally and heal it, 3 times per battle.",
 				"icon": "aom/jap/abicons/purify.png"
 			}
 		},
@@ -448,7 +448,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 30,
-				"description": "{Leaping Slash}\nActive melee hits deal 30% of the blow to enemies around the target",
+				"description": "{Leaping Slash}\nMelee attacks deal 30% of the damage to enemies around the target.",
 				"icon": "aom/jap/abicons/leap.png",
 				"addInfo": {
 					"mode": "leap"
@@ -642,7 +642,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 25,
-				"description": "{Talisman}\n25% on a hit: one random negative spell on the target",
+				"description": "{Talisman}\nHas a 25% chance to cast a random negative spell on the target after a hit.",
 				"icon": "aom/jap/abicons/ofuda.png",
 				"addInfo": {
 					"mode": "curse"
@@ -880,7 +880,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 50,
-				"description": "{Oni Rage}\nAttack +50% while below half health (checked at round start)",
+				"description": "{Oni Rage}\nIncreases Attack by 50% if below half health at the start of a round.",
 				"icon": "aom/jap/abicons/rage.png",
 				"addInfo": {
 					"mode": "rage"
@@ -1079,7 +1079,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 2,
-				"description": "{Freezing Breath}\nHit target: Speed -2 for 2 rounds",
+				"description": "{Freezing Breath}\nAttacks reduce the target's Speed by 2 for 2 rounds.",
 				"icon": "aom/jap/abicons/chill.png",
 				"addInfo": {
 					"mode": "chill"
@@ -1325,7 +1325,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 3,
-				"description": "{Wheel of Fire}\nAfter an active attack, enemies around burn 2 rounds (3 x stack size per round)",
+				"description": "{Wheel of Fire}\nAfter it attacks, adjacent enemies burn for 2 rounds, 3 damage per creature.",
 				"icon": "aom/jap/abicons/wheel.png",
 				"addInfo": {
 					"mode": "wheel"
@@ -1526,7 +1526,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 60,
-				"description": "{Lightning Strike}\nEvery 3rd active attack: lightning jumps to 2 more enemies (60%, 30%)",
+				"description": "{Lightning Strike}\nEvery third attack, lightning jumps to 2 more enemies for 60% and 30% damage.",
 				"icon": "aom/jap/abicons/chain.png",
 				"addInfo": {
 					"mode": "chain"
@@ -1728,7 +1728,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 2,
-				"description": "{Ghost Fire}\nHit target burns 2 rounds (2 x stack size damage per round)",
+				"description": "{Ghost Fire}\nThe target burns for 2 rounds, 2 damage per creature.",
 				"icon": "aom/jap/abicons/onibi.png",
 				"addInfo": {
 					"mode": "ghostfire"
@@ -1742,7 +1742,7 @@
 					"mode": "wretch"
 				},
 				"icon": "aom/jap/abicons/wretch.png",
-				"description": "{Summon Wretches}\nAt battle start summons (stack size x 2) Wretches"
+				"description": "{Summon Wretches}\nAt the start of battle, summons 2 Wretches for each creature in the stack."
 			}
 		},
 		"graphics": {
@@ -2169,7 +2169,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 50,
-				"description": "{Great Tengu Slash}\nActive melee hits deal 50% of the blow to enemies around the target",
+				"description": "{Great Tengu Slash}\nMelee attacks deal 50% of the damage to enemies around the target.",
 				"icon": "aom/jap/abicons/leap.png",
 				"addInfo": {
 					"mode": "leap"
@@ -2244,7 +2244,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 50,
-				"description": "{Oni Rage}\nBelow half health at round start: Attack +50%",
+				"description": "{Oni Rage}\nIncreases Attack by 50% if below half health at the start of a round.",
 				"icon": "aom/jap/abicons/rage.png",
 				"addInfo": {
 					"mode": "rage"
@@ -2253,7 +2253,7 @@
 			"crush": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 40,
-				"description": "{Iron Club}\nIgnores 40% of the target's Defense",
+				"description": "{Iron Club}\nWhen attacking, ignores 40% of the defender's Defense skill.",
 				"icon": "aom/jap/abicons/kanabo.png"
 			}
 		},
@@ -2325,7 +2325,7 @@
 				"addInfo": {
 					"bleed": 3
 				},
-				"description": "{Silk Bind}\n40% after attacking: target bound and bleeding",
+				"description": "{Silk Bind}\nHas a 40% chance to bind the target and make it bleed after it attacks.",
 				"icon": "aom/jap/abicons/web.png"
 			}
 		},
@@ -2397,7 +2397,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 4,
-				"description": "{Foxfire}\nHit target burns 2 rounds (4 x stack size damage per round)",
+				"description": "{Foxfire}\nThe target burns for 2 rounds, 4 damage per creature.",
 				"icon": "aom/jap/abicons/foxfire.png",
 				"addInfo": {
 					"mode": "ghostfire"
@@ -2475,14 +2475,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapHeads",
 				"val": 0,
-				"description": "{Eight Heads}\nRetaliations = heads; each 1/8 of health lost: one head and 1 Attack fewer",
+				"description": "{Eight Heads}\nRetaliates once per head. Each 1/8 of health lost costs 1 head and 1 Attack.",
 				"icon": "aom/jap/abicons/heads.png"
 			},
 			"storm": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapStorm",
 				"val": 30,
-				"description": "{Murakumo}\nMelee hits deal 30% of the blow as storm damage to enemies around the target",
+				"description": "{Murakumo}\nMelee attacks deal 30% of the damage to enemies around the target.",
 				"icon": "aom/jap/abicons/storm.png"
 			},
 			"skeletonTarget": {
@@ -2550,7 +2550,7 @@
 			"heal": {
 				"type": "HP_REGENERATION",
 				"val": 5,
-				"description": "{Bushido}\nRegains 5 Health at the start of each round",
+				"description": "{Bushido}\nHeals 5 hit points every round.",
 				"icon": "aom/jap/abicons/bushido.png",
 				"stacking": "aomJapHatamotoExpHpRegeneration"
 			}
@@ -2711,7 +2711,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 7-17 Health per round (by rank); the hero earns more gold each day",
+					"description": "{Bushido Rank}\nHeals 7-17 hit points every round. The hero earns more gold each day.",
 					"stacking": "aomJapHatamotoExpHpRegeneration"
 				},
 				"values": [
@@ -2730,7 +2730,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -2801,7 +2801,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapFirstShot",
 				"val": 50,
-				"description": "{First Arrow}\nFirst shot of each battle deals +50% damage",
+				"description": "{First Arrow}\nThe first shot of each battle deals 50% extra damage.",
 				"icon": "aom/jap/abicons/firstArrow.png"
 			}
 		},
@@ -3003,7 +3003,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -3021,7 +3021,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -3251,7 +3251,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -3269,7 +3269,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -3340,7 +3340,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 40,
-				"description": "{Shikigami Talisman}\n40% on a hit: one negative spell on the target",
+				"description": "{Shikigami Talisman}\nHas a 40% chance to cast a negative spell on the target after a hit.",
 				"icon": "aom/jap/abicons/shikigami.png",
 				"addInfo": {
 					"mode": "curse"
@@ -3354,7 +3354,7 @@
 					"mode": "kuzu"
 				},
 				"icon": "aom/jap/abicons/kitsuneChild.png",
-				"description": "{Child of the Fox}\nWith Kuzunoha on your side: Seimei takes 30% less damage, Kuzunoha Speed +2"
+				"description": "{Child of the Fox}\nBeside Kuzunoha, Seimei takes 30% less damage and she gains +2 Speed."
 			}
 		},
 		"graphics": {
@@ -3555,7 +3555,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -3573,7 +3573,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -3641,7 +3641,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapOutside",
 				"val": 2,
-				"description": "{Foxfire}\nHit target burns for 2 rounds",
+				"description": "{Foxfire}\nHit target burns for 2 rounds.",
 				"icon": "aom/jap/abicons/foxfire.png",
 				"addInfo": {
 					"mode": "ghostfire"
@@ -3655,7 +3655,7 @@
 					"mode": "kuzu"
 				},
 				"icon": "aom/jap/abicons/kitsuneChild.png",
-				"description": "{Child of the Fox}\nWith Abe no Seimei on your side: Kuzunoha Speed +2, Seimei takes 30% less damage"
+				"description": "{Child of the Fox}\nBeside Abe no Seimei, Kuzunoha gains +2 Speed and he takes 30% less damage."
 			}
 		},
 		"graphics": {
@@ -3843,7 +3843,7 @@
 				"type": "HATE",
 				"subtype": "aomJapShutenDoji",
 				"val": 100,
-				"description": "{Oni Slayer}\n+100% damage against Shuten-doji",
+				"description": "{Oni Slayer}\nDeals 100% extra damage to Shuten-doji.",
 				"icon": "aom/jap/abicons/onikiri.png"
 			},
 			"onikiri2": {
@@ -3860,7 +3860,7 @@
 					"mode": "raiko"
 				},
 				"icon": "aom/jap/abicons/shitenno.png",
-				"description": "{Four Guardians}\nWith Sakata no Kintoki on your side, both gain +3 Attack and Defense each round"
+				"description": "{Four Guardians}\nWith Sakata no Kintoki, both units gain +3 Attack and Defense every round."
 			}
 		},
 		"graphics": {
@@ -4019,7 +4019,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -4037,7 +4037,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -4104,7 +4104,7 @@
 			"dd": {
 				"type": "DOUBLE_DAMAGE_CHANCE",
 				"val": 20,
-				"description": "{Mighty Strength}\n20% chance to deal double damage",
+				"description": "{Mighty Strength}\nHas a 20% chance of dealing double base damage when attacking.",
 				"icon": "aom/jap/abicons/kairiki.png"
 			},
 			"plot": {
@@ -4115,7 +4115,7 @@
 					"mode": "raiko"
 				},
 				"icon": "aom/jap/abicons/shitenno.png",
-				"description": "{Four Guardians}\nWith Minamoto no Raiko on your side, both gain +3 Attack and Defense each round"
+				"description": "{Four Guardians}\nWith Minamoto no Raiko, both units gain +3 Attack and Defense every round."
 			}
 		},
 		"graphics": {
@@ -4274,7 +4274,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -4292,7 +4292,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -4359,7 +4359,7 @@
 			"fs": {
 				"type": "FIRST_STRIKE",
 				"val": 0,
-				"description": "{Spear Wall}\nStrikes back first when attacked in melee",
+				"description": "{Spear Wall}\nStrikes back first when attacked in melee.",
 				"icon": "aom/jap/abicons/spearWall.png"
 			},
 			"plot": {
@@ -4370,7 +4370,7 @@
 					"mode": "susa"
 				},
 				"icon": "aom/jap/abicons/yashiori.png",
-				"description": "{Yashiori Sake}\nWith Susanoo on your side: the strongest enemy stack is drunk for round 1"
+				"description": "{Yashiori Sake}\nWith Susanoo, the strongest enemy stack is drunk in the first round."
 			}
 		},
 		"graphics": {
@@ -4529,7 +4529,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -4547,7 +4547,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -4631,11 +4631,11 @@
 					"mode": "kage"
 				},
 				"icon": "aom/jap/abicons/kage.png",
-				"description": "{Shadow Strike}\nEach round 1 allied stack takes -30% ranged damage (+1 stack per 10 hero levels)"
+				"description": "{Shadow Strike}\nEach round 1 allied stack takes 30% less ranged damage, plus 1 per 10 hero levels."
 			},
 			"nr": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{Smoke Escape}\nThrows smoke after attacking: the target cannot retaliate",
+				"description": "{Smoke Escape}\nAfter an attack, the target cannot retaliate.",
 				"icon": "aom/jap/abicons/smoke.png"
 			},
 			"noSpellcastByDefault": {
@@ -4749,7 +4749,7 @@
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 30,
 				"icon": "aom/jap/abicons/armorPierce.png",
-				"description": "{Armor Pierce}\nIgnores 30% of the target's Defense"
+				"description": "{Armor Pierce}\nWhen attacking, ignores 30% of the defender's Defense skill."
 			}
 		},
 		"graphics": {
@@ -4839,7 +4839,7 @@
 				"subtype": "aomJapOrochi",
 				"val": 50,
 				"icon": "aom/jap/abicons/orochiSlayer.png",
-				"description": "{Serpent Slayer}\n+50% damage against the Orochi kin"
+				"description": "{Serpent Slayer}\nDeals 50% extra damage to the Orochi kin."
 			},
 			"orochi2": {
 				"type": "HATE",
@@ -4867,7 +4867,7 @@
 					"mode": "susa"
 				},
 				"icon": "aom/jap/abicons/yashiori.png",
-				"description": "{Yashiori Sake}\nWith Kushinadahime on your side: the strongest enemy stack is drunk for round 1"
+				"description": "{Yashiori Sake}\nWith Kushinadahime, the strongest enemy stack is drunk in the first round."
 			}
 		},
 		"graphics": {

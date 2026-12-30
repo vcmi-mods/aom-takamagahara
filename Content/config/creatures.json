@@ -28,7 +28,7 @@
 			"b0_first_strike": {
 				"type": "FIRST_STRIKE",
 				"val": 0,
-				"description": "{Spear Wall}\nStrikes back first when attacked in melee",
+				"description": "{Spear Wall}\nStrikes back first when attacked in melee.",
 				"icon": "aom/jap/abicons/spearWall.png"
 			}
 		},
@@ -192,7 +192,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -210,7 +210,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -281,7 +281,7 @@
 			"b1_first_strike": {
 				"type": "FIRST_STRIKE",
 				"val": 0,
-				"description": "{Spear Wall}\nStrikes back first when attacked in melee;\n+10% damage to human infantry",
+				"description": "{Spear Wall}\nStrikes back first in melee. Deals 10% extra damage to human infantry.",
 				"icon": "aom/jap/abicons/spearWall.png"
 			},
 			"b2_battle_event_trigger": {
@@ -450,7 +450,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -468,7 +468,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -541,7 +541,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "JOUSTING",
-				"description": "{Spear Wall}\nStrikes back first when attacked in melee;\n+50% damage to charging cavalry",
+				"description": "{Spear Wall}\nStrikes back first in melee. Deals 50% extra damage to charging cavalry.",
 				"icon": "aom/jap/abicons/spearWall.png"
 			}
 		},
@@ -704,7 +704,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -722,7 +722,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -793,7 +793,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapFirstShot",
 				"val": 30,
-				"description": "{First Arrow}\nFirst shot of each battle deals +30% damage",
+				"description": "{First Arrow}\nThe first shot of each battle deals 30% extra damage.",
 				"icon": "aom/jap/abicons/firstArrow.png"
 			}
 		},
@@ -998,7 +998,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -1016,7 +1016,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -1091,7 +1091,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapFirstShot",
 				"val": 30,
-				"description": "{First Arrow}\nFirst shot of each battle deals +30% damage",
+				"description": "{First Arrow}\nThe first shot of each battle deals 30% extra damage.",
 				"icon": "aom/jap/abicons/firstArrow.png"
 			}
 		},
@@ -1295,7 +1295,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -1313,7 +1313,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -1383,7 +1383,7 @@
 			"b0_aom_jap_skirmish": {
 				"type": "AOM_JAP_SKIRMISH",
 				"val": 1,
-				"description": "{Mounted Archery}\nCan move again after shooting (\"Shoot, then move\" action)",
+				"description": "{Mounted Archery}\nCan move again after shooting.",
 				"icon": "aom/jap/abicons/horseArcher.png"
 			},
 			"b1_battle_event_trigger": {
@@ -1401,7 +1401,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapFirstShot",
 				"val": 30,
-				"description": "{First Arrow}\nFirst shot of each battle deals +30% damage",
+				"description": "{First Arrow}\nThe first shot of each battle deals 30% extra damage.",
 				"icon": "aom/jap/abicons/firstArrow.png"
 			}
 		},
@@ -1605,7 +1605,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Bushido Rank}\nRegains 2-12 Health per round (by rank); the hero earns more gold each day"
+					"description": "{Bushido Rank}\nHeals 2-12 hit points every round. The hero earns more gold each day."
 				},
 				"values": [
 					2,
@@ -1623,7 +1623,7 @@
 			{
 				"bonus": {
 					"type": "MORALE",
-					"description": "{Samurai General}\nMorale +1"
+					"description": "{Samurai General}\nIncreases morale by 1."
 				},
 				"values": [
 					0,
@@ -1691,7 +1691,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapBind",
 				"val": 25,
-				"description": "{Silk Bind}\n25% after attacking: target bound 1 round (can't move, can retaliate)",
+				"description": "{Silk Bind}\nHas a 25% chance to bind the target for 1 round after it attacks.",
 				"icon": "aom/jap/abicons/web.png",
 				"addInfo": {
 					"bleed": 0
@@ -1899,7 +1899,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapBind",
 				"val": 35,
-				"description": "{Silk Bind}\n35% after attacking: target bound 1 round (can't move, can retaliate)",
+				"description": "{Silk Bind}\nHas a 35% chance to bind the target for 1 round after it attacks.",
 				"icon": "aom/jap/abicons/web.png",
 				"addInfo": {
 					"bleed": 0
@@ -2106,7 +2106,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapBind",
 				"val": 25,
-				"description": "{Silk Bind}\n25% after attacking: bound 1 round and bleeding (5 per spider per round)",
+				"description": "{Silk Bind}\nHas a 25% chance to bind the target for 1 round. Each spider bleeds it for 5 damage.",
 				"icon": "aom/jap/abicons/web.png",
 				"addInfo": {
 					"bleed": 5
@@ -2305,7 +2305,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapWhirl",
 				"val": 70,
-				"description": "{Whirling Blades}\nAfter wiping out a stack, slashes an adjacent enemy (70% of that blow)",
+				"description": "{Whirling Blades}\nAfter destroying a stack, strikes an adjacent enemy for 70% of the damage.",
 				"icon": "aom/jap/abicons/whirl.png",
 				"addInfo": {
 					"bleed": 0
@@ -2509,7 +2509,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapWhirl",
 				"val": 100,
-				"description": "{Whirling Blades}\nAfter wiping out a stack, slashes an adjacent enemy (100% of that blow)",
+				"description": "{Whirling Blades}\nAfter destroying a stack, strikes an adjacent enemy for 100% of the damage.",
 				"icon": "aom/jap/abicons/whirl.png",
 				"addInfo": {
 					"bleed": 0
@@ -2712,7 +2712,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapWhirl",
 				"val": 70,
-				"description": "{Whirling Blades}\nHits bleed 2 rounds; after wiping out a stack, slashes an adjacent one (70%)",
+				"description": "{Whirling Blades}\nCauses bleeding for 2 rounds. After killing a stack, strikes another for 70%.",
 				"icon": "aom/jap/abicons/whirl.png",
 				"addInfo": {
 					"bleed": 1
@@ -2911,7 +2911,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aom-takamagahara:aomJapAppear",
-				"description": "{Sudden Appearance}\nOnce per battle: rises where enemies are thickest, hits all around (40%)",
+				"description": "{Sudden Appearance}\nOnce per battle, rises amid the enemies and strikes all around it for 40% damage.",
 				"icon": "aom/jap/abicons/appear.png"
 			},
 			"b1_casts": {
@@ -3136,7 +3136,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aom-takamagahara:aomJapAppearStrong",
-				"description": "{Sudden Appearance}\nOnce per battle: rises where enemies are thickest, hits all around (30%)",
+				"description": "{Sudden Appearance}\nOnce per battle, rises amid the enemies and strikes all around it for 30% damage.",
 				"icon": "aom/jap/abicons/appear.png"
 			},
 			"b2_casts": {
@@ -3364,7 +3364,7 @@
 				"type": "AOM_JAP_KNOCK",
 				"val": 1,
 				"hidden": false,
-				"description": "{Raging Tide}\nMelee hits push a one-hex target back one hex",
+				"description": "{Raging Tide}\nMelee hits push a one-hex target back one hex.",
 				"icon": "aom/jap/abicons/wave.png"
 			},
 			"b2_aom_myth": {
@@ -3376,7 +3376,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aom-takamagahara:aomJapAppear",
-				"description": "{Sudden Appearance}\nOnce per battle: rises where enemies are thickest, hits all around (40%)",
+				"description": "{Sudden Appearance}\nOnce per battle, rises amid the enemies and strikes all around it for 40% damage.",
 				"icon": "aom/jap/abicons/appear.png"
 			},
 			"b3_appear_casts": {
@@ -3579,7 +3579,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapRebirth",
 				"val": 50,
-				"description": "{Return from Yomi}\nWhen wiped out, rises once on the spot with 50% of its starting number",
+				"description": "{Return from Yomi}\nWhen wiped out, rises once on the spot with 50% of its starting number.",
 				"icon": "aom/jap/abicons/rebirth.png"
 			},
 			"b1_aom_myth": {
@@ -3824,7 +3824,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapRebirth",
 				"val": 70,
-				"description": "{Return from Yomi}\nWhen wiped out, 70% of its starting number rise as Vengeful Shinigami (gone after battle)",
+				"description": "{Return from Yomi}\nWhen destroyed, 70% of its number rise as Vengeful Shinigami.",
 				"icon": "aom/jap/abicons/rebirth.png",
 				"addInfo": {
 					"mode": "vengeful"
@@ -4079,7 +4079,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapFear",
 				"val": 10,
-				"description": "{Dread Howl}\n10% on a hit: target loses its next turn (not mindless units)",
+				"description": "{Dread Howl}\nHas a 10% chance to make the target lose its next turn. Mindless units are immune.",
 				"icon": "aom/jap/abicons/terror.png"
 			},
 			"b2_aom_myth": {
@@ -4091,7 +4091,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapRebirth",
 				"val": 50,
-				"description": "{Return from Yomi}\nWhen wiped out, rises once on the spot with 50% of its starting number",
+				"description": "{Return from Yomi}\nWhen wiped out, rises once on the spot with 50% of its starting number.",
 				"icon": "aom/jap/abicons/rebirth.png"
 			}
 		},
@@ -4324,7 +4324,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapEnvy",
 				"val": 6,
-				"description": "{Burning Envy}\nAt round start throws a fireball at the nearest enemy: 6 fire damage each",
+				"description": "{Burning Envy}\nEach round throws a fireball at the nearest enemy, dealing 6 damage per creature.",
 				"icon": "aom/jap/abicons/envy.png",
 				"addInfo": {
 					"balls": 1
@@ -4529,7 +4529,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapEnvy",
 				"val": 10,
-				"description": "{Burning Envy}\nAt round start throws a fireball at the nearest enemy: 10 fire damage each",
+				"description": "{Burning Envy}\nEach round throws a fireball at the nearest enemy, dealing 10 damage per creature.",
 				"icon": "aom/jap/abicons/envy.png",
 				"addInfo": {
 					"balls": 1
@@ -4742,7 +4742,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapEnvy",
 				"val": 10,
-				"description": "{Burning Envy}\nAt round start throws fireballs at the 2 nearest enemies: 10 fire damage each",
+				"description": "{Burning Envy}\nEach round throws fireballs at the 2 nearest enemies, dealing 10 damage per creature.",
 				"icon": "aom/jap/abicons/envy.png",
 				"addInfo": {
 					"balls": 2
@@ -4988,7 +4988,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapHeads",
 				"val": 0,
-				"description": "{Eight Heads}\nRetaliations = heads; each 1/8 of health lost: one head and 1 Attack fewer",
+				"description": "{Eight Heads}\nRetaliates once per head. Each 1/8 of health lost costs 1 head and 1 Attack.",
 				"icon": "aom/jap/abicons/heads.png"
 			},
 			"b2_aom_myth": {
@@ -5163,7 +5163,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -5219,7 +5219,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapHeads",
 				"val": 0,
-				"description": "{Eight Heads}\nRetaliations = heads; each 1/8 of health lost: one head and 1 Attack fewer",
+				"description": "{Eight Heads}\nRetaliates once per head. Each 1/8 of health lost costs 1 head and 1 Attack.",
 				"icon": "aom/jap/abicons/heads.png"
 			},
 			"b3_aom_myth": {
@@ -5393,7 +5393,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -5450,14 +5450,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapHeads",
 				"val": 0,
-				"description": "{Eight Heads}\nRetaliations = heads; each 1/8 of health lost: one head and 1 Attack fewer",
+				"description": "{Eight Heads}\nRetaliates once per head. Each 1/8 of health lost costs 1 head and 1 Attack.",
 				"icon": "aom/jap/abicons/heads.png"
 			},
 			"b3_battle_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapStorm",
 				"val": 30,
-				"description": "{Murakumo}\nMelee hits deal 30% of the blow as storm damage to enemies around the target",
+				"description": "{Murakumo}\nMelee attacks deal 30% of the damage to enemies around the target.",
 				"icon": "aom/jap/abicons/storm.png"
 			},
 			"b4_aom_myth": {
@@ -5631,7 +5631,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -5837,7 +5837,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomJapFirstShot",
 				"val": 30,
-				"description": "{First Arrow}\nFirst shot of each battle deals +30% damage",
+				"description": "{First Arrow}\nThe first shot of each battle deals 30% extra damage.",
 				"icon": "aom/jap/abicons/firstArrow.png"
 			}
 		},
