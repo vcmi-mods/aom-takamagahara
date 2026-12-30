@@ -140,7 +140,7 @@
 	"AOM_JAP_BURNING": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Burning}\nTakes ${val} fire damage at the start of each round",
+		"description": "{Burning}\nTakes ${val} fire damage at the start of each round.",
 		"graphics": {
 			"icon": "aom/jap/abicons/burning.png"
 		}
@@ -148,7 +148,7 @@
 	"AOM_JAP_BLEEDING": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Bleeding}\nTakes ${val} damage at the start of each round",
+		"description": "{Bleeding}\nTakes ${val} damage at the start of each round.",
 		"graphics": {
 			"icon": "aom/jap/abicons/bleeding.png"
 		}
@@ -156,7 +156,7 @@
 	"AOM_JAP_BOUND": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Silk Bind}\nBound in silk: cannot move",
+		"description": "{Silk Bind}\nBound in silk. This unit cannot move.",
 		"graphics": {
 			"icon": "aom/jap/abicons/bound.png"
 		}
@@ -164,7 +164,7 @@
 	"AOM_JAP_TERROR": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Dread}\nLoses its next turn",
+		"description": "{Dread}\nLoses its next turn.",
 		"graphics": {
 			"icon": "aom/jap/abicons/terror.png"
 		}
@@ -172,7 +172,7 @@
 	"AOM_JAP_HEADS": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Eight Heads}\n${val} heads left",
+		"description": "{Eight Heads}\n${val} heads left.",
 		"graphics": {
 			"icon": "aom/jap/abicons/heads.png"
 		}
@@ -180,7 +180,7 @@
 	"AOM_JAP_SKIRMISH": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Shoot, then move}\nShoot once, then move again this turn",
+		"description": "{Shoot, then move}\nShoot once, then move again this turn.",
 		"valueDescriptions": {
 			"1": "Already shot this turn; you can only move."
 		}
@@ -221,7 +221,7 @@
 			"icon": "aom/jap/abicons/bushido.png"
 		},
 		"valueDescriptions": {
-			"1": "{Standing Death (ready)}\nFirst time wiped out: rises with 1 and fights on (once per battle)"
+			"1": "{Standing Death (ready)}\nOnce per battle, rises with 1 creature and fights on when destroyed."
 		}
 	},
 	"AOM_JAP_OTO": {
@@ -231,7 +231,7 @@
 	"AOM_JAP_AGED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Tamatebako}\nAttack and Defense -3, Speed -2",
+		"description": "{Tamatebako}\nReduces Attack and Defense by 3 and Speed by 2.",
 		"graphics": {
 			"icon": "aom/jap/abicons/tamatebako.png"
 		}
@@ -255,7 +255,7 @@
 	"AOM_JAP_GP_LEAVE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{God Power Summon}\nLeaves in ${val} rounds",
+		"description": "{God Power Summon}\nLeaves in ${val} rounds.",
 		"graphics": {
 			"icon": "aom/jap/abicons/gpLeave.png"
 		}
@@ -263,7 +263,7 @@
 	"AOM_JAP_GP_SHIELD": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Sun Shield}\nDamage taken -${val}%",
+		"description": "{Sun Shield}\nReduces damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/jap/abicons/sunShield.png"
 		}
@@ -271,7 +271,7 @@
 	"AOM_JAP_GP_TREE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Sacred Tree}\nWhen wiped out, rises once with ${val}% of its number",
+		"description": "{Sacred Tree}\nWhen wiped out, rises once with ${val}% of its number.",
 		"graphics": {
 			"icon": "aom/jap/abicons/sacredTree.png"
 		}
@@ -348,10 +348,10 @@
 			"icon": "aom/jap/abicons/moon.png"
 		},
 		"valueDescriptions": {
-			"1": "{Moon Phase: New Moon}\nRanged and spell damage taken -30%",
-			"2": "{Moon Phase: Waxing}\nSilk Bind, Dread Howl chance and Return from Yomi +50%",
-			"3": "{Moon Phase: Full Moon}\n30% chance to strike again after an active attack",
-			"4": "{Moon Phase: Waning}\nEnemy Morale -1; terror lasts one round longer"
+			"1": "{Moon Phase: New Moon}\nReduces ranged and spell damage taken by 30%.",
+			"2": "{Moon Phase: Waxing}\nSilk Bind and Dread Howl are 50% more likely. Return from Yomi raises 50% more.",
+			"3": "{Moon Phase: Full Moon}\nHas a 30% chance to strike again after an active attack.",
+			"4": "{Moon Phase: Waning}\nLowers the morale of enemy units by 1. Terror lasts one round longer."
 		}
 	},
 	"AOM_JAP_ARA": {
@@ -385,7 +385,7 @@
 	"AOM_JAP_RAGE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Oni Rage}\nAttack +${val}%",
+		"description": "{Oni Rage}\nIncreases Attack by ${val}%.",
 		"graphics": {
 			"icon": "aom/jap/abicons/rage.png"
 		}
@@ -393,7 +393,7 @@
 	"AOM_JAP_CHILLED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Freezing Breath}\nSpeed -${val}",
+		"description": "{Freezing Breath}\nReduces Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/jap/abicons/chill.png"
 		}
@@ -429,7 +429,7 @@
 	"AOM_JAP_KAGE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Shadow Strike}\nRanged damage taken this round -${val}%",
+		"description": "{Shadow Strike}\nReduces ranged damage taken by ${val}% this round.",
 		"graphics": {
 			"icon": "aom/jap/abicons/kage.png"
 		}
@@ -437,7 +437,7 @@
 	"AOM_JAP_PLOT": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Bond}\nTwo descents of the same god on your side",
+		"description": "{Bond}\nTwo descents of the same god on your side.",
 		"graphics": {
 			"icon": "aom/jap/abicons/shitenno.png"
 		}
@@ -445,7 +445,7 @@
 	"AOM_JAP_DRUNK": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Drunk}\nDrank Yashiori sake: cannot act this round",
+		"description": "{Drunk}\nDrunk on Yashiori sake. This unit cannot act this round.",
 		"graphics": {
 			"icon": "aom/jap/abicons/yashiori.png"
 		}
@@ -453,7 +453,7 @@
 	"AOM_JAP_YAMATA_DRUNK": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Slaying the Orochi}\nDrunk on Yashiori sake: no retaliation, Defense lowered; enemy myth units deal +25% damage to it",
+		"description": "{Slaying the Orochi}\nDrunk on Yashiori sake. Cannot retaliate and takes 25% extra damage from myth units.",
 		"graphics": {
 			"icon": "aom/jap/abicons/yashiori.png"
 		}
@@ -533,7 +533,7 @@
 	"AOM_JAP_SHOW_CHARGE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Hasten the Moon}\n${val} left: your hero's god power advances the moon at once",
+		"description": "{Hasten the Moon}\nYour hero's god power advances the moon at once, ${val} more times.",
 		"graphics": {
 			"icon": "aom/jap/abicons/moonCharge.png"
 		}
@@ -541,7 +541,7 @@
 	"AOM_JAP_FX_WANE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Waning Moon}\nEnemy Tsukuyomi's waning moon: Morale -${val}, terror lasts a round longer",
+		"description": "{Waning Moon}\nEnemy waning moon. Reduces morale by ${val}. Terror lasts one round longer.",
 		"graphics": {
 			"icon": "aom/jap/abicons/moonWane.png"
 		}
@@ -969,7 +969,7 @@
 			"4": "{Ultimate: Divine Slash (ready)}\nFires at the start of round 2\nCleaves the enemy row with most Health: hero level x 20 damage, stun 1 round",
 			"5": "{Ultimate: Dance at the Rock Cave (ready)}\nFires after your troops are first hit by a negative spell\nArmy cleansed, Morale +2 for 2 rounds",
 			"6": "{Ultimate: Kappa Swamp (ready)}\nFires when enemies first enter your half (checked each round and after enemy melee)\nEnemy ground troops in your half: Speed -3 for 2 rounds; humanoids bleed",
-			"7": "{Ultimate: Sacred Gate (ready)}\nFires after your hero casts the first god power\nThat god power is cast again at once for free",
+			"7": "{Ultimate: Sacred Gate (ready)}\nFires after your hero casts the first god power. That god power is cast again for free.",
 			"9": "{Ultimate: Thunder Strike (ready)}\nFires at the start of round 2\n3 lightning rings where enemies are thickest: hero level x 6 damage, stun",
 			"10": "{Ultimate: Gale Strike (ready)}\nFires when ground enemies first enter your half (not flyers; checked each round and after enemy melee)\nGround enemies in that row: hero level x 6 damage, blown back 3 hexes",
 			"11": "{Ultimate: Dragon Typhoon (ready)}\nFires at the start of round 3, spins for 3 rounds\nA typhoon grows ring by ring where enemies are thickest: hero level x 8 damage per round"
@@ -1086,7 +1086,7 @@
 	"AOM_JAP_STUNNED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Stunned}\nLoses its next turn",
+		"description": "{Stunned}\nLoses its next turn.",
 		"graphics": {
 			"icon": "aom/jap/abicons/stunned.png"
 		}
@@ -1142,7 +1142,7 @@
 	"AOM_JAP_HYAKKI_LEFT": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Night Parade of Demons}\nDawn in ${val} rounds, then the yokai leave",
+		"description": "{Night Parade of Demons}\nDawn in ${val} rounds, then the yokai leave.",
 		"graphics": {
 			"icon": "aom/jap/abicons/gpLeave.png"
 		}

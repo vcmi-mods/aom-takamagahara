@@ -9,7 +9,7 @@
 			"specialty": {
 				"name": "Ama-no-Iwato",
 				"tooltip": "Ama-no-Iwato",
-				"description": "{Ama-no-Iwato}: human troops gain +25% experience; the first time your army falls below half its health, it is cleansed of negative effects, restores hero level x 10 Health, and human troops gain +2 Attack and Defense.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+				"description": "{Ama-no-Iwato}: human troops gain +25% experience; the first time your army falls below half its health, it is cleansed of negative effects, restores hero level × 10 Health, and human troops gain +2 Attack and Defense.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -285,7 +285,7 @@
 			"specialty": {
 				"name": "Divine Slash",
 				"tooltip": "Divine Slash",
-				"description": "{Divine Slash}: in round 2 cleaves the enemy row with the most Health for hero level x 20 damage; survivors are stunned for a round.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+				"description": "{Divine Slash}: in round 2 cleaves the enemy row with the most Health for hero level × 20 damage; survivors are stunned for a round.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1010,7 +1010,7 @@
 			"specialty": {
 				"name": "The Fan Target",
 				"tooltip": "The Fan Target",
-				"description": "{The Fan Target}: at the start of battle an arrow strikes the enemy stack with the most Health for hero level x 15 damage.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+				"description": "{The Fan Target}: at the start of battle an arrow strikes the enemy stack with the most Health for hero level × 15 damage.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1146,7 +1146,7 @@
 			"specialty": {
 				"name": "Yari Ashigaru",
 				"tooltip": "Creature Bonus: Yari Ashigaru",
-				"description": "Increases the Attack and Defense of Yari Ashigaru and their upgrades by 20% for every level. Speed +1. Yari line Defense +2.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Yari Ashigaru and their upgrades by 1, and their Attack and Defense skills by 20% for every level attained. Increases the Defense of Yari and their upgrades by 2.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1287,7 +1287,7 @@
 			"specialty": {
 				"name": "Archery",
 				"tooltip": "Skill Bonus: Archery",
-				"description": "Receives a 5% per level bonus to Archery skill percentage. Yumi line Attack +1.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+				"description": "Receives a 5% per level bonus to Archery skill percentage. Increases the Attack of Yumi and their upgrades by 1.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1428,7 +1428,7 @@
 			"specialty": {
 				"name": "Offense",
 				"tooltip": "Skill Bonus: Offense",
-				"description": "Receives a 5% per level bonus to Offense skill percentage. Whole army Attack +1.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
+				"description": "Receives a 5% per level bonus to Offense skill percentage. Increases the Attack of the whole army by 1.\n\n{Affinity}: Amaterasu's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1802,7 +1802,7 @@
 			"specialty": {
 				"name": "Kappa Swamp",
 				"tooltip": "Kappa Swamp",
-				"description": "{Kappa Swamp}: the first time enemies enter your half of the field, enemy ground troops there get -3 Speed for two rounds, and humanoid troops take hero level x 5 damage each round.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+				"description": "{Kappa Swamp}: the first time enemies enter your half of the field, enemy ground troops there get -3 Speed for two rounds, and humanoid troops take hero level × 5 damage each round.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2389,7 +2389,7 @@
 			"specialty": {
 				"name": "Way of Spirits",
 				"tooltip": "Way of Spirits",
-				"description": "{Way of Spirits}: your whole army is immune to mind spells for the first 2 rounds of battle; +2 mana regenerated per day.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+				"description": "{Way of Spirits}: your whole army is immune to mind spells for the first 2 rounds of battle; regenerates 2 more spell points per day.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2492,7 +2492,7 @@
 			"specialty": {
 				"name": "Bless",
 				"tooltip": "Bless",
-				"description": "Casts Bless with increased effect, based on the level of the target unit (the bonus is greater when cast on weaker units). Whole army Morale +1.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+				"description": "Casts Bless with increased effect, based on the level of the target unit (the bonus is greater when cast on weaker units). Increases the morale of the whole army by 1.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2587,7 +2587,7 @@
 			"specialty": {
 				"name": "Shinigami",
 				"tooltip": "Creature Bonus: Shinigami",
-				"description": "Increases the Attack and Defense of Shinigami and their upgrades by 20% for every 5 levels. Speed +1. Shinigami line Health +10%.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Shinigami and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained. Increases the Health of Shinigami and their upgrades by 10%.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2689,7 +2689,7 @@
 			"specialty": {
 				"name": "Shugenja",
 				"tooltip": "Knowledge +2",
-				"description": "Knowledge +2.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
+				"description": "Increases Knowledge by 2.\n\n{Affinity}: Tsukuyomi's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2889,7 +2889,7 @@
 			"specialty": {
 				"name": "Slaying the Orochi",
 				"tooltip": "Slaying the Orochi",
-				"description": "{Slaying the Orochi}: at battle start the living enemy stack with the most Health drinks Yashiori sake and is drunk for 2 rounds: no retaliation, Defense -hero level / 2 (at least 2); your myth units deal +25% damage to it.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "{Slaying the Orochi}: at the start of battle the living enemy stack with the most Health drinks Yashiori sake and is drunk for 2 rounds: no retaliation, Defense -hero level / 2 (at least 2); your myth units deal +25% damage to it.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2996,7 +2996,7 @@
 			"specialty": {
 				"name": "Thunder Strike",
 				"tooltip": "Thunder Strike",
-				"description": "{Thunder Strike}: in round 2, three rings of lightning fall where enemies are thickest for hero level x 6 damage (air) and stun for a round.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "{Thunder Strike}: in round 2, three rings of lightning fall where enemies are thickest for hero level × 6 damage (air) and stun for a round.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3106,7 +3106,7 @@
 			"specialty": {
 				"name": "Gale Strike",
 				"tooltip": "Gale Strike",
-				"description": "{Gale Strike}: the first time enemies enter your half of the field, a gale sweeps their row for hero level x 6 damage and blows ground enemies back 3 hexes.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "{Gale Strike}: the first time enemies enter your half of the field, a gale sweeps their row for hero level × 6 damage and blows ground enemies back 3 hexes.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3216,7 +3216,7 @@
 			"specialty": {
 				"name": "Dragon Typhoon",
 				"tooltip": "Dragon Typhoon",
-				"description": "{Dragon Typhoon}: from round 3 a typhoon spins for three rounds where enemies are thickest (radius 1, 2, 3), dealing hero level x 8 damage each round.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "{Dragon Typhoon}: from round 3 a typhoon spins for three rounds where enemies are thickest (radius 1, 2, 3), dealing hero level × 8 damage each round.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3326,7 +3326,7 @@
 			"specialty": {
 				"name": "Kusanagi",
 				"tooltip": "Kusanagi",
-				"description": "{Kusanagi}: at the start of battle sweeps the enemy stack with the most Health and one beside it for hero level x 10 damage, burning for 2 rounds.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "{Kusanagi}: at the start of battle sweeps the enemy stack with the most Health and one beside it for hero level × 10 damage, burning for 2 rounds.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3900,7 +3900,7 @@
 			"specialty": {
 				"name": "Lightning Bolt",
 				"tooltip": "Lightning Bolt",
-				"description": "Casts Lightning Bolt with increased effect, based on the level of the target unit (the bonus is greater when cast on weaker units). Air spell damage +10%.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "Casts Lightning Bolt with increased effect, based on the level of the target unit (the bonus is greater when cast on weaker units). Increases air spell damage by 10%.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -4006,7 +4006,7 @@
 			"specialty": {
 				"name": "Umibozu",
 				"tooltip": "Creature Bonus: Umibozu",
-				"description": "Increases the Attack and Defense of Umibozu and their upgrades by 5% for every 20 levels. Speed +1. Umibozu line Attack +1.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "Increases the Speed of Umibozu and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained. Increases the Attack of Umibozu and their upgrades by 1.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -4119,7 +4119,7 @@
 			"specialty": {
 				"name": "Vengeful New Emperor",
 				"tooltip": "Skill Bonus: Mysticism; summons Wretches",
-				"description": "Receives a 5% per level bonus to Mysticism skill percentage. +2 mana regenerated per day. At the start of battle summons hero level x 2 Wretches.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "Receives a 5% per level bonus to Mysticism skill percentage. Regenerates 2 more spell points per day. At the start of battle summons hero level × 2 Wretches.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -4241,7 +4241,7 @@
 			"specialty": {
 				"name": "+1 Gems",
 				"tooltip": "Resource Generation: +1 Gems/day",
-				"description": "Kingdom receives an additional 1 gems per day. Movement at sea +20%.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
+				"description": "Kingdom receives an additional 1 gems per day. Increases movement at sea by 20%.\n\n{Affinity}: Susanoo's god powers are stronger, see each spell."
 			}
 		},
 		"images": {
