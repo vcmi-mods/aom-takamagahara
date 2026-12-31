@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Stack Experience",
+	"description": "Turns on stack experience: troops gain experience in battle and grow stronger with rank, and veterans can train at the Dojo and be raised by descent at the Main Shrine. Off by default. It applies to the whole game: wandering monsters gain experience too, and creatures of the original game get no rank bonuses unless Stack Experience of In The Wake of Gods is also enabled.",
+	"chinese": {
+		"name": "兵种经验",
+		"description": "开启兵种经验：部队在战斗中获得经验，等级越高越强，道场的拜师和主神神殿的降神也要靠它。默认关闭。对整局游戏生效：野外的怪也会涨经验；原版的兵没有等级加成，想要的话再启用 In The Wake of Gods 里的 Stack Experience。"
+	},
+	"version": "1.0.0",
+	"author": "yche2990",
+	"modType": "Mechanics",
+	"keepDisabled": true,
+	"settings": {
+		"modules": {
+			"stackExperience": true
+		}
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

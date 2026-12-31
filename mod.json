@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.6",
+	"version": "0.1.7",
 	"author": "yche2990",
 	"contact": "https://github.com/vcmi-mods/aom-takamagahara",
 	"modType": "Expansion",
@@ -17,6 +17,10 @@
 		"min": "1.8.0"
 	},
 	"changelog": {
+		"0.1.7": [
+			"New optional submod Stack Experience, off by default. Turn it on in the launcher to use stack experience without other mods",
+			"Building descriptions and the wiki say where stack experience is needed and how to turn it on"
+		],
 		"0.1.0": [
 			"First public release"
 		],

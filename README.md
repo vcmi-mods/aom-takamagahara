@@ -28,6 +28,7 @@
 Submods (optional):
 
 - **Takamagahara Wiki Page** (高天原百科): adds a glossary page to the in-game wiki explaining Kannagara, Kotodama, the Ages and the Sacred Tree, descents and training, the Main Shrine, god powers, banks and dwellings of the wild.
+- **Stack Experience** (兵种经验, off by default): turns on stack experience for the whole game, so that veterans can train at the Dojo and be raised by descent at the Main Shrine. Creatures of the original game get rank bonuses only with Stack Experience of [In The Wake of Gods](https://github.com/vcmi-mods/wake-of-gods).
 - **Compatibility with Atlantis, Norse, Aztec, Greek, Egyptian and Shenzhou** (six submods): load only when [Atlantis](https://github.com/vcmi-mods/aom-atlantean), [Norse](https://github.com/vcmi-mods/aom-norse), [Aztec](https://github.com/vcmi-mods/aom-aztec), [Greek](https://github.com/vcmi-mods/aom-greek), [Egyptian](https://github.com/vcmi-mods/aom-egyptian) or [Shenzhou](https://github.com/vcmi-mods/aom-shenzhou) is enabled, and make their myth units count as myth units for Takamagahara abilities and god powers.
 - **Compatibility with Death Valley**: skeleton transformation targets for Takamagahara units.
 
