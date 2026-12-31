@@ -1994,7 +1994,7 @@
 				},
 				"special2": {
 					"name": "Dojo",
-					"description": "Training: while a hero is in town, veterans whose stack XP has reached Kachi (rank 2) or higher can train into heroic forms in the upgrade window, paying the difference in cost: the Yari line becomes Samurai (rank 5 Karo or higher may also become Hatamoto), Yumi and Shigeto Archers become Bushi, and Yabusame Riders become Naginata Riders.",
+					"description": "Training: while a hero is in town, veterans whose stack XP has reached Kachi (rank 2) or higher can train into heroic forms in the upgrade window, paying the difference in cost: the Yari line becomes Samurai (rank 5 Karo or higher may also become Hatamoto), Yumi and Shigeto Archers become Bushi, and Yabusame Riders become Naginata Riders. Needs stack experience, which is switched off by default in VCMI.",
 					"cost": {
 						"gold": 2500,
 						"wood": 5,
