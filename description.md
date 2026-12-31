@@ -38,6 +38,7 @@ The Takamagahara town of **Age of Mythology: Retold**: the High Plain of Heaven 
 ## Optional submods
 
 - **Wiki page**: explains the mechanics in the in-game wiki.
+- **Stack Experience** (off by default): turns on stack experience for the whole game. Without it veterans cannot train at the Dojo or be raised by descent at the Main Shrine. Creatures of the original game get rank bonuses only with In The Wake of Gods.
 - **Compatibility** with Atlantis, Norse, Aztec, Greek, Egyptian and Shenzhou: loads by itself when that mod is enabled, so their myth units count as myth units here too.
 - **Link** with Death Valley.
 
@@ -91,6 +92,7 @@ Models, animations, sounds and music come from **Age of Mythology: Retold** (© 
 ## 可选子模组
 
 - **百科**：在游戏内百科里讲解本城机制。
+- **兵种经验**（默认关闭）：为整局游戏开启兵种经验。道场的拜师和主神神殿的降神要开了才能用。原版的兵要另装 In The Wake of Gods 才有等级加成。
 - **兼容**大西洲、北欧、阿兹特克、希腊、埃及、神州：对方启用时自动加载，让它们的神话兵在本城的能力里也算神话单位。
 - **联动**死亡谷。
 
