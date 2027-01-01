@@ -1,7 +1,7 @@
 {
 	"aomJapanese": {
 		"name": "Takamagahara",
-		"description": "{Takamagahara}\nAlignment: Evil, Chaos\nNative terrain: Grass\nLocation: Oyashima - Takamagahara\nTakamagahara is the high plain of heaven where the gods dwell, sacred to the three noble children Amaterasu, Tsukuyomi and Susanoo. Ashigaru and archers hold the stone walls, while Jorogumo, Kamaitachi, Umibozu, the shinigami of Yomi, Asura and Yamata no Orochi answer the call of myth. The Sacred Tree grows with each age, veterans train at the dojo to become samurai, and the Floating Bridge of Heaven spans the sea of clouds.",
+		"description": "{Takamagahara}\nAlignment: Evil, Chaos\nNative terrain: Grass\nLocation: Oyashima - Takamagahara\nTakamagahara is the high plain of heaven where the gods dwell, sacred to the three noble children Amaterasu, Tsukuyomi and Susanoo. Ashigaru and archers hold the stone walls, while Jorogumo, Kamaitachi, Umibozu, the shinigami of Yomi, Asura and Yamata no Orochi answer the call of myth. The Sacred Tree grows with each age, veterans train at the dojo to become samurai, and the Floating Bridge of Heaven spans the sea of clouds.\n\n{How to play}: the racial skill Kannagara depends on the hero's class. Heroes of Amaterasu make human troops stronger with experience, heroes of Tsukuyomi advance the phases of the moon when troops wait or defend, and heroes of Susanoo let myth units unleash a finishing blow. The Sacred Tree grows with each age and raises creature growth. The in-game wiki (F1) has a full page.",
 		"alignment": "evil",
 		"nativeTerrain": [
 			"grass"
@@ -497,7 +497,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"requires": [
 						"allOf",
@@ -515,7 +515,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingLvl3"
 				},
@@ -525,7 +525,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingUpLvl3",
 					"mode": "auto"
@@ -536,7 +536,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"requires": [
 						"allOf",
@@ -554,7 +554,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingLvl4"
 				},
@@ -564,7 +564,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingUpLvl4",
 					"mode": "auto"
@@ -614,7 +614,7 @@
 						"gold": 4500,
 						"wood": 10,
 						"ore": 10,
-						"crystal": 5
+						"gems": 5
 					},
 					"requires": [
 						"allOf",
@@ -631,7 +631,7 @@
 					"description": "Upg. Yomotsu Hirasaka allows you to recruit Revenant Shinigami and Vengeful Shinigami, and to convert between them in town.",
 					"cost": {
 						"gold": 2000,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingLvl6"
 				},
@@ -640,7 +640,7 @@
 					"description": "Upg. Yomotsu Hirasaka allows you to recruit Revenant Shinigami and Vengeful Shinigami, and to convert between them in town.",
 					"cost": {
 						"gold": 2000,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingUpLvl6",
 					"mode": "auto"

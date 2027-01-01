@@ -1187,7 +1187,7 @@
 	"creatures.aom-takamagahara.aomJapYumiTurret.description": "守在高天原城墙箭塔里的长弓兵。",
 	"creatures.aom-takamagahara.aomJapYumiTurret.name.plural": "箭塔弓手",
 	"creatures.aom-takamagahara.aomJapYumiTurret.name.singular": "箭塔弓手",
-	"faction.aom-takamagahara.aomJapanese.description": "{高天原}\n种族阵营： 邪恶，混乱\n种族地形： 草地\n所在地： 大八洲-高天原\n高天原是众神居住的天上之原，供奉天照、月读、须佐之男三贵子。足轻和弓手守着石垣，络新妇、镰鼬、海坊主、黄泉死神、阿修罗和八岐大蛇从神话里应召而来；御神木随时代长大，老兵在道场拜师成为武士，天之浮桥横跨云海。",
+	"faction.aom-takamagahara.aomJapanese.description": "{高天原}\n种族阵营： 邪恶，混乱\n种族地形： 草地\n所在地： 大八洲-高天原\n高天原是众神居住的天上之原，供奉天照、月读、须佐之男三贵子。足轻和弓手守着石垣，络新妇、镰鼬、海坊主、黄泉死神、阿修罗和八岐大蛇从神话里应召而来；御神木随时代长大，老兵在道场拜师成为武士，天之浮桥横跨云海。\n\n{玩法}：种族技能“惟神之道”随英雄职业变化。天照的英雄让人类兵越打越强，月读的英雄靠等待和防御推进月相，须佐之男的英雄让神话兵打出终结一击。御神木随时代长大，并提高生物产量。详见游戏内百科（F1）。",
 	"faction.aom-takamagahara.aomJapanese.name": "高天原",
 	"faction.aom-takamagahara.aomJapanese.randomName.0": "高天原",
 	"faction.aom-takamagahara.aomJapanese.randomName.1": "天岩户",

@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.7",
+	"version": "0.1.8",
 	"author": "yche2990",
 	"contact": "https://github.com/vcmi-mods/aom-takamagahara",
 	"modType": "Expansion",
@@ -20,6 +20,10 @@
 		"0.1.7": [
 			"New optional submod Stack Experience, off by default. Turn it on in the launcher to use stack experience without other mods",
 			"Building descriptions and the wiki say where stack experience is needed and how to turn it on"
+		],
+		"0.1.8": [
+			"The town description now explains how the town plays: Kannagara and the Sacred Tree",
+			"Dwellings no longer cost mostly crystal: level 3 now costs mercury, level 4 sulfur, and the higher levels are spread over crystal, gems, mercury and sulfur. The total amount of rare resources is unchanged"
 		],
 		"0.1.0": [
 			"First public release"
